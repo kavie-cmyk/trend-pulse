@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "trend-history-cycle.v1",
+  "methodologyVersion": "trend-history-04d.v1",
+  "generatedAt": "2026-11-28T16:10:50.612Z",
+  "cycleId": "gh-46163641660-a1",
+  "cyclePurpose": "scheduled",
+  "persistenceEligible": true,
+  "baselineStatePath": "history/production-state.json",
+  "currentTrendSnapshotGeneratedAt": "2026-11-28T16:10:50.097Z",
+  "previousCycleId": "gh-46095731708-a1",
+  "previousSnapshotGeneratedAt": "2026-11-28T02:00:57.828Z",
+  "cycleGapHours": 14.16,
+  "comparisonWindow": "comparable",
+  "persistenceMode": "github-history-branch",
+  "historyBranch": "trend-history",
+  "currentCandidateCount": 4,
+  "currentCorroboratedCount": 0,
+  "trackedLineageCount": 378,
+  "current": [
+    {
+      "lineageId": "lineage-4f45f4ca073832d2e7",
+      "candidateId": "trend-2248daee6c30d979c2",
+      "title": "Fishing",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-d7ec1f40b55ca6d4be",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "picard",
+          "maneuver",
+          "strips",
+          "comic"
+        ],
+        "titleTokenOverlap": [],
+        "similarity": 0.76,
+        "threshold": 0.46
+      }
+    },
+    {
+      "lineageId": "lineage-6cd42f953ddaed8823",
+      "candidateId": "trend-f004df0675d7be23b1",
+      "title": "zkVerify Agent Games & Proof Gatekeepers",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-584ffd880e7655372b",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "zkverify",
+          "agent",
+          "proof",
+          "gatekeepers",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "zkverify",
+          "agent",
+          "games",
+          "proof",
+          "gatekeepers"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-cced1d1c21a96216d8",
+      "candidateId": "trend-cc6bb3d2fa8cb61406",
+      "title": "Giải vô địch bóng đá U-17 thế giới 2026",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-7ce2e19355a2ca44a1",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "giai",
+          "đich",
+          "bong",
+          "gioi",
+          "u 17"
+        ],
+        "titleTokenOverlap": [
+          "giai",
+          "đich",
+          "bong",
+          "gioi",
+          "2026"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-aaca764b005304c4d3",
+      "candidateId": "trend-3b9c40ea98b7065c5c",
+      "title": "Hồ Chí Minh",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-d4578434ed1550b435",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "chi",
+          "minh"
+        ],
+        "titleTokenOverlap": [
+          "chi",
+          "minh"
+        ],
+        "similarity": 0.5,
+        "threshold": 0.46
+      }
+    }
+  ],
+  "disappeared": [
+    {
+      "lineageId": "lineage-4721cadbee8e99c0e0",
+      "title": "Đội tuyển bóng đá quốc gia Mali",
+      "previousCandidateId": "trend-90fea492318c59087d",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-28T02:00:57.828Z"
+    },
+    {
+      "lineageId": "lineage-142fdd0d73f190524a",
+      "title": "Doctors Without Borders says two staff killed in Israeli 'direct hit' on Gaza clinic",
+      "previousCandidateId": "trend-d1a448a14ff4cbb94a",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-28T02:00:57.828Z"
+    },
+    {
+      "lineageId": "lineage-8e4f3603a76ac31452",
+      "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
+      "previousCandidateId": "trend-5048d1b71457ae8d7e",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-28T02:00:57.828Z"
+    },
+    {
+      "lineageId": "lineage-26865f45a44ff12a04",
+      "title": "Secure Multi-Tenant Object Storage in Node.js",
+      "previousCandidateId": "trend-a015b776bbb11b8542",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-28T02:00:57.828Z"
+    }
+  ],
+  "notes": [
+    "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
+    "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
+    "This is a scheduled cycle and is eligible to advance the canonical production baseline after all verification/build gates pass.",
+    "Evidence direction reflects structural evidence-count/source-family change only. It is not Virality, velocity, acceleration or lifecycle movement.",
+    "A comparison window shorter than six hours is marked too-close-for-cadence and must not be interpreted as the twice-daily production interval.",
+    "Source-native metrics remain excluded from cross-platform trend momentum in 04D."
+  ]
+}
