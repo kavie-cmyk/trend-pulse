@@ -1,89 +1,29 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-11-29T00:37:53.441Z",
-  "cycleId": "gh-46207221272-a1",
+  "generatedAt": "2026-11-29T16:15:54.173Z",
+  "cycleId": "gh-46282894856-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-11-29T00:37:52.945Z",
-  "previousCycleId": "gh-46163641660-a1",
-  "previousSnapshotGeneratedAt": "2026-11-28T16:10:50.097Z",
-  "cycleGapHours": 8.45,
+  "currentTrendSnapshotGeneratedAt": "2026-11-29T16:15:53.643Z",
+  "previousCycleId": "gh-46207221272-a1",
+  "previousSnapshotGeneratedAt": "2026-11-29T00:37:52.945Z",
+  "cycleGapHours": 15.63,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 6,
+  "currentCandidateCount": 1,
   "currentCorroboratedCount": 0,
   "trackedLineageCount": 381,
   "current": [
     {
-      "lineageId": "lineage-bde16bcdac97d0811d",
-      "candidateId": "trend-b11d7d6fa903c141c3",
-      "title": "Audible removes download option for purchased audiobooks",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "hacker-news-api",
-        "lemmy-world-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "hacker-news-api",
-        "lemmy-world-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-b78cc9e7983c33fd3f",
-      "candidateId": "trend-732e159fa357baa3fa",
-      "title": "Iran Starlink use allegations",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "bluesky-trends-api"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "bluesky-trends-api"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "social"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-8966dda7bf5f4a4d9a",
-      "candidateId": "trend-a3c9d4c7a701d82b2e",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "lemmy-world-hot",
-        "techcrunch-rss"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "techcrunch-rss"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "publisher"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-6cd42f953ddaed8823",
-      "candidateId": "trend-f004df0675d7be23b1",
-      "title": "zkVerify Agent Games & Proof Gatekeepers",
-      "presence": "continuing",
+      "lineageId": "lineage-5d960e6f560cc48883",
+      "candidateId": "trend-7fbfb50494c5697d2a",
+      "title": "Client-Side File Tools via WebAssembly",
+      "presence": "reappeared",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-f004df0675d7be23b1",
+      "previousCandidateId": "trend-303c7f99d2328daf68",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -96,98 +36,63 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "zkverify",
-          "agent",
-          "proof",
-          "gatekeepers",
+          "tools",
+          "client side",
           "dev",
           "community"
         ],
         "titleTokenOverlap": [
-          "zkverify",
-          "agent",
-          "games",
-          "proof",
-          "gatekeepers"
+          "client",
+          "side",
+          "tools"
         ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-cced1d1c21a96216d8",
-      "candidateId": "trend-cc6bb3d2fa8cb61406",
-      "title": "Giải vô địch bóng đá U-17 thế giới 2026",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-cc6bb3d2fa8cb61406",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "giai",
-          "đich",
-          "bong",
-          "gioi",
-          "u 17"
-        ],
-        "titleTokenOverlap": [
-          "giai",
-          "đich",
-          "bong",
-          "gioi",
-          "2026"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-aaca764b005304c4d3",
-      "candidateId": "trend-3b9c40ea98b7065c5c",
-      "title": "Hồ Chí Minh",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "chi",
-          "minh"
-        ],
-        "titleTokenOverlap": [
-          "chi",
-          "minh"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
+        "similarity": 0.5867,
+        "threshold": 0.46
       }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-4f45f4ca073832d2e7",
-      "title": "Fishing",
-      "previousCandidateId": "trend-2248daee6c30d979c2",
+      "lineageId": "lineage-cced1d1c21a96216d8",
+      "title": "Giải vô địch bóng đá U-17 thế giới 2026",
+      "previousCandidateId": "trend-cc6bb3d2fa8cb61406",
       "missedCycles": 1,
-      "lastSeenAt": "2026-11-28T16:10:50.097Z"
+      "lastSeenAt": "2026-11-29T00:37:52.945Z"
+    },
+    {
+      "lineageId": "lineage-aaca764b005304c4d3",
+      "title": "Hồ Chí Minh",
+      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-29T00:37:52.945Z"
+    },
+    {
+      "lineageId": "lineage-6cd42f953ddaed8823",
+      "title": "zkVerify Agent Games & Proof Gatekeepers",
+      "previousCandidateId": "trend-f004df0675d7be23b1",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-29T00:37:52.945Z"
+    },
+    {
+      "lineageId": "lineage-bde16bcdac97d0811d",
+      "title": "Audible removes download option for purchased audiobooks",
+      "previousCandidateId": "trend-b11d7d6fa903c141c3",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-29T00:37:52.945Z"
+    },
+    {
+      "lineageId": "lineage-b78cc9e7983c33fd3f",
+      "title": "Iran Starlink use allegations",
+      "previousCandidateId": "trend-732e159fa357baa3fa",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-29T00:37:52.945Z"
+    },
+    {
+      "lineageId": "lineage-8966dda7bf5f4a4d9a",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "previousCandidateId": "trend-a3c9d4c7a701d82b2e",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-29T00:37:52.945Z"
     }
   ],
   "notes": [
