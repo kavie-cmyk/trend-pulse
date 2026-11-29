@@ -1,50 +1,81 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-11-28T16:10:50.612Z",
-  "cycleId": "gh-46163641660-a1",
+  "generatedAt": "2026-11-29T00:37:53.441Z",
+  "cycleId": "gh-46207221272-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-11-28T16:10:50.097Z",
-  "previousCycleId": "gh-46095731708-a1",
-  "previousSnapshotGeneratedAt": "2026-11-28T02:00:57.828Z",
-  "cycleGapHours": 14.16,
+  "currentTrendSnapshotGeneratedAt": "2026-11-29T00:37:52.945Z",
+  "previousCycleId": "gh-46163641660-a1",
+  "previousSnapshotGeneratedAt": "2026-11-28T16:10:50.097Z",
+  "cycleGapHours": 8.45,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 4,
+  "currentCandidateCount": 6,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 378,
+  "trackedLineageCount": 381,
   "current": [
     {
-      "lineageId": "lineage-4f45f4ca073832d2e7",
-      "candidateId": "trend-2248daee6c30d979c2",
-      "title": "Fishing",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-d7ec1f40b55ca6d4be",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
+      "lineageId": "lineage-bde16bcdac97d0811d",
+      "candidateId": "trend-b11d7d6fa903c141c3",
+      "title": "Audible removes download option for purchased audiobooks",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "hacker-news-api",
+        "lemmy-world-hot"
+      ],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
+      "independentSourceIdsAdded": [
+        "hacker-news-api",
+        "lemmy-world-hot"
+      ],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "picard",
-          "maneuver",
-          "strips",
-          "comic"
-        ],
-        "titleTokenOverlap": [],
-        "similarity": 0.76,
-        "threshold": 0.46
-      }
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-b78cc9e7983c33fd3f",
+      "candidateId": "trend-732e159fa357baa3fa",
+      "title": "Iran Starlink use allegations",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "social"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-8966dda7bf5f4a4d9a",
+      "candidateId": "trend-a3c9d4c7a701d82b2e",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot",
+        "techcrunch-rss"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "techcrunch-rss"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "publisher"
+      ],
+      "independentSourceFamiliesRemoved": []
     },
     {
       "lineageId": "lineage-6cd42f953ddaed8823",
@@ -52,7 +83,7 @@
       "title": "zkVerify Agent Games & Proof Gatekeepers",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-584ffd880e7655372b",
+      "previousCandidateId": "trend-f004df0675d7be23b1",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -89,7 +120,7 @@
       "title": "Giải vô địch bóng đá U-17 thế giới 2026",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-7ce2e19355a2ca44a1",
+      "previousCandidateId": "trend-cc6bb3d2fa8cb61406",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -123,9 +154,9 @@
       "lineageId": "lineage-aaca764b005304c4d3",
       "candidateId": "trend-3b9c40ea98b7065c5c",
       "title": "Hồ Chí Minh",
-      "presence": "reappeared",
+      "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-d4578434ed1550b435",
+      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -145,39 +176,18 @@
           "chi",
           "minh"
         ],
-        "similarity": 0.5,
-        "threshold": 0.46
+        "similarity": 1,
+        "threshold": 0.38
       }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-4721cadbee8e99c0e0",
-      "title": "Đội tuyển bóng đá quốc gia Mali",
-      "previousCandidateId": "trend-90fea492318c59087d",
+      "lineageId": "lineage-4f45f4ca073832d2e7",
+      "title": "Fishing",
+      "previousCandidateId": "trend-2248daee6c30d979c2",
       "missedCycles": 1,
-      "lastSeenAt": "2026-11-28T02:00:57.828Z"
-    },
-    {
-      "lineageId": "lineage-142fdd0d73f190524a",
-      "title": "Doctors Without Borders says two staff killed in Israeli 'direct hit' on Gaza clinic",
-      "previousCandidateId": "trend-d1a448a14ff4cbb94a",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-11-28T02:00:57.828Z"
-    },
-    {
-      "lineageId": "lineage-8e4f3603a76ac31452",
-      "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
-      "previousCandidateId": "trend-5048d1b71457ae8d7e",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-11-28T02:00:57.828Z"
-    },
-    {
-      "lineageId": "lineage-26865f45a44ff12a04",
-      "title": "Secure Multi-Tenant Object Storage in Node.js",
-      "previousCandidateId": "trend-a015b776bbb11b8542",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-11-28T02:00:57.828Z"
+      "lastSeenAt": "2026-11-28T16:10:50.097Z"
     }
   ],
   "notes": [
