@@ -1,98 +1,49 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-11-29T16:15:54.173Z",
-  "cycleId": "gh-46282894856-a1",
+  "generatedAt": "2026-11-30T01:20:41.459Z",
+  "cycleId": "gh-46334202631-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-11-29T16:15:53.643Z",
-  "previousCycleId": "gh-46207221272-a1",
-  "previousSnapshotGeneratedAt": "2026-11-29T00:37:52.945Z",
-  "cycleGapHours": 15.63,
+  "currentTrendSnapshotGeneratedAt": "2026-11-30T01:20:40.891Z",
+  "previousCycleId": "gh-46282894856-a1",
+  "previousSnapshotGeneratedAt": "2026-11-29T16:15:53.643Z",
+  "cycleGapHours": 9.08,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
   "currentCandidateCount": 1,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 381,
+  "trackedLineageCount": 382,
   "current": [
     {
-      "lineageId": "lineage-5d960e6f560cc48883",
-      "candidateId": "trend-7fbfb50494c5697d2a",
-      "title": "Client-Side File Tools via WebAssembly",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-303c7f99d2328daf68",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
+      "lineageId": "lineage-2da9f53fcb3cb423e4",
+      "candidateId": "trend-0fe6b501a8cc867973",
+      "title": "new workflow unlocked",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "tools",
-          "client side",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "client",
-          "side",
-          "tools"
-        ],
-        "similarity": 0.5867,
-        "threshold": 0.46
-      }
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-cced1d1c21a96216d8",
-      "title": "Giải vô địch bóng đá U-17 thế giới 2026",
-      "previousCandidateId": "trend-cc6bb3d2fa8cb61406",
+      "lineageId": "lineage-5d960e6f560cc48883",
+      "title": "Client-Side File Tools via WebAssembly",
+      "previousCandidateId": "trend-7fbfb50494c5697d2a",
       "missedCycles": 1,
-      "lastSeenAt": "2026-11-29T00:37:52.945Z"
-    },
-    {
-      "lineageId": "lineage-aaca764b005304c4d3",
-      "title": "Hồ Chí Minh",
-      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-11-29T00:37:52.945Z"
-    },
-    {
-      "lineageId": "lineage-6cd42f953ddaed8823",
-      "title": "zkVerify Agent Games & Proof Gatekeepers",
-      "previousCandidateId": "trend-f004df0675d7be23b1",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-11-29T00:37:52.945Z"
-    },
-    {
-      "lineageId": "lineage-bde16bcdac97d0811d",
-      "title": "Audible removes download option for purchased audiobooks",
-      "previousCandidateId": "trend-b11d7d6fa903c141c3",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-11-29T00:37:52.945Z"
-    },
-    {
-      "lineageId": "lineage-b78cc9e7983c33fd3f",
-      "title": "Iran Starlink use allegations",
-      "previousCandidateId": "trend-732e159fa357baa3fa",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-11-29T00:37:52.945Z"
-    },
-    {
-      "lineageId": "lineage-8966dda7bf5f4a4d9a",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "previousCandidateId": "trend-a3c9d4c7a701d82b2e",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-11-29T00:37:52.945Z"
+      "lastSeenAt": "2026-11-29T16:15:53.643Z"
     }
   ],
   "notes": [

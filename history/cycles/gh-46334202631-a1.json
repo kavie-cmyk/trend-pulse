@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "trend-history-cycle.v1",
+  "methodologyVersion": "trend-history-04d.v1",
+  "generatedAt": "2026-11-30T01:20:41.459Z",
+  "cycleId": "gh-46334202631-a1",
+  "cyclePurpose": "scheduled",
+  "persistenceEligible": true,
+  "baselineStatePath": "history/production-state.json",
+  "currentTrendSnapshotGeneratedAt": "2026-11-30T01:20:40.891Z",
+  "previousCycleId": "gh-46282894856-a1",
+  "previousSnapshotGeneratedAt": "2026-11-29T16:15:53.643Z",
+  "cycleGapHours": 9.08,
+  "comparisonWindow": "comparable",
+  "persistenceMode": "github-history-branch",
+  "historyBranch": "trend-history",
+  "currentCandidateCount": 1,
+  "currentCorroboratedCount": 0,
+  "trackedLineageCount": 382,
+  "current": [
+    {
+      "lineageId": "lineage-2da9f53fcb3cb423e4",
+      "candidateId": "trend-0fe6b501a8cc867973",
+      "title": "new workflow unlocked",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    }
+  ],
+  "disappeared": [
+    {
+      "lineageId": "lineage-5d960e6f560cc48883",
+      "title": "Client-Side File Tools via WebAssembly",
+      "previousCandidateId": "trend-7fbfb50494c5697d2a",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-29T16:15:53.643Z"
+    }
+  ],
+  "notes": [
+    "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
+    "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
+    "This is a scheduled cycle and is eligible to advance the canonical production baseline after all verification/build gates pass.",
+    "Evidence direction reflects structural evidence-count/source-family change only. It is not Virality, velocity, acceleration or lifecycle movement.",
+    "A comparison window shorter than six hours is marked too-close-for-cadence and must not be interpreted as the twice-daily production interval.",
+    "Source-native metrics remain excluded from cross-platform trend momentum in 04D."
+  ]
+}
