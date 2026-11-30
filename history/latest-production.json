@@ -1,26 +1,45 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-11-30T01:20:41.459Z",
-  "cycleId": "gh-46334202631-a1",
+  "generatedAt": "2026-11-30T20:14:17.807Z",
+  "cycleId": "gh-46503721448-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-11-30T01:20:40.891Z",
-  "previousCycleId": "gh-46282894856-a1",
-  "previousSnapshotGeneratedAt": "2026-11-29T16:15:53.643Z",
-  "cycleGapHours": 9.08,
-  "comparisonWindow": "comparable",
+  "currentTrendSnapshotGeneratedAt": "2026-11-30T20:14:17.203Z",
+  "previousCycleId": "gh-46334202631-a1",
+  "previousSnapshotGeneratedAt": "2026-11-30T01:20:40.891Z",
+  "cycleGapHours": 18.89,
+  "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 1,
+  "currentCandidateCount": 4,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 382,
+  "trackedLineageCount": 385,
   "current": [
     {
-      "lineageId": "lineage-2da9f53fcb3cb423e4",
-      "candidateId": "trend-0fe6b501a8cc867973",
-      "title": "new workflow unlocked",
+      "lineageId": "lineage-fa2352f0a02d4678ec",
+      "candidateId": "trend-07cc7b84ace64bc7be",
+      "title": "The Best Cyber Monday XR Deals: VR, AR & Smart Glasses",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "roadtovr-rss"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "roadtovr-rss"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "publisher"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-8d0943d45d50f7be74",
+      "candidateId": "trend-6628775b1607e84123",
+      "title": "UN rapporteur urges Mexico, other countries to sever ties with Israel",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -35,15 +54,72 @@
         "community"
       ],
       "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-86c95c3577224806e0",
+      "candidateId": "trend-b716a8033ccc239aed",
+      "title": "Client-Side Zero-Upload File and PDF Utilities",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-edb9a34e60c07bf18c",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "zero upload",
+          "utilities",
+          "client side",
+          "file",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "client",
+          "side",
+          "zero",
+          "upload",
+          "file",
+          "utilities"
+        ],
+        "similarity": 0.9657,
+        "threshold": 0.46
+      }
+    },
+    {
+      "lineageId": "lineage-12587ff58bd4690a03",
+      "candidateId": "trend-352b669a5645f7f542",
+      "title": "Minh Tuyên Tông",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-5d960e6f560cc48883",
-      "title": "Client-Side File Tools via WebAssembly",
-      "previousCandidateId": "trend-7fbfb50494c5697d2a",
+      "lineageId": "lineage-2da9f53fcb3cb423e4",
+      "title": "new workflow unlocked",
+      "previousCandidateId": "trend-0fe6b501a8cc867973",
       "missedCycles": 1,
-      "lastSeenAt": "2026-11-29T16:15:53.643Z"
+      "lastSeenAt": "2026-11-30T01:20:40.891Z"
     }
   ],
   "notes": [
