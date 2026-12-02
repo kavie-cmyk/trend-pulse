@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "trend-history-cycle.v1",
+  "methodologyVersion": "trend-history-04d.v1",
+  "generatedAt": "2026-12-02T04:28:45.475Z",
+  "cycleId": "gh-46809866506-a1",
+  "cyclePurpose": "scheduled",
+  "persistenceEligible": true,
+  "baselineStatePath": "history/production-state.json",
+  "currentTrendSnapshotGeneratedAt": "2026-12-02T04:28:44.763Z",
+  "previousCycleId": "gh-46503721448-a1",
+  "previousSnapshotGeneratedAt": "2026-11-30T20:14:17.203Z",
+  "cycleGapHours": 32.24,
+  "comparisonWindow": "stale-gap",
+  "persistenceMode": "github-history-branch",
+  "historyBranch": "trend-history",
+  "currentCandidateCount": 5,
+  "currentCorroboratedCount": 1,
+  "trackedLineageCount": 389,
+  "current": [
+    {
+      "lineageId": "lineage-57aed3f06492cd0a46",
+      "candidateId": "trend-c04e3c30bc3dfb4044",
+      "title": "Warren Buffett has died",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "hacker-news-api",
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "hacker-news-api",
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community",
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-fa2352f0a02d4678ec",
+      "candidateId": "trend-07cc7b84ace64bc7be",
+      "title": "The Best Cyber Monday XR Deals: VR, AR & Smart Glasses",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-07cc7b84ace64bc7be",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "cyber",
+          "monday",
+          "deals",
+          "038",
+          "vr",
+          "scott"
+        ],
+        "titleTokenOverlap": [
+          "best",
+          "cyber",
+          "monday",
+          "deals",
+          "smart",
+          "glasses"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-49dd769358f550d045",
+      "candidateId": "trend-bb19fb1dece1eb4328",
+      "title": "Devils Panties 11/24/2026",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-5d4c3fd381777f425f",
+      "candidateId": "trend-f78c0541b79b72821e",
+      "title": "Generative Engine Optimization (GEO) & AI Readiness",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "dev-forem-trends"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "dev-forem-trends"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-8e97d3e1b2c0701b48",
+      "candidateId": "trend-7f677ef7b40ab440fe",
+      "title": "Michael Caine",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
+    }
+  ],
+  "disappeared": [
+    {
+      "lineageId": "lineage-86c95c3577224806e0",
+      "title": "Client-Side Zero-Upload File and PDF Utilities",
+      "previousCandidateId": "trend-b716a8033ccc239aed",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-30T20:14:17.203Z"
+    },
+    {
+      "lineageId": "lineage-8d0943d45d50f7be74",
+      "title": "UN rapporteur urges Mexico, other countries to sever ties with Israel",
+      "previousCandidateId": "trend-6628775b1607e84123",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-30T20:14:17.203Z"
+    },
+    {
+      "lineageId": "lineage-12587ff58bd4690a03",
+      "title": "Minh Tuyên Tông",
+      "previousCandidateId": "trend-352b669a5645f7f542",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-11-30T20:14:17.203Z"
+    }
+  ],
+  "notes": [
+    "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
+    "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
+    "This is a scheduled cycle and is eligible to advance the canonical production baseline after all verification/build gates pass.",
+    "Evidence direction reflects structural evidence-count/source-family change only. It is not Virality, velocity, acceleration or lifecycle movement.",
+    "A comparison window shorter than six hours is marked too-close-for-cadence and must not be interpreted as the twice-daily production interval.",
+    "Source-native metrics remain excluded from cross-platform trend momentum in 04D."
+  ]
+}
