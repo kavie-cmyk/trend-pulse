@@ -1,41 +1,105 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-02T04:28:45.475Z",
-  "cycleId": "gh-46809866506-a1",
+  "generatedAt": "2026-12-03T09:02:15.613Z",
+  "cycleId": "gh-47071867551-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-02T04:28:44.763Z",
-  "previousCycleId": "gh-46503721448-a1",
-  "previousSnapshotGeneratedAt": "2026-11-30T20:14:17.203Z",
-  "cycleGapHours": 32.24,
+  "currentTrendSnapshotGeneratedAt": "2026-12-03T09:02:14.881Z",
+  "previousCycleId": "gh-46809866506-a1",
+  "previousSnapshotGeneratedAt": "2026-12-02T04:28:44.763Z",
+  "cycleGapHours": 28.56,
   "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 5,
-  "currentCorroboratedCount": 1,
-  "trackedLineageCount": 389,
+  "currentCandidateCount": 7,
+  "currentCorroboratedCount": 0,
+  "trackedLineageCount": 393,
   "current": [
     {
       "lineageId": "lineage-57aed3f06492cd0a46",
-      "candidateId": "trend-c04e3c30bc3dfb4044",
-      "title": "Warren Buffett has died",
+      "candidateId": "trend-ad173f07d8201d972d",
+      "title": "Howard Warren Buffett",
+      "presence": "continuing",
+      "evidenceDirection": "mixed",
+      "previousCandidateId": "trend-c04e3c30bc3dfb4044",
+      "signalCountDelta": 3,
+      "independentSourceDelta": -1,
+      "independentSourceFamilyDelta": -1,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [
+        "hacker-news-api"
+      ],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [
+        "hacker-news-api"
+      ],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [
+        "community"
+      ],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "buffett",
+          "warren"
+        ],
+        "titleTokenOverlap": [
+          "warren",
+          "buffett"
+        ],
+        "similarity": 0.6027,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-8e97d3e1b2c0701b48",
+      "candidateId": "trend-7f677ef7b40ab440fe",
+      "title": "Michael Caine",
+      "presence": "continuing",
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-7f677ef7b40ab440fe",
+      "signalCountDelta": 1,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "michael",
+          "caine"
+        ],
+        "titleTokenOverlap": [
+          "michael",
+          "caine"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-e05219fde397144147",
+      "candidateId": "trend-3faa7c81fbd40350ab",
+      "title": "Jeff Dean's startup raises $1.2B",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
         "hacker-news-api",
-        "wikimedia-pageviews-top"
+        "techcrunch-rss"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "hacker-news-api",
-        "wikimedia-pageviews-top"
+        "techcrunch-rss"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
-        "community",
-        "culture"
+        "publisher"
       ],
       "independentSourceFamiliesRemoved": []
     },
@@ -78,9 +142,9 @@
       }
     },
     {
-      "lineageId": "lineage-49dd769358f550d045",
-      "candidateId": "trend-bb19fb1dece1eb4328",
-      "title": "Devils Panties 11/24/2026",
+      "lineageId": "lineage-096c68bf4746f08e82",
+      "candidateId": "trend-cc18cde3137cc17a4f",
+      "title": "‘Here I work like a slave’: football star’s letter to Brazilian president from Russian penal colony",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -97,28 +161,28 @@
       "independentSourceFamiliesRemoved": []
     },
     {
-      "lineageId": "lineage-5d4c3fd381777f425f",
-      "candidateId": "trend-f78c0541b79b72821e",
-      "title": "Generative Engine Optimization (GEO) & AI Readiness",
+      "lineageId": "lineage-67d60cea4ff0c09eca",
+      "candidateId": "trend-cc7418cdd3dd3694e0",
+      "title": "Susan Buffett",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
-        "dev-forem-trends"
+        "wikimedia-pageviews-top"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "dev-forem-trends"
+        "wikimedia-pageviews-top"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
-        "community"
+        "culture"
       ],
       "independentSourceFamiliesRemoved": []
     },
     {
-      "lineageId": "lineage-8e97d3e1b2c0701b48",
-      "candidateId": "trend-7f677ef7b40ab440fe",
-      "title": "Michael Caine",
+      "lineageId": "lineage-b2503458601316ac3c",
+      "candidateId": "trend-83a2466d7b765571ee",
+      "title": "Berkshire Hathaway",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -137,25 +201,18 @@
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-86c95c3577224806e0",
-      "title": "Client-Side Zero-Upload File and PDF Utilities",
-      "previousCandidateId": "trend-b716a8033ccc239aed",
+      "lineageId": "lineage-49dd769358f550d045",
+      "title": "Devils Panties 11/24/2026",
+      "previousCandidateId": "trend-bb19fb1dece1eb4328",
       "missedCycles": 1,
-      "lastSeenAt": "2026-11-30T20:14:17.203Z"
+      "lastSeenAt": "2026-12-02T04:28:44.763Z"
     },
     {
-      "lineageId": "lineage-8d0943d45d50f7be74",
-      "title": "UN rapporteur urges Mexico, other countries to sever ties with Israel",
-      "previousCandidateId": "trend-6628775b1607e84123",
+      "lineageId": "lineage-5d4c3fd381777f425f",
+      "title": "Generative Engine Optimization (GEO) & AI Readiness",
+      "previousCandidateId": "trend-f78c0541b79b72821e",
       "missedCycles": 1,
-      "lastSeenAt": "2026-11-30T20:14:17.203Z"
-    },
-    {
-      "lineageId": "lineage-12587ff58bd4690a03",
-      "title": "Minh Tuyên Tông",
-      "previousCandidateId": "trend-352b669a5645f7f542",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-11-30T20:14:17.203Z"
+      "lastSeenAt": "2026-12-02T04:28:44.763Z"
     }
   ],
   "notes": [
