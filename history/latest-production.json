@@ -1,29 +1,67 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-04T09:56:36.456Z",
-  "cycleId": "gh-47311047237-a1",
+  "generatedAt": "2026-12-05T01:47:58.551Z",
+  "cycleId": "gh-47463512644-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-04T09:56:35.707Z",
-  "previousCycleId": "gh-47071867551-a1",
-  "previousSnapshotGeneratedAt": "2026-12-03T09:02:14.881Z",
-  "cycleGapHours": 24.91,
-  "comparisonWindow": "stale-gap",
+  "currentTrendSnapshotGeneratedAt": "2026-12-05T01:47:57.970Z",
+  "previousCycleId": "gh-47311047237-a1",
+  "previousSnapshotGeneratedAt": "2026-12-04T09:56:35.707Z",
+  "cycleGapHours": 15.86,
+  "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 3,
+  "currentCandidateCount": 6,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 393,
+  "trackedLineageCount": 395,
   "current": [
     {
-      "lineageId": "lineage-fa2352f0a02d4678ec",
-      "candidateId": "trend-07cc7b84ace64bc7be",
-      "title": "The Best Cyber Monday XR Deals: VR, AR & Smart Glasses",
-      "presence": "continuing",
+      "lineageId": "lineage-cbfc0b9a6a21895d2a",
+      "candidateId": "trend-f0f9fe1c3cfd93addc",
+      "title": "Stuttering, Hyperventilating, Fascist tries to impress his Chud friends while they abduct someone. It is your legal right to film the crimes of this Paramilitar",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-d3ebc9799eb7bc12c9",
+      "candidateId": "trend-ff1cf5d279003bc06d",
+      "title": "First Poster for \"Spider-Man: Beyond the Spider-Verse\"",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-86c95c3577224806e0",
+      "candidateId": "trend-09ba719217945b32a1",
+      "title": "Client-Side Privacy-First Web Utilities",
+      "presence": "reappeared",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-07cc7b84ace64bc7be",
+      "previousCandidateId": "trend-b716a8033ccc239aed",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -36,23 +74,52 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "cyber",
-          "monday",
-          "deals",
-          "038",
-          "vr",
-          "scott"
+          "utilities",
+          "client side",
+          "dev",
+          "community"
         ],
         "titleTokenOverlap": [
-          "best",
-          "cyber",
-          "monday",
-          "deals",
-          "smart",
-          "glasses"
+          "client",
+          "side",
+          "utilities"
         ],
-        "similarity": 1,
+        "similarity": 0.5063,
         "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-5d960e6f560cc48883",
+      "candidateId": "trend-a1ce2632ba415a4504",
+      "title": "Client-Side Privacy-First File Tools",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-7fbfb50494c5697d2a",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "file",
+          "client side",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "client",
+          "side",
+          "file",
+          "tools"
+        ],
+        "similarity": 0.6267,
+        "threshold": 0.46
       }
     },
     {
@@ -60,9 +127,9 @@
       "candidateId": "trend-c429f81a72e997bdbb",
       "title": "Warren Buffett",
       "presence": "continuing",
-      "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-ad173f07d8201d972d",
-      "signalCountDelta": -3,
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-c429f81a72e997bdbb",
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -81,7 +148,7 @@
           "warren",
           "buffett"
         ],
-        "similarity": 0.6667,
+        "similarity": 1,
         "threshold": 0.38
       }
     },
@@ -90,9 +157,9 @@
       "candidateId": "trend-7f677ef7b40ab440fe",
       "title": "Michael Caine",
       "presence": "continuing",
-      "evidenceDirection": "contracting",
+      "evidenceDirection": "stable",
       "previousCandidateId": "trend-7f677ef7b40ab440fe",
-      "signalCountDelta": -1,
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -118,32 +185,11 @@
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-e05219fde397144147",
-      "title": "Jeff Dean's startup raises $1.2B",
-      "previousCandidateId": "trend-3faa7c81fbd40350ab",
+      "lineageId": "lineage-fa2352f0a02d4678ec",
+      "title": "The Best Cyber Monday XR Deals: VR, AR & Smart Glasses",
+      "previousCandidateId": "trend-07cc7b84ace64bc7be",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-03T09:02:14.881Z"
-    },
-    {
-      "lineageId": "lineage-096c68bf4746f08e82",
-      "title": "‘Here I work like a slave’: football star’s letter to Brazilian president from Russian penal colony",
-      "previousCandidateId": "trend-cc18cde3137cc17a4f",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-03T09:02:14.881Z"
-    },
-    {
-      "lineageId": "lineage-67d60cea4ff0c09eca",
-      "title": "Susan Buffett",
-      "previousCandidateId": "trend-cc7418cdd3dd3694e0",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-03T09:02:14.881Z"
-    },
-    {
-      "lineageId": "lineage-b2503458601316ac3c",
-      "title": "Berkshire Hathaway",
-      "previousCandidateId": "trend-83a2466d7b765571ee",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-03T09:02:14.881Z"
+      "lastSeenAt": "2026-12-04T09:56:35.707Z"
     }
   ],
   "notes": [

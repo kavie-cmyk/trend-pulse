@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "trend-history-cycle.v1",
+  "methodologyVersion": "trend-history-04d.v1",
+  "generatedAt": "2026-12-05T01:47:58.551Z",
+  "cycleId": "gh-47463512644-a1",
+  "cyclePurpose": "scheduled",
+  "persistenceEligible": true,
+  "baselineStatePath": "history/production-state.json",
+  "currentTrendSnapshotGeneratedAt": "2026-12-05T01:47:57.970Z",
+  "previousCycleId": "gh-47311047237-a1",
+  "previousSnapshotGeneratedAt": "2026-12-04T09:56:35.707Z",
+  "cycleGapHours": 15.86,
+  "comparisonWindow": "comparable",
+  "persistenceMode": "github-history-branch",
+  "historyBranch": "trend-history",
+  "currentCandidateCount": 6,
+  "currentCorroboratedCount": 0,
+  "trackedLineageCount": 395,
+  "current": [
+    {
+      "lineageId": "lineage-cbfc0b9a6a21895d2a",
+      "candidateId": "trend-f0f9fe1c3cfd93addc",
+      "title": "Stuttering, Hyperventilating, Fascist tries to impress his Chud friends while they abduct someone. It is your legal right to film the crimes of this Paramilitar",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-d3ebc9799eb7bc12c9",
+      "candidateId": "trend-ff1cf5d279003bc06d",
+      "title": "First Poster for \"Spider-Man: Beyond the Spider-Verse\"",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-86c95c3577224806e0",
+      "candidateId": "trend-09ba719217945b32a1",
+      "title": "Client-Side Privacy-First Web Utilities",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-b716a8033ccc239aed",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "utilities",
+          "client side",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "client",
+          "side",
+          "utilities"
+        ],
+        "similarity": 0.5063,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-5d960e6f560cc48883",
+      "candidateId": "trend-a1ce2632ba415a4504",
+      "title": "Client-Side Privacy-First File Tools",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-7fbfb50494c5697d2a",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "file",
+          "client side",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "client",
+          "side",
+          "file",
+          "tools"
+        ],
+        "similarity": 0.6267,
+        "threshold": 0.46
+      }
+    },
+    {
+      "lineageId": "lineage-57aed3f06492cd0a46",
+      "candidateId": "trend-c429f81a72e997bdbb",
+      "title": "Warren Buffett",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-c429f81a72e997bdbb",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "warren",
+          "buffett"
+        ],
+        "titleTokenOverlap": [
+          "warren",
+          "buffett"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-8e97d3e1b2c0701b48",
+      "candidateId": "trend-7f677ef7b40ab440fe",
+      "title": "Michael Caine",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-7f677ef7b40ab440fe",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "michael",
+          "caine"
+        ],
+        "titleTokenOverlap": [
+          "michael",
+          "caine"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    }
+  ],
+  "disappeared": [
+    {
+      "lineageId": "lineage-fa2352f0a02d4678ec",
+      "title": "The Best Cyber Monday XR Deals: VR, AR & Smart Glasses",
+      "previousCandidateId": "trend-07cc7b84ace64bc7be",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-04T09:56:35.707Z"
+    }
+  ],
+  "notes": [
+    "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
+    "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
+    "This is a scheduled cycle and is eligible to advance the canonical production baseline after all verification/build gates pass.",
+    "Evidence direction reflects structural evidence-count/source-family change only. It is not Virality, velocity, acceleration or lifecycle movement.",
+    "A comparison window shorter than six hours is marked too-close-for-cadence and must not be interpreted as the twice-daily production interval.",
+    "Source-native metrics remain excluded from cross-platform trend momentum in 04D."
+  ]
+}
