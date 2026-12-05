@@ -1,130 +1,63 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-05T01:47:58.551Z",
-  "cycleId": "gh-47463512644-a1",
+  "generatedAt": "2026-12-05T16:22:17.369Z",
+  "cycleId": "gh-47541506296-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-05T01:47:57.970Z",
-  "previousCycleId": "gh-47311047237-a1",
-  "previousSnapshotGeneratedAt": "2026-12-04T09:56:35.707Z",
-  "cycleGapHours": 15.86,
+  "currentTrendSnapshotGeneratedAt": "2026-12-05T16:22:16.651Z",
+  "previousCycleId": "gh-47463512644-a1",
+  "previousSnapshotGeneratedAt": "2026-12-05T01:47:57.970Z",
+  "cycleGapHours": 14.57,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 6,
+  "currentCandidateCount": 4,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 395,
+  "trackedLineageCount": 397,
   "current": [
     {
-      "lineageId": "lineage-cbfc0b9a6a21895d2a",
-      "candidateId": "trend-f0f9fe1c3cfd93addc",
-      "title": "Stuttering, Hyperventilating, Fascist tries to impress his Chud friends while they abduct someone. It is your legal right to film the crimes of this Paramilitar",
+      "lineageId": "lineage-7fa47fa6d289de4867",
+      "candidateId": "trend-366e2401b4e89329cc",
+      "title": "Israel's military campaign in Gaza",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
-        "lemmy-world-hot"
+        "bluesky-trends-api"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "lemmy-world-hot"
+        "bluesky-trends-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "social"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-88123bf8d5ecc77f98",
+      "candidateId": "trend-5c4f85b3e386b6fd95",
+      "title": "Agentware 2026 Trap Pack Security Failures",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "dev-forem-trends"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "dev-forem-trends"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
         "community"
       ],
       "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-d3ebc9799eb7bc12c9",
-      "candidateId": "trend-ff1cf5d279003bc06d",
-      "title": "First Poster for \"Spider-Man: Beyond the Spider-Verse\"",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-86c95c3577224806e0",
-      "candidateId": "trend-09ba719217945b32a1",
-      "title": "Client-Side Privacy-First Web Utilities",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-b716a8033ccc239aed",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "utilities",
-          "client side",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "client",
-          "side",
-          "utilities"
-        ],
-        "similarity": 0.5063,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-5d960e6f560cc48883",
-      "candidateId": "trend-a1ce2632ba415a4504",
-      "title": "Client-Side Privacy-First File Tools",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-7fbfb50494c5697d2a",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "file",
-          "client side",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "client",
-          "side",
-          "file",
-          "tools"
-        ],
-        "similarity": 0.6267,
-        "threshold": 0.46
-      }
     },
     {
       "lineageId": "lineage-57aed3f06492cd0a46",
-      "candidateId": "trend-c429f81a72e997bdbb",
+      "candidateId": "trend-674ae918b44b373a65",
       "title": "Warren Buffett",
       "presence": "continuing",
       "evidenceDirection": "stable",
@@ -141,8 +74,8 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "warren",
-          "buffett"
+          "buffett",
+          "warren"
         ],
         "titleTokenOverlap": [
           "warren",
@@ -153,12 +86,12 @@
       }
     },
     {
-      "lineageId": "lineage-8e97d3e1b2c0701b48",
-      "candidateId": "trend-7f677ef7b40ab440fe",
-      "title": "Michael Caine",
-      "presence": "continuing",
+      "lineageId": "lineage-2a4f3eca9a1df71929",
+      "candidateId": "trend-dee4effae29d18ea30",
+      "title": "Jensen Huang",
+      "presence": "reappeared",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-7f677ef7b40ab440fe",
+      "previousCandidateId": "trend-dee4effae29d18ea30",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -171,25 +104,53 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "michael",
-          "caine"
+          "jensen",
+          "huang"
         ],
         "titleTokenOverlap": [
-          "michael",
-          "caine"
+          "jensen",
+          "huang"
         ],
         "similarity": 1,
-        "threshold": 0.38
+        "threshold": 0.46
       }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-fa2352f0a02d4678ec",
-      "title": "The Best Cyber Monday XR Deals: VR, AR & Smart Glasses",
-      "previousCandidateId": "trend-07cc7b84ace64bc7be",
+      "lineageId": "lineage-5d960e6f560cc48883",
+      "title": "Client-Side Privacy-First File Tools",
+      "previousCandidateId": "trend-a1ce2632ba415a4504",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-04T09:56:35.707Z"
+      "lastSeenAt": "2026-12-05T01:47:57.970Z"
+    },
+    {
+      "lineageId": "lineage-86c95c3577224806e0",
+      "title": "Client-Side Privacy-First Web Utilities",
+      "previousCandidateId": "trend-09ba719217945b32a1",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-05T01:47:57.970Z"
+    },
+    {
+      "lineageId": "lineage-8e97d3e1b2c0701b48",
+      "title": "Michael Caine",
+      "previousCandidateId": "trend-7f677ef7b40ab440fe",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-05T01:47:57.970Z"
+    },
+    {
+      "lineageId": "lineage-cbfc0b9a6a21895d2a",
+      "title": "Stuttering, Hyperventilating, Fascist tries to impress his Chud friends while they abduct someone. It is your legal right to film the crimes of this Paramilitar",
+      "previousCandidateId": "trend-f0f9fe1c3cfd93addc",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-05T01:47:57.970Z"
+    },
+    {
+      "lineageId": "lineage-d3ebc9799eb7bc12c9",
+      "title": "First Poster for \"Spider-Man: Beyond the Spider-Verse\"",
+      "previousCandidateId": "trend-ff1cf5d279003bc06d",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-05T01:47:57.970Z"
     }
   ],
   "notes": [
