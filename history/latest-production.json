@@ -1,26 +1,62 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-05T16:22:17.369Z",
-  "cycleId": "gh-47541506296-a1",
+  "generatedAt": "2026-12-06T00:58:21.952Z",
+  "cycleId": "gh-47590491758-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-05T16:22:16.651Z",
-  "previousCycleId": "gh-47463512644-a1",
-  "previousSnapshotGeneratedAt": "2026-12-05T01:47:57.970Z",
-  "cycleGapHours": 14.57,
+  "currentTrendSnapshotGeneratedAt": "2026-12-06T00:58:21.394Z",
+  "previousCycleId": "gh-47541506296-a1",
+  "previousSnapshotGeneratedAt": "2026-12-05T16:22:16.651Z",
+  "cycleGapHours": 8.6,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 4,
-  "currentCorroboratedCount": 0,
-  "trackedLineageCount": 397,
+  "currentCandidateCount": 6,
+  "currentCorroboratedCount": 1,
+  "trackedLineageCount": 398,
   "current": [
     {
-      "lineageId": "lineage-7fa47fa6d289de4867",
-      "candidateId": "trend-366e2401b4e89329cc",
-      "title": "Israel's military campaign in Gaza",
+      "lineageId": "lineage-2a4f3eca9a1df71929",
+      "candidateId": "trend-58a6bb8065e8e2f221",
+      "title": "Jensen Huang",
+      "presence": "continuing",
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-dee4effae29d18ea30",
+      "signalCountDelta": 1,
+      "independentSourceDelta": 1,
+      "independentSourceFamilyDelta": 1,
+      "sourceIdsAdded": [
+        "techcrunch-rss"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "techcrunch-rss"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "publisher"
+      ],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "jensen",
+          "huang"
+        ],
+        "titleTokenOverlap": [
+          "jensen",
+          "huang"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-55785e18803f72b54c",
+      "candidateId": "trend-66f02cf32c03766a14",
+      "title": "Texas vs. Georgia SEC Championship",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -37,23 +73,101 @@
       "independentSourceFamiliesRemoved": []
     },
     {
+      "lineageId": "lineage-ae256377ce5ee532b3",
+      "candidateId": "trend-052777da6497a9d4ea",
+      "title": "Jamiroquai",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-e930e8286d9ab18dfc",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "titty",
+          "wizard",
+          "shitpost",
+          "lemmy"
+        ],
+        "titleTokenOverlap": [],
+        "similarity": 0.76,
+        "threshold": 0.46
+      }
+    },
+    {
       "lineageId": "lineage-88123bf8d5ecc77f98",
       "candidateId": "trend-5c4f85b3e386b6fd95",
       "title": "Agentware 2026 Trap Pack Security Failures",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "dev-forem-trends"
-      ],
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-5c4f85b3e386b6fd95",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "dev-forem-trends"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "agentware",
+          "trap",
+          "pack",
+          "security",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "agentware",
+          "2026",
+          "trap",
+          "pack",
+          "security",
+          "failures"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-2cab7ceb7ba535dbbd",
+      "candidateId": "trend-ca2e9211f7b5653aee",
+      "title": "Evaluating AI Agents",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-f98272a0ee955833ab",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "agents",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "agents"
+        ],
+        "similarity": 0.504,
+        "threshold": 0.46
+      }
     },
     {
       "lineageId": "lineage-57aed3f06492cd0a46",
@@ -61,7 +175,7 @@
       "title": "Warren Buffett",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-c429f81a72e997bdbb",
+      "previousCandidateId": "trend-674ae918b44b373a65",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -84,73 +198,15 @@
         "similarity": 1,
         "threshold": 0.38
       }
-    },
-    {
-      "lineageId": "lineage-2a4f3eca9a1df71929",
-      "candidateId": "trend-dee4effae29d18ea30",
-      "title": "Jensen Huang",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-dee4effae29d18ea30",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "jensen",
-          "huang"
-        ],
-        "titleTokenOverlap": [
-          "jensen",
-          "huang"
-        ],
-        "similarity": 1,
-        "threshold": 0.46
-      }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-5d960e6f560cc48883",
-      "title": "Client-Side Privacy-First File Tools",
-      "previousCandidateId": "trend-a1ce2632ba415a4504",
+      "lineageId": "lineage-7fa47fa6d289de4867",
+      "title": "Israel's military campaign in Gaza",
+      "previousCandidateId": "trend-366e2401b4e89329cc",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-05T01:47:57.970Z"
-    },
-    {
-      "lineageId": "lineage-86c95c3577224806e0",
-      "title": "Client-Side Privacy-First Web Utilities",
-      "previousCandidateId": "trend-09ba719217945b32a1",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-05T01:47:57.970Z"
-    },
-    {
-      "lineageId": "lineage-8e97d3e1b2c0701b48",
-      "title": "Michael Caine",
-      "previousCandidateId": "trend-7f677ef7b40ab440fe",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-05T01:47:57.970Z"
-    },
-    {
-      "lineageId": "lineage-cbfc0b9a6a21895d2a",
-      "title": "Stuttering, Hyperventilating, Fascist tries to impress his Chud friends while they abduct someone. It is your legal right to film the crimes of this Paramilitar",
-      "previousCandidateId": "trend-f0f9fe1c3cfd93addc",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-05T01:47:57.970Z"
-    },
-    {
-      "lineageId": "lineage-d3ebc9799eb7bc12c9",
-      "title": "First Poster for \"Spider-Man: Beyond the Spider-Verse\"",
-      "previousCandidateId": "trend-ff1cf5d279003bc06d",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-05T01:47:57.970Z"
+      "lastSeenAt": "2026-12-05T16:22:16.651Z"
     }
   ],
   "notes": [
