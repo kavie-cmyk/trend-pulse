@@ -1,43 +1,37 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-06T00:58:21.952Z",
-  "cycleId": "gh-47590491758-a1",
+  "generatedAt": "2026-12-06T16:22:34.836Z",
+  "cycleId": "gh-47672527330-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-06T00:58:21.394Z",
-  "previousCycleId": "gh-47541506296-a1",
-  "previousSnapshotGeneratedAt": "2026-12-05T16:22:16.651Z",
-  "cycleGapHours": 8.6,
+  "currentTrendSnapshotGeneratedAt": "2026-12-06T16:22:34.127Z",
+  "previousCycleId": "gh-47590491758-a1",
+  "previousSnapshotGeneratedAt": "2026-12-06T00:58:21.394Z",
+  "cycleGapHours": 15.4,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 6,
+  "currentCandidateCount": 5,
   "currentCorroboratedCount": 1,
-  "trackedLineageCount": 398,
+  "trackedLineageCount": 400,
   "current": [
     {
       "lineageId": "lineage-2a4f3eca9a1df71929",
       "candidateId": "trend-58a6bb8065e8e2f221",
       "title": "Jensen Huang",
       "presence": "continuing",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-dee4effae29d18ea30",
-      "signalCountDelta": 1,
-      "independentSourceDelta": 1,
-      "independentSourceFamilyDelta": 1,
-      "sourceIdsAdded": [
-        "techcrunch-rss"
-      ],
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-58a6bb8065e8e2f221",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "techcrunch-rss"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "publisher"
-      ],
+      "independentSourceFamiliesAdded": [],
       "independentSourceFamiliesRemoved": [],
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
@@ -54,9 +48,30 @@
       }
     },
     {
-      "lineageId": "lineage-55785e18803f72b54c",
-      "candidateId": "trend-66f02cf32c03766a14",
-      "title": "Texas vs. Georgia SEC Championship",
+      "lineageId": "lineage-d6dbf38aa3b17cce96",
+      "candidateId": "trend-5298d817d8cec9f80a",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "hacker-news-api",
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "hacker-news-api",
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-9d44f01a4985d0967e",
+      "candidateId": "trend-5216f2375f4c3b0b06",
+      "title": "Todd Blanche defends Nvidia",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -73,105 +88,8 @@
       "independentSourceFamiliesRemoved": []
     },
     {
-      "lineageId": "lineage-ae256377ce5ee532b3",
-      "candidateId": "trend-052777da6497a9d4ea",
-      "title": "Jamiroquai",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-e930e8286d9ab18dfc",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "titty",
-          "wizard",
-          "shitpost",
-          "lemmy"
-        ],
-        "titleTokenOverlap": [],
-        "similarity": 0.76,
-        "threshold": 0.46
-      }
-    },
-    {
-      "lineageId": "lineage-88123bf8d5ecc77f98",
-      "candidateId": "trend-5c4f85b3e386b6fd95",
-      "title": "Agentware 2026 Trap Pack Security Failures",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-5c4f85b3e386b6fd95",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "agentware",
-          "trap",
-          "pack",
-          "security",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "agentware",
-          "2026",
-          "trap",
-          "pack",
-          "security",
-          "failures"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-2cab7ceb7ba535dbbd",
-      "candidateId": "trend-ca2e9211f7b5653aee",
-      "title": "Evaluating AI Agents",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-f98272a0ee955833ab",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "agents",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "agents"
-        ],
-        "similarity": 0.504,
-        "threshold": 0.46
-      }
-    },
-    {
       "lineageId": "lineage-57aed3f06492cd0a46",
-      "candidateId": "trend-674ae918b44b373a65",
+      "candidateId": "trend-c429f81a72e997bdbb",
       "title": "Warren Buffett",
       "presence": "continuing",
       "evidenceDirection": "stable",
@@ -188,8 +106,8 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "buffett",
-          "warren"
+          "warren",
+          "buffett"
         ],
         "titleTokenOverlap": [
           "warren",
@@ -198,15 +116,66 @@
         "similarity": 1,
         "threshold": 0.38
       }
+    },
+    {
+      "lineageId": "lineage-aaca764b005304c4d3",
+      "candidateId": "trend-92b427adbbb41f6340",
+      "title": "Thành phố Hồ Chí Minh",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "minh",
+          "chi"
+        ],
+        "titleTokenOverlap": [
+          "chi",
+          "minh"
+        ],
+        "similarity": 0.88,
+        "threshold": 0.46
+      }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-7fa47fa6d289de4867",
-      "title": "Israel's military campaign in Gaza",
-      "previousCandidateId": "trend-366e2401b4e89329cc",
+      "lineageId": "lineage-ae256377ce5ee532b3",
+      "title": "Jamiroquai",
+      "previousCandidateId": "trend-052777da6497a9d4ea",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-05T16:22:16.651Z"
+      "lastSeenAt": "2026-12-06T00:58:21.394Z"
+    },
+    {
+      "lineageId": "lineage-2cab7ceb7ba535dbbd",
+      "title": "Evaluating AI Agents",
+      "previousCandidateId": "trend-ca2e9211f7b5653aee",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-06T00:58:21.394Z"
+    },
+    {
+      "lineageId": "lineage-88123bf8d5ecc77f98",
+      "title": "Agentware 2026 Trap Pack Security Failures",
+      "previousCandidateId": "trend-5c4f85b3e386b6fd95",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-06T00:58:21.394Z"
+    },
+    {
+      "lineageId": "lineage-55785e18803f72b54c",
+      "title": "Texas vs. Georgia SEC Championship",
+      "previousCandidateId": "trend-66f02cf32c03766a14",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-06T00:58:21.394Z"
     }
   ],
   "notes": [
