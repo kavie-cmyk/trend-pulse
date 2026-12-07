@@ -1,29 +1,48 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-07T01:13:05.875Z",
-  "cycleId": "gh-47727424036-a1",
+  "generatedAt": "2026-12-07T20:46:25.702Z",
+  "cycleId": "gh-47915026055-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-07T01:13:05.284Z",
-  "previousCycleId": "gh-47672527330-a1",
-  "previousSnapshotGeneratedAt": "2026-12-06T16:22:34.127Z",
-  "cycleGapHours": 8.84,
-  "comparisonWindow": "comparable",
+  "currentTrendSnapshotGeneratedAt": "2026-12-07T20:46:25.019Z",
+  "previousCycleId": "gh-47727424036-a1",
+  "previousSnapshotGeneratedAt": "2026-12-07T01:13:05.284Z",
+  "cycleGapHours": 19.56,
+  "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 3,
-  "currentCorroboratedCount": 1,
-  "trackedLineageCount": 400,
+  "currentCandidateCount": 4,
+  "currentCorroboratedCount": 0,
+  "trackedLineageCount": 401,
   "current": [
     {
-      "lineageId": "lineage-2a4f3eca9a1df71929",
-      "candidateId": "trend-58a6bb8065e8e2f221",
-      "title": "Jensen Huang",
-      "presence": "continuing",
+      "lineageId": "lineage-951c28c11ba069685a",
+      "candidateId": "trend-96b9d619df9e16f992",
+      "title": "MiniMax-AI/MFlashKV",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "github-rest-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "github-rest-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-2cab7ceb7ba535dbbd",
+      "candidateId": "trend-cb4896eba973fde182",
+      "title": "Evaluating AI Agents",
+      "presence": "reappeared",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-58a6bb8065e8e2f221",
+      "previousCandidateId": "trend-ca2e9211f7b5653aee",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -36,12 +55,14 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "jensen",
-          "huang"
+          "evaluating",
+          "agents",
+          "community",
+          "dev"
         ],
         "titleTokenOverlap": [
-          "jensen",
-          "huang"
+          "evaluating",
+          "agents"
         ],
         "similarity": 1,
         "threshold": 0.38
@@ -79,8 +100,8 @@
     },
     {
       "lineageId": "lineage-aaca764b005304c4d3",
-      "candidateId": "trend-92b427adbbb41f6340",
-      "title": "Thành phố Hồ Chí Minh",
+      "candidateId": "trend-3b9c40ea98b7065c5c",
+      "title": "Hồ Chí Minh",
       "presence": "continuing",
       "evidenceDirection": "stable",
       "previousCandidateId": "trend-92b427adbbb41f6340",
@@ -96,34 +117,25 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "minh",
-          "chi"
-        ],
-        "titleTokenOverlap": [
-          "thanh",
-          "pho",
           "chi",
           "minh"
         ],
-        "similarity": 1,
+        "titleTokenOverlap": [
+          "chi",
+          "minh"
+        ],
+        "similarity": 0.88,
         "threshold": 0.38
       }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-d6dbf38aa3b17cce96",
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "previousCandidateId": "trend-5298d817d8cec9f80a",
+      "lineageId": "lineage-2a4f3eca9a1df71929",
+      "title": "Jensen Huang",
+      "previousCandidateId": "trend-58a6bb8065e8e2f221",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-06T16:22:34.127Z"
-    },
-    {
-      "lineageId": "lineage-9d44f01a4985d0967e",
-      "title": "Todd Blanche defends Nvidia",
-      "previousCandidateId": "trend-5216f2375f4c3b0b06",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-06T16:22:34.127Z"
+      "lastSeenAt": "2026-12-07T01:13:05.284Z"
     }
   ],
   "notes": [
