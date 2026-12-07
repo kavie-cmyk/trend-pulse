@@ -1,19 +1,19 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-06T16:22:34.836Z",
-  "cycleId": "gh-47672527330-a1",
+  "generatedAt": "2026-12-07T01:13:05.875Z",
+  "cycleId": "gh-47727424036-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-06T16:22:34.127Z",
-  "previousCycleId": "gh-47590491758-a1",
-  "previousSnapshotGeneratedAt": "2026-12-06T00:58:21.394Z",
-  "cycleGapHours": 15.4,
+  "currentTrendSnapshotGeneratedAt": "2026-12-07T01:13:05.284Z",
+  "previousCycleId": "gh-47672527330-a1",
+  "previousSnapshotGeneratedAt": "2026-12-06T16:22:34.127Z",
+  "cycleGapHours": 8.84,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 5,
+  "currentCandidateCount": 3,
   "currentCorroboratedCount": 1,
   "trackedLineageCount": 400,
   "current": [
@@ -48,52 +48,12 @@
       }
     },
     {
-      "lineageId": "lineage-d6dbf38aa3b17cce96",
-      "candidateId": "trend-5298d817d8cec9f80a",
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "hacker-news-api",
-        "lemmy-world-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "hacker-news-api",
-        "lemmy-world-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-9d44f01a4985d0967e",
-      "candidateId": "trend-5216f2375f4c3b0b06",
-      "title": "Todd Blanche defends Nvidia",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "bluesky-trends-api"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "bluesky-trends-api"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "social"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
       "lineageId": "lineage-57aed3f06492cd0a46",
       "candidateId": "trend-c429f81a72e997bdbb",
       "title": "Warren Buffett",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-674ae918b44b373a65",
+      "previousCandidateId": "trend-c429f81a72e997bdbb",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -121,9 +81,9 @@
       "lineageId": "lineage-aaca764b005304c4d3",
       "candidateId": "trend-92b427adbbb41f6340",
       "title": "Thành phố Hồ Chí Minh",
-      "presence": "reappeared",
+      "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
+      "previousCandidateId": "trend-92b427adbbb41f6340",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -140,42 +100,30 @@
           "chi"
         ],
         "titleTokenOverlap": [
+          "thanh",
+          "pho",
           "chi",
           "minh"
         ],
-        "similarity": 0.88,
-        "threshold": 0.46
+        "similarity": 1,
+        "threshold": 0.38
       }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-ae256377ce5ee532b3",
-      "title": "Jamiroquai",
-      "previousCandidateId": "trend-052777da6497a9d4ea",
+      "lineageId": "lineage-d6dbf38aa3b17cce96",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "previousCandidateId": "trend-5298d817d8cec9f80a",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-06T00:58:21.394Z"
+      "lastSeenAt": "2026-12-06T16:22:34.127Z"
     },
     {
-      "lineageId": "lineage-2cab7ceb7ba535dbbd",
-      "title": "Evaluating AI Agents",
-      "previousCandidateId": "trend-ca2e9211f7b5653aee",
+      "lineageId": "lineage-9d44f01a4985d0967e",
+      "title": "Todd Blanche defends Nvidia",
+      "previousCandidateId": "trend-5216f2375f4c3b0b06",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-06T00:58:21.394Z"
-    },
-    {
-      "lineageId": "lineage-88123bf8d5ecc77f98",
-      "title": "Agentware 2026 Trap Pack Security Failures",
-      "previousCandidateId": "trend-5c4f85b3e386b6fd95",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-06T00:58:21.394Z"
-    },
-    {
-      "lineageId": "lineage-55785e18803f72b54c",
-      "title": "Texas vs. Georgia SEC Championship",
-      "previousCandidateId": "trend-66f02cf32c03766a14",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-06T00:58:21.394Z"
+      "lastSeenAt": "2026-12-06T16:22:34.127Z"
     }
   ],
   "notes": [
