@@ -1,21 +1,21 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-08T19:32:01.075Z",
-  "cycleId": "gh-48142852539-a1",
+  "generatedAt": "2026-12-09T22:26:21.668Z",
+  "cycleId": "gh-48419991653-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-08T19:32:00.350Z",
-  "previousCycleId": "gh-47915026055-a1",
-  "previousSnapshotGeneratedAt": "2026-12-07T20:46:25.019Z",
-  "cycleGapHours": 22.76,
+  "currentTrendSnapshotGeneratedAt": "2026-12-09T22:26:20.779Z",
+  "previousCycleId": "gh-48142852539-a1",
+  "previousSnapshotGeneratedAt": "2026-12-08T19:32:00.350Z",
+  "cycleGapHours": 26.91,
   "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 4,
+  "currentCandidateCount": 5,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 402,
+  "trackedLineageCount": 404,
   "current": [
     {
       "lineageId": "lineage-951c28c11ba069685a",
@@ -47,17 +47,17 @@
       }
     },
     {
-      "lineageId": "lineage-f76a91e113ae308e86",
-      "candidateId": "trend-c5699783e16d8dc1e7",
-      "title": "Client-Side Zero-Upload File Tools",
+      "lineageId": "lineage-48356b46b9009e8d15",
+      "candidateId": "trend-bec18906c737d9d0e9",
+      "title": "Frosty’s Carrot [Extra Fabulous Comics]",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
-        "dev-forem-trends"
+        "lemmy-world-hot"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "dev-forem-trends"
+        "lemmy-world-hot"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
@@ -66,12 +66,12 @@
       "independentSourceFamiliesRemoved": []
     },
     {
-      "lineageId": "lineage-2cab7ceb7ba535dbbd",
-      "candidateId": "trend-fcedfc9d1d4cfe751c",
-      "title": "Evaluating AI Agents",
+      "lineageId": "lineage-f76a91e113ae308e86",
+      "candidateId": "trend-56236459a9a7f376ea",
+      "title": "Zero-Upload Browser-Based File Tools",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-cb4896eba973fde182",
+      "previousCandidateId": "trend-c5699783e16d8dc1e7",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -84,23 +84,44 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "evaluating",
-          "agents",
+          "zero upload",
+          "tools",
           "dev",
           "community"
         ],
         "titleTokenOverlap": [
-          "evaluating",
-          "agents"
+          "zero",
+          "upload",
+          "file",
+          "tools"
         ],
-        "similarity": 1,
+        "similarity": 0.6267,
         "threshold": 0.38
       }
     },
     {
+      "lineageId": "lineage-763489847aaeee2d4d",
+      "candidateId": "trend-d3466888ffe8a0a9ef",
+      "title": "Jun Maeda",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
       "lineageId": "lineage-aaca764b005304c4d3",
       "candidateId": "trend-3b9c40ea98b7065c5c",
-      "title": "Hồ Chí Minh",
+      "title": "Thành phố Hồ Chí Minh",
       "presence": "continuing",
       "evidenceDirection": "stable",
       "previousCandidateId": "trend-3b9c40ea98b7065c5c",
@@ -123,18 +144,18 @@
           "chi",
           "minh"
         ],
-        "similarity": 1,
+        "similarity": 0.88,
         "threshold": 0.38
       }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-57aed3f06492cd0a46",
-      "title": "Warren Buffett",
-      "previousCandidateId": "trend-c429f81a72e997bdbb",
+      "lineageId": "lineage-2cab7ceb7ba535dbbd",
+      "title": "Evaluating AI Agents",
+      "previousCandidateId": "trend-fcedfc9d1d4cfe751c",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-07T20:46:25.019Z"
+      "lastSeenAt": "2026-12-08T19:32:00.350Z"
     }
   ],
   "notes": [
