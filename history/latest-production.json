@@ -1,63 +1,72 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-09T22:26:21.668Z",
-  "cycleId": "gh-48419991653-a1",
+  "generatedAt": "2026-12-11T00:10:32.335Z",
+  "cycleId": "gh-48678983258-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-09T22:26:20.779Z",
-  "previousCycleId": "gh-48142852539-a1",
-  "previousSnapshotGeneratedAt": "2026-12-08T19:32:00.350Z",
-  "cycleGapHours": 26.91,
+  "currentTrendSnapshotGeneratedAt": "2026-12-11T00:10:31.722Z",
+  "previousCycleId": "gh-48419991653-a1",
+  "previousSnapshotGeneratedAt": "2026-12-09T22:26:20.779Z",
+  "cycleGapHours": 25.74,
   "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 5,
+  "currentCandidateCount": 4,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 404,
+  "trackedLineageCount": 407,
   "current": [
     {
-      "lineageId": "lineage-951c28c11ba069685a",
-      "candidateId": "trend-96b9d619df9e16f992",
-      "title": "MiniMax-AI/MFlashKV",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-96b9d619df9e16f992",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "minimax ai"
-        ],
-        "titleTokenOverlap": [
-          "minimax",
-          "mflashkv"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-48356b46b9009e8d15",
-      "candidateId": "trend-bec18906c737d9d0e9",
-      "title": "Frosty’s Carrot [Extra Fabulous Comics]",
+      "lineageId": "lineage-7627f50e8325d542bb",
+      "candidateId": "trend-a0bfa77c5450a53c03",
+      "title": "51bodila/quant-trading-math",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
-        "lemmy-world-hot"
+        "github-rest-api"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "lemmy-world-hot"
+        "github-rest-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-0b6104aa8ac4d6d591",
+      "candidateId": "trend-d8365abe77a62eea98",
+      "title": "Kash Patel names Trump FBI agent",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "social"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-7ab5defd529b3ce9c4",
+      "candidateId": "trend-3e27c75e28bda1f177",
+      "title": "Sentry Agent Tracing Challenge",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "dev-forem-trends"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "dev-forem-trends"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
@@ -67,11 +76,11 @@
     },
     {
       "lineageId": "lineage-f76a91e113ae308e86",
-      "candidateId": "trend-56236459a9a7f376ea",
+      "candidateId": "trend-fbf877d1447af843fe",
       "title": "Zero-Upload Browser-Based File Tools",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-c5699783e16d8dc1e7",
+      "previousCandidateId": "trend-56236459a9a7f376ea",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -84,78 +93,53 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "zero upload",
           "tools",
+          "zero upload",
+          "file",
           "dev",
           "community"
         ],
         "titleTokenOverlap": [
           "zero",
           "upload",
+          "browser",
+          "based",
           "file",
           "tools"
         ],
-        "similarity": 0.6267,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-763489847aaeee2d4d",
-      "candidateId": "trend-d3466888ffe8a0a9ef",
-      "title": "Jun Maeda",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "culture"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-aaca764b005304c4d3",
-      "candidateId": "trend-3b9c40ea98b7065c5c",
-      "title": "Thành phố Hồ Chí Minh",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "chi",
-          "minh"
-        ],
-        "titleTokenOverlap": [
-          "chi",
-          "minh"
-        ],
-        "similarity": 0.88,
+        "similarity": 1,
         "threshold": 0.38
       }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-2cab7ceb7ba535dbbd",
-      "title": "Evaluating AI Agents",
-      "previousCandidateId": "trend-fcedfc9d1d4cfe751c",
+      "lineageId": "lineage-aaca764b005304c4d3",
+      "title": "Thành phố Hồ Chí Minh",
+      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-08T19:32:00.350Z"
+      "lastSeenAt": "2026-12-09T22:26:20.779Z"
+    },
+    {
+      "lineageId": "lineage-951c28c11ba069685a",
+      "title": "MiniMax-AI/MFlashKV",
+      "previousCandidateId": "trend-96b9d619df9e16f992",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-09T22:26:20.779Z"
+    },
+    {
+      "lineageId": "lineage-48356b46b9009e8d15",
+      "title": "Frosty’s Carrot [Extra Fabulous Comics]",
+      "previousCandidateId": "trend-bec18906c737d9d0e9",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-09T22:26:20.779Z"
+    },
+    {
+      "lineageId": "lineage-763489847aaeee2d4d",
+      "title": "Jun Maeda",
+      "previousCandidateId": "trend-d3466888ffe8a0a9ef",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-09T22:26:20.779Z"
     }
   ],
   "notes": [
