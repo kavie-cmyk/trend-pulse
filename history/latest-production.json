@@ -1,95 +1,30 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-12T00:29:35.252Z",
-  "cycleId": "gh-48906009952-a1",
+  "generatedAt": "2026-12-12T23:05:57.365Z",
+  "cycleId": "gh-49038020417-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-12T00:29:34.657Z",
-  "previousCycleId": "gh-48678983258-a1",
-  "previousSnapshotGeneratedAt": "2026-12-11T00:10:31.722Z",
-  "cycleGapHours": 24.32,
+  "currentTrendSnapshotGeneratedAt": "2026-12-12T23:05:56.698Z",
+  "previousCycleId": "gh-48906009952-a1",
+  "previousSnapshotGeneratedAt": "2026-12-12T00:29:34.657Z",
+  "cycleGapHours": 22.61,
   "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 7,
+  "currentCandidateCount": 11,
   "currentCorroboratedCount": 1,
-  "trackedLineageCount": 408,
+  "trackedLineageCount": 413,
   "current": [
     {
       "lineageId": "lineage-98a99bfee9ba0dacbf",
       "candidateId": "trend-e3f65cfc87a73d190d",
       "title": "Ba startup 'kỳ lân' trên 1 tỷ USD của Việt Nam",
-      "presence": "reappeared",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-98b5bc9812d66d5b92",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 1,
-      "independentSourceFamilyDelta": 1,
-      "sourceIdsAdded": [
-        "vnexpress-tech-rss"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "vnexpress-tech-rss"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "publisher"
-      ],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "viet",
-          "nam"
-        ],
-        "titleTokenOverlap": [
-          "viet",
-          "nam"
-        ],
-        "similarity": 0.82,
-        "threshold": 0.46
-      }
-    },
-    {
-      "lineageId": "lineage-ae256377ce5ee532b3",
-      "candidateId": "trend-e930e8286d9ab18dfc",
-      "title": "Me_IRL",
-      "presence": "reappeared",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-052777da6497a9d4ea",
-      "signalCountDelta": 1,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "titty",
-          "wizard",
-          "lemmy",
-          "shitpost"
-        ],
-        "titleTokenOverlap": [],
-        "similarity": 0.76,
-        "threshold": 0.46
-      }
-    },
-    {
-      "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-6ecae63b10f4a71c4f",
-      "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-3e27c75e28bda1f177",
-      "signalCountDelta": 1,
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-e3f65cfc87a73d190d",
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -101,30 +36,28 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "sentry",
-          "tracing",
-          "agent",
-          "dev",
-          "community"
+          "viet",
+          "nam"
         ],
         "titleTokenOverlap": [
-          "sentry",
-          "agent",
-          "tracing",
-          "challenge"
+          "startup",
+          "lan",
+          "usd",
+          "viet",
+          "nam"
         ],
-        "similarity": 0.8733,
+        "similarity": 1,
         "threshold": 0.38
       }
     },
     {
       "lineageId": "lineage-7627f50e8325d542bb",
-      "candidateId": "trend-a0bfa77c5450a53c03",
-      "title": "51bodila/all-uncensored-ai",
+      "candidateId": "trend-290b65b3028f02cf2b",
+      "title": "51bodila/quant-trading-math",
       "presence": "continuing",
-      "evidenceDirection": "stable",
+      "evidenceDirection": "expanding",
       "previousCandidateId": "trend-a0bfa77c5450a53c03",
-      "signalCountDelta": 0,
+      "signalCountDelta": 1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -143,14 +76,102 @@
         "titleTokenOverlap": [
           "51bodila"
         ],
-        "similarity": 0.8,
+        "similarity": 0.496,
         "threshold": 0.38
       }
+    },
+    {
+      "lineageId": "lineage-7ab5defd529b3ce9c4",
+      "candidateId": "trend-0f733d5db64e9ec29b",
+      "title": "Sentry AI Agent Tracing Challenge",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-6ecae63b10f4a71c4f",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "sentry",
+          "tracing",
+          "agent",
+          "dev",
+          "community",
+          "challenge"
+        ],
+        "titleTokenOverlap": [
+          "sentry",
+          "agent",
+          "tracing",
+          "challenge"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-42495083e22a1212cd",
+      "candidateId": "trend-4f9579675f1a776d1e",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "hacker-news-api",
+        "techcrunch-rss"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "techcrunch-rss"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "publisher"
+      ],
+      "independentSourceFamiliesRemoved": []
     },
     {
       "lineageId": "lineage-343f02f2115063e954",
       "candidateId": "trend-e1ca531b4f7948097b",
       "title": "RitOnchain/awesome-claude-trading",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-e1ca531b4f7948097b",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "ritonchain",
+          "programming python"
+        ],
+        "titleTokenOverlap": [
+          "ritonchain",
+          "awesome",
+          "claude",
+          "trading"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-f6e1e4611aceff1a4c",
+      "candidateId": "trend-4e73037cc3ce889c44",
+      "title": "anomalyco/tear",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -167,12 +188,31 @@
       "independentSourceFamiliesRemoved": []
     },
     {
+      "lineageId": "lineage-e9b8eb8e99b0fa227e",
+      "candidateId": "trend-3cb7ddabf311283532",
+      "title": "Hmm.. 🤔",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
       "lineageId": "lineage-f76a91e113ae308e86",
-      "candidateId": "trend-09ae545d519e163bc5",
+      "candidateId": "trend-56236459a9a7f376ea",
       "title": "Zero-Upload Browser-Based File Tools",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-fbf877d1447af843fe",
+      "previousCandidateId": "trend-09ae545d519e163bc5",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -186,8 +226,8 @@
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
           "zero upload",
-          "file",
           "tools",
+          "file",
           "dev",
           "community"
         ],
@@ -204,10 +244,48 @@
       }
     },
     {
+      "lineageId": "lineage-bdde9df59540fe964e",
+      "candidateId": "trend-0c7c19f01e1b01cee6",
+      "title": "How can I access annotations applied to type aliases using reflection?",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "stackoverflow-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "stackoverflow-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-83081c3c1beb3e66de",
+      "candidateId": "trend-3d5e7bf9bdafa8bfc7",
+      "title": "Benjamin Netanyahu",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
       "lineageId": "lineage-aaca764b005304c4d3",
       "candidateId": "trend-3b9c40ea98b7065c5c",
       "title": "Thành phố Hồ Chí Minh",
-      "presence": "reappeared",
+      "presence": "continuing",
       "evidenceDirection": "stable",
       "previousCandidateId": "trend-3b9c40ea98b7065c5c",
       "signalCountDelta": 0,
@@ -238,11 +316,11 @@
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-0b6104aa8ac4d6d591",
-      "title": "Kash Patel names Trump FBI agent",
-      "previousCandidateId": "trend-d8365abe77a62eea98",
+      "lineageId": "lineage-ae256377ce5ee532b3",
+      "title": "Me_IRL",
+      "previousCandidateId": "trend-e930e8286d9ab18dfc",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-11T00:10:31.722Z"
+      "lastSeenAt": "2026-12-12T00:29:34.657Z"
     }
   ],
   "notes": [
