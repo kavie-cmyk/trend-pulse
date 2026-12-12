@@ -1,86 +1,129 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-11T00:10:32.335Z",
-  "cycleId": "gh-48678983258-a1",
+  "generatedAt": "2026-12-12T00:29:35.252Z",
+  "cycleId": "gh-48906009952-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-11T00:10:31.722Z",
-  "previousCycleId": "gh-48419991653-a1",
-  "previousSnapshotGeneratedAt": "2026-12-09T22:26:20.779Z",
-  "cycleGapHours": 25.74,
+  "currentTrendSnapshotGeneratedAt": "2026-12-12T00:29:34.657Z",
+  "previousCycleId": "gh-48678983258-a1",
+  "previousSnapshotGeneratedAt": "2026-12-11T00:10:31.722Z",
+  "cycleGapHours": 24.32,
   "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 4,
-  "currentCorroboratedCount": 0,
-  "trackedLineageCount": 407,
+  "currentCandidateCount": 7,
+  "currentCorroboratedCount": 1,
+  "trackedLineageCount": 408,
   "current": [
     {
-      "lineageId": "lineage-7627f50e8325d542bb",
-      "candidateId": "trend-a0bfa77c5450a53c03",
-      "title": "51bodila/quant-trading-math",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
+      "lineageId": "lineage-98a99bfee9ba0dacbf",
+      "candidateId": "trend-e3f65cfc87a73d190d",
+      "title": "Ba startup 'kỳ lân' trên 1 tỷ USD của Việt Nam",
+      "presence": "reappeared",
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-98b5bc9812d66d5b92",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 1,
+      "independentSourceFamilyDelta": 1,
       "sourceIdsAdded": [
-        "github-rest-api"
+        "vnexpress-tech-rss"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "github-rest-api"
+        "vnexpress-tech-rss"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
-        "community"
+        "publisher"
       ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "viet",
+          "nam"
+        ],
+        "titleTokenOverlap": [
+          "viet",
+          "nam"
+        ],
+        "similarity": 0.82,
+        "threshold": 0.46
+      }
     },
     {
-      "lineageId": "lineage-0b6104aa8ac4d6d591",
-      "candidateId": "trend-d8365abe77a62eea98",
-      "title": "Kash Patel names Trump FBI agent",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "bluesky-trends-api"
-      ],
+      "lineageId": "lineage-ae256377ce5ee532b3",
+      "candidateId": "trend-e930e8286d9ab18dfc",
+      "title": "Me_IRL",
+      "presence": "reappeared",
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-052777da6497a9d4ea",
+      "signalCountDelta": 1,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "bluesky-trends-api"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "social"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "titty",
+          "wizard",
+          "lemmy",
+          "shitpost"
+        ],
+        "titleTokenOverlap": [],
+        "similarity": 0.76,
+        "threshold": 0.46
+      }
     },
     {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-3e27c75e28bda1f177",
+      "candidateId": "trend-6ecae63b10f4a71c4f",
       "title": "Sentry Agent Tracing Challenge",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "dev-forem-trends"
-      ],
+      "presence": "continuing",
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-3e27c75e28bda1f177",
+      "signalCountDelta": 1,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "dev-forem-trends"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "sentry",
+          "tracing",
+          "agent",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "sentry",
+          "agent",
+          "tracing",
+          "challenge"
+        ],
+        "similarity": 0.8733,
+        "threshold": 0.38
+      }
     },
     {
-      "lineageId": "lineage-f76a91e113ae308e86",
-      "candidateId": "trend-fbf877d1447af843fe",
-      "title": "Zero-Upload Browser-Based File Tools",
+      "lineageId": "lineage-7627f50e8325d542bb",
+      "candidateId": "trend-a0bfa77c5450a53c03",
+      "title": "51bodila/all-uncensored-ai",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-56236459a9a7f376ea",
+      "previousCandidateId": "trend-a0bfa77c5450a53c03",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -93,9 +136,58 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "tools",
+          "51bodila",
+          "python",
+          "programming python"
+        ],
+        "titleTokenOverlap": [
+          "51bodila"
+        ],
+        "similarity": 0.8,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-343f02f2115063e954",
+      "candidateId": "trend-e1ca531b4f7948097b",
+      "title": "RitOnchain/awesome-claude-trading",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "github-rest-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "github-rest-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-f76a91e113ae308e86",
+      "candidateId": "trend-09ae545d519e163bc5",
+      "title": "Zero-Upload Browser-Based File Tools",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-fbf877d1447af843fe",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
           "zero upload",
           "file",
+          "tools",
           "dev",
           "community"
         ],
@@ -110,36 +202,47 @@
         "similarity": 1,
         "threshold": 0.38
       }
+    },
+    {
+      "lineageId": "lineage-aaca764b005304c4d3",
+      "candidateId": "trend-3b9c40ea98b7065c5c",
+      "title": "Thành phố Hồ Chí Minh",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "chi",
+          "minh"
+        ],
+        "titleTokenOverlap": [
+          "thanh",
+          "pho",
+          "chi",
+          "minh"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-aaca764b005304c4d3",
-      "title": "Thành phố Hồ Chí Minh",
-      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
+      "lineageId": "lineage-0b6104aa8ac4d6d591",
+      "title": "Kash Patel names Trump FBI agent",
+      "previousCandidateId": "trend-d8365abe77a62eea98",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-09T22:26:20.779Z"
-    },
-    {
-      "lineageId": "lineage-951c28c11ba069685a",
-      "title": "MiniMax-AI/MFlashKV",
-      "previousCandidateId": "trend-96b9d619df9e16f992",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-09T22:26:20.779Z"
-    },
-    {
-      "lineageId": "lineage-48356b46b9009e8d15",
-      "title": "Frosty’s Carrot [Extra Fabulous Comics]",
-      "previousCandidateId": "trend-bec18906c737d9d0e9",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-09T22:26:20.779Z"
-    },
-    {
-      "lineageId": "lineage-763489847aaeee2d4d",
-      "title": "Jun Maeda",
-      "previousCandidateId": "trend-d3466888ffe8a0a9ef",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-09T22:26:20.779Z"
+      "lastSeenAt": "2026-12-11T00:10:31.722Z"
     }
   ],
   "notes": [
