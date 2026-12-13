@@ -1,63 +1,30 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-12T23:05:57.365Z",
-  "cycleId": "gh-49038020417-a1",
+  "generatedAt": "2026-12-13T22:50:44.227Z",
+  "cycleId": "gh-49174869968-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-12T23:05:56.698Z",
-  "previousCycleId": "gh-48906009952-a1",
-  "previousSnapshotGeneratedAt": "2026-12-12T00:29:34.657Z",
-  "cycleGapHours": 22.61,
+  "currentTrendSnapshotGeneratedAt": "2026-12-13T22:50:43.710Z",
+  "previousCycleId": "gh-49038020417-a1",
+  "previousSnapshotGeneratedAt": "2026-12-12T23:05:56.698Z",
+  "cycleGapHours": 23.75,
   "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 11,
-  "currentCorroboratedCount": 1,
-  "trackedLineageCount": 413,
+  "currentCandidateCount": 8,
+  "currentCorroboratedCount": 0,
+  "trackedLineageCount": 415,
   "current": [
-    {
-      "lineageId": "lineage-98a99bfee9ba0dacbf",
-      "candidateId": "trend-e3f65cfc87a73d190d",
-      "title": "Ba startup 'kỳ lân' trên 1 tỷ USD của Việt Nam",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-e3f65cfc87a73d190d",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "viet",
-          "nam"
-        ],
-        "titleTokenOverlap": [
-          "startup",
-          "lan",
-          "usd",
-          "viet",
-          "nam"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
     {
       "lineageId": "lineage-7627f50e8325d542bb",
       "candidateId": "trend-290b65b3028f02cf2b",
       "title": "51bodila/quant-trading-math",
       "presence": "continuing",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-a0bfa77c5450a53c03",
-      "signalCountDelta": 1,
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-290b65b3028f02cf2b",
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -71,22 +38,27 @@
         "anchorOverlap": [
           "51bodila",
           "python",
-          "programming python"
+          "programming python",
+          "quantitative finance",
+          "algorithmic trading"
         ],
         "titleTokenOverlap": [
-          "51bodila"
+          "51bodila",
+          "quant",
+          "trading",
+          "math"
         ],
-        "similarity": 0.496,
+        "similarity": 1,
         "threshold": 0.38
       }
     },
     {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-0f733d5db64e9ec29b",
-      "title": "Sentry AI Agent Tracing Challenge",
+      "candidateId": "trend-886ff9b711ab57413a",
+      "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-6ecae63b10f4a71c4f",
+      "previousCandidateId": "trend-0f733d5db64e9ec29b",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -101,10 +73,10 @@
         "anchorOverlap": [
           "sentry",
           "tracing",
+          "challenge",
           "agent",
-          "dev",
           "community",
-          "challenge"
+          "dev"
         ],
         "titleTokenOverlap": [
           "sentry",
@@ -115,26 +87,6 @@
         "similarity": 1,
         "threshold": 0.38
       }
-    },
-    {
-      "lineageId": "lineage-42495083e22a1212cd",
-      "candidateId": "trend-4f9579675f1a776d1e",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "hacker-news-api",
-        "techcrunch-rss"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "techcrunch-rss"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "publisher"
-      ],
-      "independentSourceFamiliesRemoved": []
     },
     {
       "lineageId": "lineage-343f02f2115063e954",
@@ -172,25 +124,35 @@
       "lineageId": "lineage-f6e1e4611aceff1a4c",
       "candidateId": "trend-4e73037cc3ce889c44",
       "title": "anomalyco/tear",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "github-rest-api"
-      ],
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-4e73037cc3ce889c44",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "github-rest-api"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "anomalyco"
+        ],
+        "titleTokenOverlap": [
+          "anomalyco",
+          "tear"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
     },
     {
-      "lineageId": "lineage-e9b8eb8e99b0fa227e",
-      "candidateId": "trend-3cb7ddabf311283532",
-      "title": "Hmm.. 🤔",
+      "lineageId": "lineage-62d29078cfa6d1d3f6",
+      "candidateId": "trend-7b27fa7a5fdcbd95f2",
+      "title": "Feel old yet?",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -208,11 +170,11 @@
     },
     {
       "lineageId": "lineage-f76a91e113ae308e86",
-      "candidateId": "trend-56236459a9a7f376ea",
+      "candidateId": "trend-fd65826ead03ec2e5b",
       "title": "Zero-Upload Browser-Based File Tools",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-09ae545d519e163bc5",
+      "previousCandidateId": "trend-56236459a9a7f376ea",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -228,8 +190,8 @@
           "zero upload",
           "tools",
           "file",
-          "dev",
-          "community"
+          "community",
+          "dev"
         ],
         "titleTokenOverlap": [
           "zero",
@@ -244,17 +206,17 @@
       }
     },
     {
-      "lineageId": "lineage-bdde9df59540fe964e",
-      "candidateId": "trend-0c7c19f01e1b01cee6",
-      "title": "How can I access annotations applied to type aliases using reflection?",
+      "lineageId": "lineage-4a31b85184b06e153a",
+      "candidateId": "trend-6ee4e85af3d59147b8",
+      "title": "Post-Quantum Cryptography Migration Panic",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
-        "stackoverflow-hot"
+        "dev-forem-trends"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "stackoverflow-hot"
+        "dev-forem-trends"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
@@ -266,28 +228,9 @@
       "lineageId": "lineage-83081c3c1beb3e66de",
       "candidateId": "trend-3d5e7bf9bdafa8bfc7",
       "title": "Benjamin Netanyahu",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "culture"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-aaca764b005304c4d3",
-      "candidateId": "trend-3b9c40ea98b7065c5c",
-      "title": "Thành phố Hồ Chí Minh",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
+      "previousCandidateId": "trend-3d5e7bf9bdafa8bfc7",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -300,14 +243,12 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "chi",
-          "minh"
+          "benjamin",
+          "netanyahu"
         ],
         "titleTokenOverlap": [
-          "thanh",
-          "pho",
-          "chi",
-          "minh"
+          "benjamin",
+          "netanyahu"
         ],
         "similarity": 1,
         "threshold": 0.38
@@ -316,11 +257,39 @@
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-ae256377ce5ee532b3",
-      "title": "Me_IRL",
-      "previousCandidateId": "trend-e930e8286d9ab18dfc",
+      "lineageId": "lineage-aaca764b005304c4d3",
+      "title": "Thành phố Hồ Chí Minh",
+      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-12T00:29:34.657Z"
+      "lastSeenAt": "2026-12-12T23:05:56.698Z"
+    },
+    {
+      "lineageId": "lineage-98a99bfee9ba0dacbf",
+      "title": "Ba startup 'kỳ lân' trên 1 tỷ USD của Việt Nam",
+      "previousCandidateId": "trend-e3f65cfc87a73d190d",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-12T23:05:56.698Z"
+    },
+    {
+      "lineageId": "lineage-42495083e22a1212cd",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "previousCandidateId": "trend-4f9579675f1a776d1e",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-12T23:05:56.698Z"
+    },
+    {
+      "lineageId": "lineage-e9b8eb8e99b0fa227e",
+      "title": "Hmm.. 🤔",
+      "previousCandidateId": "trend-3cb7ddabf311283532",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-12T23:05:56.698Z"
+    },
+    {
+      "lineageId": "lineage-bdde9df59540fe964e",
+      "title": "How can I access annotations applied to type aliases using reflection?",
+      "previousCandidateId": "trend-0c7c19f01e1b01cee6",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-12T23:05:56.698Z"
     }
   ],
   "notes": [
