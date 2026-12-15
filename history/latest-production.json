@@ -1,21 +1,21 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-13T22:50:44.227Z",
-  "cycleId": "gh-49174869968-a1",
+  "generatedAt": "2026-12-15T03:36:36.092Z",
+  "cycleId": "gh-49456203784-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-13T22:50:43.710Z",
-  "previousCycleId": "gh-49038020417-a1",
-  "previousSnapshotGeneratedAt": "2026-12-12T23:05:56.698Z",
-  "cycleGapHours": 23.75,
+  "currentTrendSnapshotGeneratedAt": "2026-12-15T03:36:35.570Z",
+  "previousCycleId": "gh-49174869968-a1",
+  "previousSnapshotGeneratedAt": "2026-12-13T22:50:43.710Z",
+  "cycleGapHours": 28.76,
   "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 8,
+  "currentCandidateCount": 7,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 415,
+  "trackedLineageCount": 416,
   "current": [
     {
       "lineageId": "lineage-7627f50e8325d542bb",
@@ -54,11 +54,11 @@
     },
     {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-886ff9b711ab57413a",
+      "candidateId": "trend-6ecae63b10f4a71c4f",
       "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-0f733d5db64e9ec29b",
+      "previousCandidateId": "trend-886ff9b711ab57413a",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -75,8 +75,8 @@
           "tracing",
           "challenge",
           "agent",
-          "community",
-          "dev"
+          "dev",
+          "community"
         ],
         "titleTokenOverlap": [
           "sentry",
@@ -123,7 +123,7 @@
     {
       "lineageId": "lineage-f6e1e4611aceff1a4c",
       "candidateId": "trend-4e73037cc3ce889c44",
-      "title": "anomalyco/tear",
+      "title": "anomalyco/blood",
       "presence": "continuing",
       "evidenceDirection": "stable",
       "previousCandidateId": "trend-4e73037cc3ce889c44",
@@ -142,17 +142,16 @@
           "anomalyco"
         ],
         "titleTokenOverlap": [
-          "anomalyco",
-          "tear"
+          "anomalyco"
         ],
-        "similarity": 1,
+        "similarity": 0.84,
         "threshold": 0.38
       }
     },
     {
-      "lineageId": "lineage-62d29078cfa6d1d3f6",
-      "candidateId": "trend-7b27fa7a5fdcbd95f2",
-      "title": "Feel old yet?",
+      "lineageId": "lineage-7e03613f363451934a",
+      "candidateId": "trend-bd750cac3d6bac6a09",
+      "title": "ACLU Seeks Order Blocking DOJ From Abusing Grand Jury Process To Unmask Social Media Users",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -170,11 +169,11 @@
     },
     {
       "lineageId": "lineage-f76a91e113ae308e86",
-      "candidateId": "trend-fd65826ead03ec2e5b",
+      "candidateId": "trend-56236459a9a7f376ea",
       "title": "Zero-Upload Browser-Based File Tools",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-56236459a9a7f376ea",
+      "previousCandidateId": "trend-fd65826ead03ec2e5b",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -190,8 +189,8 @@
           "zero upload",
           "tools",
           "file",
-          "community",
-          "dev"
+          "dev",
+          "community"
         ],
         "titleTokenOverlap": [
           "zero",
@@ -207,30 +206,11 @@
     },
     {
       "lineageId": "lineage-4a31b85184b06e153a",
-      "candidateId": "trend-6ee4e85af3d59147b8",
+      "candidateId": "trend-1f9c0ccd8470cf94de",
       "title": "Post-Quantum Cryptography Migration Panic",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "dev-forem-trends"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "dev-forem-trends"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-83081c3c1beb3e66de",
-      "candidateId": "trend-3d5e7bf9bdafa8bfc7",
-      "title": "Benjamin Netanyahu",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-3d5e7bf9bdafa8bfc7",
+      "previousCandidateId": "trend-6ee4e85af3d59147b8",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -243,12 +223,18 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "benjamin",
-          "netanyahu"
+          "cryptography",
+          "migration",
+          "post quantum",
+          "dev",
+          "community"
         ],
         "titleTokenOverlap": [
-          "benjamin",
-          "netanyahu"
+          "post",
+          "quantum",
+          "cryptography",
+          "migration",
+          "panic"
         ],
         "similarity": 1,
         "threshold": 0.38
@@ -257,39 +243,18 @@
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-aaca764b005304c4d3",
-      "title": "Thành phố Hồ Chí Minh",
-      "previousCandidateId": "trend-3b9c40ea98b7065c5c",
+      "lineageId": "lineage-83081c3c1beb3e66de",
+      "title": "Benjamin Netanyahu",
+      "previousCandidateId": "trend-3d5e7bf9bdafa8bfc7",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-12T23:05:56.698Z"
+      "lastSeenAt": "2026-12-13T22:50:43.710Z"
     },
     {
-      "lineageId": "lineage-98a99bfee9ba0dacbf",
-      "title": "Ba startup 'kỳ lân' trên 1 tỷ USD của Việt Nam",
-      "previousCandidateId": "trend-e3f65cfc87a73d190d",
+      "lineageId": "lineage-62d29078cfa6d1d3f6",
+      "title": "Feel old yet?",
+      "previousCandidateId": "trend-7b27fa7a5fdcbd95f2",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-12T23:05:56.698Z"
-    },
-    {
-      "lineageId": "lineage-42495083e22a1212cd",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "previousCandidateId": "trend-4f9579675f1a776d1e",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-12T23:05:56.698Z"
-    },
-    {
-      "lineageId": "lineage-e9b8eb8e99b0fa227e",
-      "title": "Hmm.. 🤔",
-      "previousCandidateId": "trend-3cb7ddabf311283532",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-12T23:05:56.698Z"
-    },
-    {
-      "lineageId": "lineage-bdde9df59540fe964e",
-      "title": "How can I access annotations applied to type aliases using reflection?",
-      "previousCandidateId": "trend-0c7c19f01e1b01cee6",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-12T23:05:56.698Z"
+      "lastSeenAt": "2026-12-13T22:50:43.710Z"
     }
   ],
   "notes": [
