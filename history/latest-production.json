@@ -1,82 +1,26 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-16T17:57:52.732Z",
-  "cycleId": "gh-49865501782-a1",
+  "generatedAt": "2026-12-17T00:57:05.855Z",
+  "cycleId": "gh-49945968616-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-16T17:57:52.225Z",
-  "previousCycleId": "gh-49705695808-a1",
-  "previousSnapshotGeneratedAt": "2026-12-16T02:57:18.734Z",
-  "cycleGapHours": 15.01,
+  "currentTrendSnapshotGeneratedAt": "2026-12-17T00:57:05.076Z",
+  "previousCycleId": "gh-49865501782-a1",
+  "previousSnapshotGeneratedAt": "2026-12-16T17:57:52.225Z",
+  "cycleGapHours": 6.99,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 6,
+  "currentCandidateCount": 4,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 418,
+  "trackedLineageCount": 419,
   "current": [
     {
-      "lineageId": "lineage-c2deee60d92ebf9264",
-      "candidateId": "trend-89cde976ad7b42c27d",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "hacker-news-api",
-        "lemmy-world-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "hacker-news-api",
-        "lemmy-world-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-7627f50e8325d542bb",
-      "candidateId": "trend-787806ca87b047fec7",
-      "title": "51bodila/quant-trading-math",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-787806ca87b047fec7",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "51bodila",
-          "python",
-          "programming python",
-          "algorithmic trading",
-          "quantitative finance"
-        ],
-        "titleTokenOverlap": [
-          "51bodila",
-          "quant",
-          "trading",
-          "math"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-6ecae63b10f4a71c4f",
-      "title": "Sentry Agent Tracing Challenge",
+      "candidateId": "trend-0f733d5db64e9ec29b",
+      "title": "Sentry AI Agent Tracing Challenge",
       "presence": "continuing",
       "evidenceDirection": "stable",
       "previousCandidateId": "trend-6ecae63b10f4a71c4f",
@@ -94,10 +38,10 @@
         "anchorOverlap": [
           "sentry",
           "tracing",
-          "challenge",
           "agent",
           "dev",
-          "community"
+          "community",
+          "challenge"
         ],
         "titleTokenOverlap": [
           "sentry",
@@ -108,6 +52,25 @@
         "similarity": 1,
         "threshold": 0.38
       }
+    },
+    {
+      "lineageId": "lineage-3c951c90884c861066",
+      "candidateId": "trend-a4d2fdc00403955eda",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "hacker-news-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "hacker-news-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
     },
     {
       "lineageId": "lineage-f6e1e4611aceff1a4c",
@@ -173,46 +136,31 @@
         "similarity": 1,
         "threshold": 0.38
       }
+    }
+  ],
+  "disappeared": [
+    {
+      "lineageId": "lineage-7627f50e8325d542bb",
+      "title": "51bodila/quant-trading-math",
+      "previousCandidateId": "trend-787806ca87b047fec7",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-16T17:57:52.225Z"
     },
     {
       "lineageId": "lineage-cb9394e6416a572c6f",
-      "candidateId": "trend-0ce5dd02398551c13f",
       "title": "Bypassing Scrapers with ATS Public APIs",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
       "previousCandidateId": "trend-0ce5dd02398551c13f",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "bypassing",
-          "scrapers",
-          "ats",
-          "public",
-          "apis",
-          "dev"
-        ],
-        "titleTokenOverlap": [
-          "bypassing",
-          "scrapers",
-          "ats",
-          "public",
-          "apis"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-16T17:57:52.225Z"
+    },
+    {
+      "lineageId": "lineage-c2deee60d92ebf9264",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "previousCandidateId": "trend-89cde976ad7b42c27d",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-16T17:57:52.225Z"
     }
   ],
-  "disappeared": [],
   "notes": [
     "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
     "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
