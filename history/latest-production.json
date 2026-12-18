@@ -1,29 +1,29 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-18T13:53:22.069Z",
-  "cycleId": "gh-50308820992-a1",
+  "generatedAt": "2026-12-18T22:48:42.242Z",
+  "cycleId": "gh-50404400268-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-18T13:53:21.397Z",
-  "previousCycleId": "gh-50176559089-a1",
-  "previousSnapshotGeneratedAt": "2026-12-17T22:48:57.181Z",
-  "cycleGapHours": 15.07,
+  "currentTrendSnapshotGeneratedAt": "2026-12-18T22:48:41.596Z",
+  "previousCycleId": "gh-50308820992-a1",
+  "previousSnapshotGeneratedAt": "2026-12-18T13:53:21.397Z",
+  "cycleGapHours": 8.92,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 5,
+  "currentCandidateCount": 4,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 426,
+  "trackedLineageCount": 428,
   "current": [
     {
-      "lineageId": "lineage-6bc8c17a08fea30a19",
-      "candidateId": "trend-3589031590f446537f",
-      "title": "Mobile Mavens' biggest games industry trends of 2026 | Part 2",
-      "presence": "continuing",
+      "lineageId": "lineage-7ab5defd529b3ce9c4",
+      "candidateId": "trend-0f733d5db64e9ec29b",
+      "title": "Sentry Agent Tracing Challenge",
+      "presence": "reappeared",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-3589031590f446537f",
+      "previousCandidateId": "trend-0f733d5db64e9ec29b",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -36,31 +36,27 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "mavens",
-          "biggest",
-          "trends",
-          "industry",
-          "part",
-          "mobile"
+          "sentry",
+          "tracing",
+          "agent",
+          "dev",
+          "community",
+          "challenge"
         ],
         "titleTokenOverlap": [
-          "mobile",
-          "mavens",
-          "biggest",
-          "games",
-          "industry",
-          "trends",
-          "2026",
-          "part"
+          "sentry",
+          "agent",
+          "tracing",
+          "challenge"
         ],
         "similarity": 1,
         "threshold": 0.38
       }
     },
     {
-      "lineageId": "lineage-4519819d933e140140",
-      "candidateId": "trend-247225f764f864197d",
-      "title": "\"Russia, as it is the aggressor state, must make territorial concessions\": U.S. Congresswoman Marcy Kaptur proposes that Putin hands over six Russian regions to",
+      "lineageId": "lineage-62d8fddea11833b3e3",
+      "candidateId": "trend-513ca8fcf3377978c0",
+      "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO Brian Thompson - ABC News",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -77,9 +73,9 @@
       "independentSourceFamiliesRemoved": []
     },
     {
-      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
-      "candidateId": "trend-66a7e801678489fec0",
-      "title": "MonkeyAI Access Control & Model Authorization",
+      "lineageId": "lineage-5db1baee33987d0e7e",
+      "candidateId": "trend-23d11c0700361d256e",
+      "title": "Equipping AI On-Call Agents with Persistent Memory",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -96,12 +92,12 @@
       "independentSourceFamiliesRemoved": []
     },
     {
-      "lineageId": "lineage-3a3bda19da4d0d2e6f",
-      "candidateId": "trend-784be9f8a03fa1deeb",
-      "title": "Hindsight and Agent Memory in Incident Response",
-      "presence": "reappeared",
+      "lineageId": "lineage-fdc0e51b3c6751cc4f",
+      "candidateId": "trend-9d61e1a28a89e15545",
+      "title": "Sara Duterte",
+      "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-9ef23da4211cb7706b",
+      "previousCandidateId": "trend-9d61e1a28a89e15545",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -114,84 +110,46 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "incident",
-          "memory",
-          "agent",
-          "dev",
-          "community"
+          "sara",
+          "duterte"
         ],
         "titleTokenOverlap": [
-          "agent",
-          "memory",
-          "incident",
-          "response"
+          "sara",
+          "duterte"
         ],
-        "similarity": 0.7029,
-        "threshold": 0.46
+        "similarity": 1,
+        "threshold": 0.38
       }
-    },
-    {
-      "lineageId": "lineage-fdc0e51b3c6751cc4f",
-      "candidateId": "trend-9d61e1a28a89e15545",
-      "title": "Sara Duterte",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "culture"
-      ],
-      "independentSourceFamiliesRemoved": []
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-48c512afc9a9d85f5f",
-      "title": "Hindsight Memory for Incident Agents",
-      "previousCandidateId": "trend-2ff43305abe4e2b5cc",
+      "lineageId": "lineage-3a3bda19da4d0d2e6f",
+      "title": "Hindsight and Agent Memory in Incident Response",
+      "previousCandidateId": "trend-784be9f8a03fa1deeb",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-17T22:48:57.181Z"
+      "lastSeenAt": "2026-12-18T13:53:21.397Z"
     },
     {
-      "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "title": "Sentry AI Agent Tracing Challenge",
-      "previousCandidateId": "trend-0f733d5db64e9ec29b",
+      "lineageId": "lineage-6bc8c17a08fea30a19",
+      "title": "Mobile Mavens' biggest games industry trends of 2026 | Part 2",
+      "previousCandidateId": "trend-3589031590f446537f",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-17T22:48:57.181Z"
+      "lastSeenAt": "2026-12-18T13:53:21.397Z"
     },
     {
-      "lineageId": "lineage-f6e1e4611aceff1a4c",
-      "title": "anomalyco/blood",
-      "previousCandidateId": "trend-4e73037cc3ce889c44",
+      "lineageId": "lineage-4519819d933e140140",
+      "title": "\"Russia, as it is the aggressor state, must make territorial concessions\": U.S. Congresswoman Marcy Kaptur proposes that Putin hands over six Russian regions to",
+      "previousCandidateId": "trend-247225f764f864197d",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-17T22:48:57.181Z"
+      "lastSeenAt": "2026-12-18T13:53:21.397Z"
     },
     {
-      "lineageId": "lineage-4a31b85184b06e153a",
-      "title": "Post-Quantum Cryptography Migration Panic",
-      "previousCandidateId": "trend-1f9c0ccd8470cf94de",
+      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
+      "title": "MonkeyAI Access Control & Model Authorization",
+      "previousCandidateId": "trend-66a7e801678489fec0",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-17T22:48:57.181Z"
-    },
-    {
-      "lineageId": "lineage-f59f152244473388dc",
-      "title": "Own Your Phone — EU citizens' initiative for mandatory bootloader unlocking",
-      "previousCandidateId": "trend-8e2c0bc8d5848f83dc",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-17T22:48:57.181Z"
-    },
-    {
-      "lineageId": "lineage-b408d248d6200ac949",
-      "title": "NYC becomes first American city to regulate Amazon delivery operations",
-      "previousCandidateId": "trend-76abd203457882ce82",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-17T22:48:57.181Z"
+      "lastSeenAt": "2026-12-18T13:53:21.397Z"
     }
   ],
   "notes": [
