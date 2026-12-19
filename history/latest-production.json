@@ -1,27 +1,46 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-18T22:48:42.242Z",
-  "cycleId": "gh-50404400268-a1",
+  "generatedAt": "2026-12-19T13:14:43.583Z",
+  "cycleId": "gh-50491699886-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-18T22:48:41.596Z",
-  "previousCycleId": "gh-50308820992-a1",
-  "previousSnapshotGeneratedAt": "2026-12-18T13:53:21.397Z",
-  "cycleGapHours": 8.92,
+  "currentTrendSnapshotGeneratedAt": "2026-12-19T13:14:42.877Z",
+  "previousCycleId": "gh-50404400268-a1",
+  "previousSnapshotGeneratedAt": "2026-12-18T22:48:41.596Z",
+  "cycleGapHours": 14.43,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 4,
+  "currentCandidateCount": 8,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 428,
+  "trackedLineageCount": 433,
   "current": [
     {
+      "lineageId": "lineage-fd152daabae485eec4",
+      "candidateId": "trend-5564298ddef6ae1dfa",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-0f733d5db64e9ec29b",
-      "title": "Sentry Agent Tracing Challenge",
-      "presence": "reappeared",
+      "candidateId": "trend-0d9819e1810652c1d2",
+      "title": "AI Agent Tracing and Debugging with Sentry",
+      "presence": "continuing",
       "evidenceDirection": "stable",
       "previousCandidateId": "trend-0f733d5db64e9ec29b",
       "signalCountDelta": 0,
@@ -36,27 +55,63 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "sentry",
           "tracing",
           "agent",
           "dev",
           "community",
-          "challenge"
+          "sentry"
         ],
         "titleTokenOverlap": [
-          "sentry",
           "agent",
           "tracing",
-          "challenge"
+          "sentry"
         ],
-        "similarity": 1,
+        "similarity": 0.6869,
         "threshold": 0.38
       }
     },
     {
-      "lineageId": "lineage-62d8fddea11833b3e3",
-      "candidateId": "trend-513ca8fcf3377978c0",
-      "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO Brian Thompson - ABC News",
+      "lineageId": "lineage-137d05430b1cfa959a",
+      "candidateId": "trend-1b634151c94ee022f9",
+      "title": "Avengers: Secret Wars",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-ccabd233b00306b824",
+      "candidateId": "trend-af9365b0be862424c0",
+      "title": "Possible US military Cuba operation",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "social"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-b175a690d0bcb37e54",
+      "candidateId": "trend-a9c563f59db54a2780",
+      "title": "Rand Paul blocks bipartisan effort to cap insulin at $35",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -73,31 +128,12 @@
       "independentSourceFamiliesRemoved": []
     },
     {
-      "lineageId": "lineage-5db1baee33987d0e7e",
-      "candidateId": "trend-23d11c0700361d256e",
-      "title": "Equipping AI On-Call Agents with Persistent Memory",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "dev-forem-trends"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "dev-forem-trends"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-fdc0e51b3c6751cc4f",
-      "candidateId": "trend-9d61e1a28a89e15545",
-      "title": "Sara Duterte",
-      "presence": "continuing",
+      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
+      "candidateId": "trend-70e32eda052a4fcf2a",
+      "title": "MonkeyAI Access Control & Model Grant Pitfalls",
+      "presence": "reappeared",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-9d61e1a28a89e15545",
+      "previousCandidateId": "trend-66a7e801678489fec0",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -110,46 +146,98 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "sara",
-          "duterte"
+          "monkeyai",
+          "access",
+          "control",
+          "model",
+          "dev",
+          "community"
         ],
         "titleTokenOverlap": [
-          "sara",
-          "duterte"
+          "monkeyai",
+          "access",
+          "control",
+          "model"
         ],
-        "similarity": 1,
+        "similarity": 0.8971,
         "threshold": 0.38
       }
+    },
+    {
+      "lineageId": "lineage-48c512afc9a9d85f5f",
+      "candidateId": "trend-c7621aa94da451b68a",
+      "title": "Equipping On-Call AI Agents with Hindsight Memory",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-2ff43305abe4e2b5cc",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "hindsight",
+          "memory",
+          "agents",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "agents",
+          "hindsight",
+          "memory"
+        ],
+        "similarity": 0.7533,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-6cb4485bde2d188677",
+      "candidateId": "trend-3280a74f3e5313e44b",
+      "title": "Dune: Part Three",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-3a3bda19da4d0d2e6f",
-      "title": "Hindsight and Agent Memory in Incident Response",
-      "previousCandidateId": "trend-784be9f8a03fa1deeb",
+      "lineageId": "lineage-fdc0e51b3c6751cc4f",
+      "title": "Sara Duterte",
+      "previousCandidateId": "trend-9d61e1a28a89e15545",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-18T13:53:21.397Z"
+      "lastSeenAt": "2026-12-18T22:48:41.596Z"
     },
     {
-      "lineageId": "lineage-6bc8c17a08fea30a19",
-      "title": "Mobile Mavens' biggest games industry trends of 2026 | Part 2",
-      "previousCandidateId": "trend-3589031590f446537f",
+      "lineageId": "lineage-62d8fddea11833b3e3",
+      "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO Brian Thompson - ABC News",
+      "previousCandidateId": "trend-513ca8fcf3377978c0",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-18T13:53:21.397Z"
+      "lastSeenAt": "2026-12-18T22:48:41.596Z"
     },
     {
-      "lineageId": "lineage-4519819d933e140140",
-      "title": "\"Russia, as it is the aggressor state, must make territorial concessions\": U.S. Congresswoman Marcy Kaptur proposes that Putin hands over six Russian regions to",
-      "previousCandidateId": "trend-247225f764f864197d",
+      "lineageId": "lineage-5db1baee33987d0e7e",
+      "title": "Equipping AI On-Call Agents with Persistent Memory",
+      "previousCandidateId": "trend-23d11c0700361d256e",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-18T13:53:21.397Z"
-    },
-    {
-      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
-      "title": "MonkeyAI Access Control & Model Authorization",
-      "previousCandidateId": "trend-66a7e801678489fec0",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-18T13:53:21.397Z"
+      "lastSeenAt": "2026-12-18T22:48:41.596Z"
     }
   ],
   "notes": [
