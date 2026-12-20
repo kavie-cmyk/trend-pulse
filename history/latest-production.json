@@ -1,30 +1,30 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-20T13:18:12.617Z",
-  "cycleId": "gh-50630120588-a1",
+  "generatedAt": "2026-12-20T22:24:10.485Z",
+  "cycleId": "gh-50687920426-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-20T13:18:11.900Z",
-  "previousCycleId": "gh-50545690524-a1",
-  "previousSnapshotGeneratedAt": "2026-12-19T22:07:27.849Z",
-  "cycleGapHours": 15.18,
+  "currentTrendSnapshotGeneratedAt": "2026-12-20T22:24:09.918Z",
+  "previousCycleId": "gh-50630120588-a1",
+  "previousSnapshotGeneratedAt": "2026-12-20T13:18:11.900Z",
+  "cycleGapHours": 9.1,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 9,
+  "currentCandidateCount": 7,
   "currentCorroboratedCount": 0,
   "trackedLineageCount": 438,
   "current": [
     {
-      "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-0f733d5db64e9ec29b",
-      "title": "Sentry Agent Tracing Challenge",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-0f733d5db64e9ec29b",
-      "signalCountDelta": 0,
+      "lineageId": "lineage-5db1baee33987d0e7e",
+      "candidateId": "trend-070c4f0768673dd905",
+      "title": "AI On-Call Agents with Failure Memory (Hindsight)",
+      "presence": "reappeared",
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-23d11c0700361d256e",
+      "signalCountDelta": 1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -36,20 +36,17 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "sentry",
-          "tracing",
-          "agent",
-          "dev",
-          "community",
-          "challenge"
+          "on call",
+          "memory",
+          "agents",
+          "dev"
         ],
         "titleTokenOverlap": [
-          "sentry",
-          "agent",
-          "tracing",
-          "challenge"
+          "call",
+          "agents",
+          "memory"
         ],
-        "similarity": 1,
+        "similarity": 0.4829,
         "threshold": 0.38
       }
     },
@@ -91,32 +88,13 @@
       }
     },
     {
-      "lineageId": "lineage-22e9c653ae4a5c0a71",
-      "candidateId": "trend-61a913c25608dc8bdd",
-      "title": "Dutch company AkzoNobel finishes Russia exit by selling all remaining local assets, passes on 2 billion rubles for equipment of Ukraine's army",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-994d53c9053d63d7ad",
-      "candidateId": "trend-b6f6971f1dcd08f39c",
-      "title": "OpenClaw Challenge & AI Agent Security",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-abe4d7294dec6fc96f",
-      "signalCountDelta": 0,
+      "lineageId": "lineage-7ab5defd529b3ce9c4",
+      "candidateId": "trend-22f74b0e6d889b428d",
+      "title": "Sentry AI Agent Tracing & Debugging",
+      "presence": "continuing",
+      "evidenceDirection": "contracting",
+      "previousCandidateId": "trend-0f733d5db64e9ec29b",
+      "signalCountDelta": -1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -128,62 +106,28 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
+          "sentry",
+          "tracing",
           "agent",
-          "security",
           "dev",
           "community"
         ],
         "titleTokenOverlap": [
+          "sentry",
           "agent",
-          "security"
+          "tracing"
         ],
-        "similarity": 0.5029,
-        "threshold": 0.46
-      }
-    },
-    {
-      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
-      "candidateId": "trend-387bd7fbfb918fbb06",
-      "title": "MonkeyAI Access Control & Model Grant Auditing",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-70e32eda052a4fcf2a",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "monkeyai",
-          "access",
-          "control",
-          "model",
-          "dev"
-        ],
-        "titleTokenOverlap": [
-          "monkeyai",
-          "access",
-          "control",
-          "model",
-          "grant"
-        ],
-        "similarity": 0.7143,
+        "similarity": 0.6869,
         "threshold": 0.38
       }
     },
     {
-      "lineageId": "lineage-48c512afc9a9d85f5f",
-      "candidateId": "trend-5da8b11be22386ac89",
-      "title": "AI On-Call Agents with Long-Term Incident Memory",
-      "presence": "continuing",
+      "lineageId": "lineage-3a3bda19da4d0d2e6f",
+      "candidateId": "trend-c0a79eb385c528912f",
+      "title": "Hindsight Memory for Incident Response AI Agents",
+      "presence": "reappeared",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-2ff43305abe4e2b5cc",
+      "previousCandidateId": "trend-784be9f8a03fa1deeb",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -196,22 +140,25 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
+          "incident",
+          "hindsight",
           "memory",
-          "agents",
           "dev",
           "community"
         ],
         "titleTokenOverlap": [
-          "agents",
-          "memory"
+          "hindsight",
+          "memory",
+          "incident",
+          "response"
         ],
-        "similarity": 0.4943,
+        "similarity": 0.7029,
         "threshold": 0.38
       }
     },
     {
       "lineageId": "lineage-6cb4485bde2d188677",
-      "candidateId": "trend-3280a74f3e5313e44b",
+      "candidateId": "trend-134b8db2b3c07a9579",
       "title": "Dune: Part Three",
       "presence": "continuing",
       "evidenceDirection": "stable",
@@ -228,8 +175,8 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "dune",
-          "part"
+          "part",
+          "dune"
         ],
         "titleTokenOverlap": [
           "dune",
@@ -245,9 +192,9 @@
       "candidateId": "trend-1b634151c94ee022f9",
       "title": "Avengers: Secret Wars",
       "presence": "continuing",
-      "evidenceDirection": "contracting",
+      "evidenceDirection": "stable",
       "previousCandidateId": "trend-1b634151c94ee022f9",
-      "signalCountDelta": -1,
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -274,52 +221,70 @@
     },
     {
       "lineageId": "lineage-ae417c00bb8d6d4aa7",
-      "candidateId": "trend-423fd04a151da8fc84",
+      "candidateId": "trend-a2f256c2ff4ca57b97",
       "title": "Lời kêu gọi toàn quốc kháng chiến",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-423fd04a151da8fc84",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "culture"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "toan",
+          "khang",
+          "chien",
+          "quoc"
+        ],
+        "titleTokenOverlap": [
+          "loi",
+          "keu",
+          "goi",
+          "toan",
+          "quoc",
+          "khang",
+          "chien"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-49dd769358f550d045",
-      "title": "Devils Panties 12/11/2026",
-      "previousCandidateId": "trend-bb19fb1dece1eb4328",
+      "lineageId": "lineage-48c512afc9a9d85f5f",
+      "title": "AI On-Call Agents with Long-Term Incident Memory",
+      "previousCandidateId": "trend-5da8b11be22386ac89",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-19T22:07:27.849Z"
+      "lastSeenAt": "2026-12-20T13:18:11.900Z"
     },
     {
-      "lineageId": "lineage-51f3fe87cde9f62d3c",
-      "title": "Work parties",
-      "previousCandidateId": "trend-e473ccb75e0d2f4eeb",
+      "lineageId": "lineage-994d53c9053d63d7ad",
+      "title": "OpenClaw Challenge & AI Agent Security",
+      "previousCandidateId": "trend-b6f6971f1dcd08f39c",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-19T22:07:27.849Z"
+      "lastSeenAt": "2026-12-20T13:18:11.900Z"
     },
     {
-      "lineageId": "lineage-1d0f07b5e89a723505",
-      "title": "Solana Long-Tail Token Risk Tools",
-      "previousCandidateId": "trend-cf1beb2f37349a44b9",
+      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
+      "title": "MonkeyAI Access Control & Model Grant Auditing",
+      "previousCandidateId": "trend-387bd7fbfb918fbb06",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-19T22:07:27.849Z"
+      "lastSeenAt": "2026-12-20T13:18:11.900Z"
     },
     {
-      "lineageId": "lineage-ff8107eea2c949d362",
-      "title": "In CsvHelper v34, can the writer omit writing the final newline",
-      "previousCandidateId": "trend-c1a7d1cd9ee6f9ff65",
+      "lineageId": "lineage-22e9c653ae4a5c0a71",
+      "title": "Dutch company AkzoNobel finishes Russia exit by selling all remaining local assets, passes on 2 billion rubles for equipment of Ukraine's army",
+      "previousCandidateId": "trend-61a913c25608dc8bdd",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-19T22:07:27.849Z"
+      "lastSeenAt": "2026-12-20T13:18:11.900Z"
     }
   ],
   "notes": [
