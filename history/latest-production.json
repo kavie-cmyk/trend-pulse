@@ -1,62 +1,29 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-19T22:07:28.452Z",
-  "cycleId": "gh-50545690524-a1",
+  "generatedAt": "2026-12-20T13:18:12.617Z",
+  "cycleId": "gh-50630120588-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-19T22:07:27.849Z",
-  "previousCycleId": "gh-50491699886-a1",
-  "previousSnapshotGeneratedAt": "2026-12-19T13:14:42.877Z",
-  "cycleGapHours": 8.88,
+  "currentTrendSnapshotGeneratedAt": "2026-12-20T13:18:11.900Z",
+  "previousCycleId": "gh-50545690524-a1",
+  "previousSnapshotGeneratedAt": "2026-12-19T22:07:27.849Z",
+  "cycleGapHours": 15.18,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 10,
+  "currentCandidateCount": 9,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 436,
+  "trackedLineageCount": 438,
   "current": [
-    {
-      "lineageId": "lineage-49dd769358f550d045",
-      "candidateId": "trend-bb19fb1dece1eb4328",
-      "title": "Devils Panties 12/11/2026",
-      "presence": "reappeared",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-bb19fb1dece1eb4328",
-      "signalCountDelta": 1,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "devils",
-          "panties",
-          "comics",
-          "cm0002"
-        ],
-        "titleTokenOverlap": [
-          "devils",
-          "panties",
-          "2026"
-        ],
-        "similarity": 1,
-        "threshold": 0.46
-      }
-    },
     {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
       "candidateId": "trend-0f733d5db64e9ec29b",
       "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-0d9819e1810652c1d2",
+      "previousCandidateId": "trend-0f733d5db64e9ec29b",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -73,44 +40,14 @@
           "tracing",
           "agent",
           "dev",
-          "community"
+          "community",
+          "challenge"
         ],
         "titleTokenOverlap": [
           "sentry",
           "agent",
-          "tracing"
-        ],
-        "similarity": 0.6869,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-137d05430b1cfa959a",
-      "candidateId": "trend-1b634151c94ee022f9",
-      "title": "Avengers: Secret Wars",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-1b634151c94ee022f9",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "secret",
-          "wars",
-          "avengers"
-        ],
-        "titleTokenOverlap": [
-          "avengers",
-          "secret",
-          "wars"
+          "tracing",
+          "challenge"
         ],
         "similarity": 1,
         "threshold": 0.38
@@ -120,9 +57,9 @@
       "lineageId": "lineage-6bc8c17a08fea30a19",
       "candidateId": "trend-56d8c6236721931b04",
       "title": "The top mobile games industry trends of the year | Week in Mobile Games podcast",
-      "presence": "reappeared",
+      "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-3589031590f446537f",
+      "previousCandidateId": "trend-56d8c6236721931b04",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -140,19 +77,23 @@
           "mobile"
         ],
         "titleTokenOverlap": [
+          "top",
           "mobile",
           "games",
           "industry",
-          "trends"
+          "trends",
+          "year",
+          "week",
+          "podcast"
         ],
-        "similarity": 0.46,
+        "similarity": 1,
         "threshold": 0.38
       }
     },
     {
-      "lineageId": "lineage-51f3fe87cde9f62d3c",
-      "candidateId": "trend-e473ccb75e0d2f4eeb",
-      "title": "Work parties",
+      "lineageId": "lineage-22e9c653ae4a5c0a71",
+      "candidateId": "trend-61a913c25608dc8bdd",
+      "title": "Dutch company AkzoNobel finishes Russia exit by selling all remaining local assets, passes on 2 billion rubles for equipment of Ukraine's army",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -169,12 +110,12 @@
       "independentSourceFamiliesRemoved": []
     },
     {
-      "lineageId": "lineage-48c512afc9a9d85f5f",
-      "candidateId": "trend-2ff43305abe4e2b5cc",
-      "title": "Hindsight Memory for DevOps AI Agents",
-      "presence": "continuing",
+      "lineageId": "lineage-994d53c9053d63d7ad",
+      "candidateId": "trend-b6f6971f1dcd08f39c",
+      "title": "OpenClaw Challenge & AI Agent Security",
+      "presence": "reappeared",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-c7621aa94da451b68a",
+      "previousCandidateId": "trend-abe4d7294dec6fc96f",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -187,25 +128,23 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "hindsight",
-          "memory",
-          "agents",
+          "agent",
+          "security",
           "dev",
           "community"
         ],
         "titleTokenOverlap": [
-          "hindsight",
-          "memory",
-          "agents"
+          "agent",
+          "security"
         ],
-        "similarity": 0.7533,
-        "threshold": 0.38
+        "similarity": 0.5029,
+        "threshold": 0.46
       }
     },
     {
       "lineageId": "lineage-f1e9f3d2f3ba9d1614",
-      "candidateId": "trend-70e32eda052a4fcf2a",
-      "title": "MonkeyAI Access Control & Model Grant Pitfalls",
+      "candidateId": "trend-387bd7fbfb918fbb06",
+      "title": "MonkeyAI Access Control & Model Grant Auditing",
       "presence": "continuing",
       "evidenceDirection": "stable",
       "previousCandidateId": "trend-70e32eda052a4fcf2a",
@@ -225,58 +164,50 @@
           "access",
           "control",
           "model",
-          "dev",
-          "community"
+          "dev"
         ],
         "titleTokenOverlap": [
           "monkeyai",
           "access",
           "control",
           "model",
-          "grant",
-          "pitfalls"
+          "grant"
         ],
-        "similarity": 1,
+        "similarity": 0.7143,
         "threshold": 0.38
       }
     },
     {
-      "lineageId": "lineage-1d0f07b5e89a723505",
-      "candidateId": "trend-cf1beb2f37349a44b9",
-      "title": "Solana Long-Tail Token Risk Tools",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "dev-forem-trends"
-      ],
+      "lineageId": "lineage-48c512afc9a9d85f5f",
+      "candidateId": "trend-5da8b11be22386ac89",
+      "title": "AI On-Call Agents with Long-Term Incident Memory",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-2ff43305abe4e2b5cc",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "dev-forem-trends"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-ff8107eea2c949d362",
-      "candidateId": "trend-c1a7d1cd9ee6f9ff65",
-      "title": "In CsvHelper v34, can the writer omit writing the final newline",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "stackoverflow-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "stackoverflow-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "memory",
+          "agents",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "agents",
+          "memory"
+        ],
+        "similarity": 0.4943,
+        "threshold": 0.38
+      }
     },
     {
       "lineageId": "lineage-6cb4485bde2d188677",
@@ -308,29 +239,87 @@
         "similarity": 1,
         "threshold": 0.38
       }
+    },
+    {
+      "lineageId": "lineage-137d05430b1cfa959a",
+      "candidateId": "trend-1b634151c94ee022f9",
+      "title": "Avengers: Secret Wars",
+      "presence": "continuing",
+      "evidenceDirection": "contracting",
+      "previousCandidateId": "trend-1b634151c94ee022f9",
+      "signalCountDelta": -1,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "secret",
+          "wars",
+          "avengers"
+        ],
+        "titleTokenOverlap": [
+          "avengers",
+          "secret",
+          "wars"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-ae417c00bb8d6d4aa7",
+      "candidateId": "trend-423fd04a151da8fc84",
+      "title": "Lời kêu gọi toàn quốc kháng chiến",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-fd152daabae485eec4",
-      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
-      "previousCandidateId": "trend-5564298ddef6ae1dfa",
+      "lineageId": "lineage-49dd769358f550d045",
+      "title": "Devils Panties 12/11/2026",
+      "previousCandidateId": "trend-bb19fb1dece1eb4328",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-19T13:14:42.877Z"
+      "lastSeenAt": "2026-12-19T22:07:27.849Z"
     },
     {
-      "lineageId": "lineage-ccabd233b00306b824",
-      "title": "Possible US military Cuba operation",
-      "previousCandidateId": "trend-af9365b0be862424c0",
+      "lineageId": "lineage-51f3fe87cde9f62d3c",
+      "title": "Work parties",
+      "previousCandidateId": "trend-e473ccb75e0d2f4eeb",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-19T13:14:42.877Z"
+      "lastSeenAt": "2026-12-19T22:07:27.849Z"
     },
     {
-      "lineageId": "lineage-b175a690d0bcb37e54",
-      "title": "Rand Paul blocks bipartisan effort to cap insulin at $35",
-      "previousCandidateId": "trend-a9c563f59db54a2780",
+      "lineageId": "lineage-1d0f07b5e89a723505",
+      "title": "Solana Long-Tail Token Risk Tools",
+      "previousCandidateId": "trend-cf1beb2f37349a44b9",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-19T13:14:42.877Z"
+      "lastSeenAt": "2026-12-19T22:07:27.849Z"
+    },
+    {
+      "lineageId": "lineage-ff8107eea2c949d362",
+      "title": "In CsvHelper v34, can the writer omit writing the final newline",
+      "previousCandidateId": "trend-c1a7d1cd9ee6f9ff65",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-19T22:07:27.849Z"
     }
   ],
   "notes": [
