@@ -1,100 +1,30 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-20T22:24:10.485Z",
-  "cycleId": "gh-50687920426-a1",
+  "generatedAt": "2026-12-21T16:52:15.075Z",
+  "cycleId": "gh-50850773493-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-20T22:24:09.918Z",
-  "previousCycleId": "gh-50630120588-a1",
-  "previousSnapshotGeneratedAt": "2026-12-20T13:18:11.900Z",
-  "cycleGapHours": 9.1,
-  "comparisonWindow": "comparable",
+  "currentTrendSnapshotGeneratedAt": "2026-12-21T16:52:14.354Z",
+  "previousCycleId": "gh-50687920426-a1",
+  "previousSnapshotGeneratedAt": "2026-12-20T22:24:09.918Z",
+  "cycleGapHours": 18.47,
+  "comparisonWindow": "stale-gap",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 7,
+  "currentCandidateCount": 8,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 438,
+  "trackedLineageCount": 440,
   "current": [
     {
-      "lineageId": "lineage-5db1baee33987d0e7e",
-      "candidateId": "trend-070c4f0768673dd905",
-      "title": "AI On-Call Agents with Failure Memory (Hindsight)",
-      "presence": "reappeared",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-23d11c0700361d256e",
-      "signalCountDelta": 1,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "on call",
-          "memory",
-          "agents",
-          "dev"
-        ],
-        "titleTokenOverlap": [
-          "call",
-          "agents",
-          "memory"
-        ],
-        "similarity": 0.4829,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-6bc8c17a08fea30a19",
-      "candidateId": "trend-56d8c6236721931b04",
-      "title": "The top mobile games industry trends of the year | Week in Mobile Games podcast",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-56d8c6236721931b04",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "trends",
-          "industry",
-          "mobile"
-        ],
-        "titleTokenOverlap": [
-          "top",
-          "mobile",
-          "games",
-          "industry",
-          "trends",
-          "year",
-          "week",
-          "podcast"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-22f74b0e6d889b428d",
-      "title": "Sentry AI Agent Tracing & Debugging",
+      "candidateId": "trend-3e27c75e28bda1f177",
+      "title": "Sentry AI Agent Tracing in Python",
       "presence": "continuing",
-      "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-0f733d5db64e9ec29b",
-      "signalCountDelta": -1,
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-22f74b0e6d889b428d",
+      "signalCountDelta": 1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -117,73 +47,7 @@
           "agent",
           "tracing"
         ],
-        "similarity": 0.6869,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-3a3bda19da4d0d2e6f",
-      "candidateId": "trend-c0a79eb385c528912f",
-      "title": "Hindsight Memory for Incident Response AI Agents",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-784be9f8a03fa1deeb",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "incident",
-          "hindsight",
-          "memory",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "hindsight",
-          "memory",
-          "incident",
-          "response"
-        ],
-        "similarity": 0.7029,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-6cb4485bde2d188677",
-      "candidateId": "trend-134b8db2b3c07a9579",
-      "title": "Dune: Part Three",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-3280a74f3e5313e44b",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "part",
-          "dune"
-        ],
-        "titleTokenOverlap": [
-          "dune",
-          "part",
-          "three"
-        ],
-        "similarity": 1,
+        "similarity": 0.7773,
         "threshold": 0.38
       }
     },
@@ -192,9 +56,9 @@
       "candidateId": "trend-1b634151c94ee022f9",
       "title": "Avengers: Secret Wars",
       "presence": "continuing",
-      "evidenceDirection": "stable",
+      "evidenceDirection": "expanding",
       "previousCandidateId": "trend-1b634151c94ee022f9",
-      "signalCountDelta": 0,
+      "signalCountDelta": 1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -220,12 +84,12 @@
       }
     },
     {
-      "lineageId": "lineage-ae417c00bb8d6d4aa7",
-      "candidateId": "trend-a2f256c2ff4ca57b97",
-      "title": "Lời kêu gọi toàn quốc kháng chiến",
+      "lineageId": "lineage-6bc8c17a08fea30a19",
+      "candidateId": "trend-0f523f15b5a59d781e",
+      "title": "The top mobile games industry trends of the year | Week in Mobile Games podcast",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-423fd04a151da8fc84",
+      "previousCandidateId": "trend-56d8c6236721931b04",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -238,19 +102,157 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "toan",
-          "khang",
-          "chien",
-          "quoc"
+          "industry",
+          "trends",
+          "mobile"
         ],
         "titleTokenOverlap": [
-          "loi",
-          "keu",
-          "goi",
-          "toan",
-          "quoc",
-          "khang",
-          "chien"
+          "top",
+          "mobile",
+          "games",
+          "industry",
+          "trends",
+          "year",
+          "week",
+          "podcast"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
+      "candidateId": "trend-e3fbe4a8862cc0e248",
+      "title": "MonkeyAI Model Access Authorization Auditing",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-387bd7fbfb918fbb06",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "auditing",
+          "monkeyai",
+          "access",
+          "model",
+          "dev"
+        ],
+        "titleTokenOverlap": [
+          "monkeyai",
+          "model",
+          "access",
+          "auditing"
+        ],
+        "similarity": 0.68,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-3a3bda19da4d0d2e6f",
+      "candidateId": "trend-2ff43305abe4e2b5cc",
+      "title": "Hindsight Memory for Operational AI Agents",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-c0a79eb385c528912f",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "hindsight",
+          "memory",
+          "agents",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "hindsight",
+          "memory",
+          "agents"
+        ],
+        "similarity": 0.7533,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-5961e351362e1ef470",
+      "candidateId": "trend-4ceb770988f2fb7d78",
+      "title": "Simple property binding. Additional information that may be helpful",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "stackoverflow-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "stackoverflow-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-1f0741398016923c2b",
+      "candidateId": "trend-0b5cefc75c9307d356",
+      "title": "Bigg Boss (Hindi TV series) season 20",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-6cb4485bde2d188677",
+      "candidateId": "trend-134b8db2b3c07a9579",
+      "title": "Dune: Part Three",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-134b8db2b3c07a9579",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "part",
+          "dune"
+        ],
+        "titleTokenOverlap": [
+          "dune",
+          "part",
+          "three"
         ],
         "similarity": 1,
         "threshold": 0.38
@@ -259,32 +261,18 @@
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-48c512afc9a9d85f5f",
-      "title": "AI On-Call Agents with Long-Term Incident Memory",
-      "previousCandidateId": "trend-5da8b11be22386ac89",
+      "lineageId": "lineage-5db1baee33987d0e7e",
+      "title": "AI On-Call Agents with Failure Memory (Hindsight)",
+      "previousCandidateId": "trend-070c4f0768673dd905",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-20T13:18:11.900Z"
+      "lastSeenAt": "2026-12-20T22:24:09.918Z"
     },
     {
-      "lineageId": "lineage-994d53c9053d63d7ad",
-      "title": "OpenClaw Challenge & AI Agent Security",
-      "previousCandidateId": "trend-b6f6971f1dcd08f39c",
+      "lineageId": "lineage-ae417c00bb8d6d4aa7",
+      "title": "Lời kêu gọi toàn quốc kháng chiến",
+      "previousCandidateId": "trend-a2f256c2ff4ca57b97",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-20T13:18:11.900Z"
-    },
-    {
-      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
-      "title": "MonkeyAI Access Control & Model Grant Auditing",
-      "previousCandidateId": "trend-387bd7fbfb918fbb06",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-20T13:18:11.900Z"
-    },
-    {
-      "lineageId": "lineage-22e9c653ae4a5c0a71",
-      "title": "Dutch company AkzoNobel finishes Russia exit by selling all remaining local assets, passes on 2 billion rubles for equipment of Ukraine's army",
-      "previousCandidateId": "trend-61a913c25608dc8bdd",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-20T13:18:11.900Z"
+      "lastSeenAt": "2026-12-20T22:24:09.918Z"
     }
   ],
   "notes": [
