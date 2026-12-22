@@ -1,16 +1,16 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-21T16:52:15.075Z",
-  "cycleId": "gh-50850773493-a1",
+  "generatedAt": "2026-12-22T01:24:16.730Z",
+  "cycleId": "gh-50944046052-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-21T16:52:14.354Z",
-  "previousCycleId": "gh-50687920426-a1",
-  "previousSnapshotGeneratedAt": "2026-12-20T22:24:09.918Z",
-  "cycleGapHours": 18.47,
-  "comparisonWindow": "stale-gap",
+  "currentTrendSnapshotGeneratedAt": "2026-12-22T01:24:16.197Z",
+  "previousCycleId": "gh-50850773493-a1",
+  "previousSnapshotGeneratedAt": "2026-12-21T16:52:14.354Z",
+  "cycleGapHours": 8.53,
+  "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
   "currentCandidateCount": 8,
@@ -18,12 +18,12 @@
   "trackedLineageCount": 440,
   "current": [
     {
-      "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-3e27c75e28bda1f177",
-      "title": "Sentry AI Agent Tracing in Python",
+      "lineageId": "lineage-3a3bda19da4d0d2e6f",
+      "candidateId": "trend-d2d780ed47fe16a15a",
+      "title": "Hindsight Memory for Incident Response Agents",
       "presence": "continuing",
       "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-22f74b0e6d889b428d",
+      "previousCandidateId": "trend-2ff43305abe4e2b5cc",
       "signalCountDelta": 1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -36,18 +36,18 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "sentry",
-          "tracing",
-          "agent",
+          "hindsight",
+          "memory",
+          "agents",
           "dev",
           "community"
         ],
         "titleTokenOverlap": [
-          "sentry",
-          "agent",
-          "tracing"
+          "hindsight",
+          "memory",
+          "agents"
         ],
-        "similarity": 0.7773,
+        "similarity": 0.6629,
         "threshold": 0.38
       }
     },
@@ -56,9 +56,9 @@
       "candidateId": "trend-1b634151c94ee022f9",
       "title": "Avengers: Secret Wars",
       "presence": "continuing",
-      "evidenceDirection": "expanding",
+      "evidenceDirection": "stable",
       "previousCandidateId": "trend-1b634151c94ee022f9",
-      "signalCountDelta": 1,
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -89,7 +89,7 @@
       "title": "The top mobile games industry trends of the year | Week in Mobile Games podcast",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-56d8c6236721931b04",
+      "previousCandidateId": "trend-0f523f15b5a59d781e",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -121,48 +121,13 @@
       }
     },
     {
-      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
-      "candidateId": "trend-e3fbe4a8862cc0e248",
-      "title": "MonkeyAI Model Access Authorization Auditing",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-387bd7fbfb918fbb06",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "auditing",
-          "monkeyai",
-          "access",
-          "model",
-          "dev"
-        ],
-        "titleTokenOverlap": [
-          "monkeyai",
-          "model",
-          "access",
-          "auditing"
-        ],
-        "similarity": 0.68,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-3a3bda19da4d0d2e6f",
-      "candidateId": "trend-2ff43305abe4e2b5cc",
-      "title": "Hindsight Memory for Operational AI Agents",
+      "lineageId": "lineage-7ab5defd529b3ce9c4",
+      "candidateId": "trend-6ecae63b10f4a71c4f",
+      "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-c0a79eb385c528912f",
-      "signalCountDelta": 0,
+      "evidenceDirection": "contracting",
+      "previousCandidateId": "trend-3e27c75e28bda1f177",
+      "signalCountDelta": -1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -174,58 +139,123 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "hindsight",
-          "memory",
-          "agents",
+          "sentry",
+          "tracing",
+          "agent",
           "dev",
           "community"
         ],
         "titleTokenOverlap": [
-          "hindsight",
-          "memory",
-          "agents"
+          "sentry",
+          "agent",
+          "tracing"
         ],
-        "similarity": 0.7533,
+        "similarity": 0.7773,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-994d53c9053d63d7ad",
+      "candidateId": "trend-f4b23fd65cab81d90c",
+      "title": "OpenClaw Agent Security & Sandbox Guardrails",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-b6f6971f1dcd08f39c",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "openclaw",
+          "security",
+          "agent",
+          "dev"
+        ],
+        "titleTokenOverlap": [
+          "openclaw",
+          "agent",
+          "security"
+        ],
+        "similarity": 0.5543,
         "threshold": 0.38
       }
     },
     {
       "lineageId": "lineage-5961e351362e1ef470",
-      "candidateId": "trend-4ceb770988f2fb7d78",
-      "title": "Simple property binding. Additional information that may be helpful",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "stackoverflow-hot"
-      ],
+      "candidateId": "trend-e3b0755604930c532d",
+      "title": "Simple property binding in a for loop",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-4ceb770988f2fb7d78",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "stackoverflow-hot"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "simple",
+          "binding",
+          "paweł",
+          "nowakowski",
+          "property",
+          "stack"
+        ],
+        "titleTokenOverlap": [
+          "simple",
+          "property",
+          "binding"
+        ],
+        "similarity": 0.85,
+        "threshold": 0.38
+      }
     },
     {
       "lineageId": "lineage-1f0741398016923c2b",
-      "candidateId": "trend-0b5cefc75c9307d356",
+      "candidateId": "trend-8b0a187da547a9883a",
       "title": "Bigg Boss (Hindi TV series) season 20",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-0b5cefc75c9307d356",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "culture"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "bigg",
+          "boss",
+          "season",
+          "series"
+        ],
+        "titleTokenOverlap": [
+          "bigg",
+          "boss",
+          "hindi",
+          "series",
+          "season"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
     },
     {
       "lineageId": "lineage-6cb4485bde2d188677",
@@ -261,18 +291,11 @@
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-5db1baee33987d0e7e",
-      "title": "AI On-Call Agents with Failure Memory (Hindsight)",
-      "previousCandidateId": "trend-070c4f0768673dd905",
+      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
+      "title": "MonkeyAI Model Access Authorization Auditing",
+      "previousCandidateId": "trend-e3fbe4a8862cc0e248",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-20T22:24:09.918Z"
-    },
-    {
-      "lineageId": "lineage-ae417c00bb8d6d4aa7",
-      "title": "Lời kêu gọi toàn quốc kháng chiến",
-      "previousCandidateId": "trend-a2f256c2ff4ca57b97",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-20T22:24:09.918Z"
+      "lastSeenAt": "2026-12-21T16:52:14.354Z"
     }
   ],
   "notes": [
