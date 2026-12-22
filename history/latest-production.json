@@ -1,66 +1,51 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-22T15:00:00.775Z",
-  "cycleId": "gh-51089184138-a1",
+  "generatedAt": "2026-12-22T23:50:06.419Z",
+  "cycleId": "gh-51201499544-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-22T15:00:00.078Z",
-  "previousCycleId": "gh-50944046052-a1",
-  "previousSnapshotGeneratedAt": "2026-12-22T01:24:16.197Z",
-  "cycleGapHours": 13.6,
+  "currentTrendSnapshotGeneratedAt": "2026-12-22T23:50:05.977Z",
+  "previousCycleId": "gh-51089184138-a1",
+  "previousSnapshotGeneratedAt": "2026-12-22T15:00:00.078Z",
+  "cycleGapHours": 8.83,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 7,
+  "currentCandidateCount": 13,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 441,
+  "trackedLineageCount": 446,
   "current": [
     {
-      "lineageId": "lineage-5db1baee33987d0e7e",
-      "candidateId": "trend-ea6fa68b071f836e89",
-      "title": "Hindsight Memory for AI On-Call Agents",
-      "presence": "reappeared",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-070c4f0768673dd905",
-      "signalCountDelta": 1,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
+      "lineageId": "lineage-323144bca54a7105b5",
+      "candidateId": "trend-bd8c60e4e3d1a3d2a4",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "pocketgamer-rss",
+        "techcrunch-rss"
+      ],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
+      "independentSourceIdsAdded": [
+        "pocketgamer-rss",
+        "techcrunch-rss"
+      ],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "hindsight",
-          "memory",
-          "agents",
-          "dev",
-          "community",
-          "on call"
-        ],
-        "titleTokenOverlap": [
-          "hindsight",
-          "memory",
-          "call",
-          "agents"
-        ],
-        "similarity": 0.952,
-        "threshold": 0.38
-      }
+      "independentSourceFamiliesAdded": [
+        "publisher"
+      ],
+      "independentSourceFamiliesRemoved": []
     },
     {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-6ecae63b10f4a71c4f",
+      "candidateId": "trend-e3aa782c23b8665990",
       "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
-      "evidenceDirection": "expanding",
+      "evidenceDirection": "stable",
       "previousCandidateId": "trend-6ecae63b10f4a71c4f",
-      "signalCountDelta": 1,
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -74,8 +59,8 @@
         "anchorOverlap": [
           "sentry",
           "tracing",
-          "challenge",
           "agent",
+          "challenge",
           "dev",
           "community"
         ],
@@ -90,12 +75,88 @@
       }
     },
     {
-      "lineageId": "lineage-994d53c9053d63d7ad",
-      "candidateId": "trend-8e7396965dbfe58e80",
-      "title": "OpenClaw Agent Security and Sandboxing",
-      "presence": "continuing",
+      "lineageId": "lineage-0e75100cb858d15b6b",
+      "candidateId": "trend-c97f8edac852e8ff7e",
+      "title": "PGC London 2027: The business of making games",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "pocketgamer-rss"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "pocketgamer-rss"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "publisher"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-9de5e821b8af0c074d",
+      "candidateId": "trend-846d69602f2841e177",
+      "title": "Nvidia chips in Iranian drones",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "social"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-ce7182bba81ed964aa",
+      "candidateId": "trend-8374375730e3ba824f",
+      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-f46eada75ac42c6cf7",
+      "candidateId": "trend-a75afce7069079b373",
+      "title": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
+      "candidateId": "trend-c1417c9ab6fc0cac29",
+      "title": "MonkeyAI Access Control & Model Grant Troubleshooting",
+      "presence": "reappeared",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-f4b23fd65cab81d90c",
+      "previousCandidateId": "trend-e3fbe4a8862cc0e248",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -108,17 +169,89 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "security",
-          "openclaw",
-          "agent",
+          "monkeyai",
+          "access",
+          "model",
           "dev"
+        ],
+        "titleTokenOverlap": [
+          "monkeyai",
+          "access",
+          "model"
+        ],
+        "similarity": 0.47,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-5db1baee33987d0e7e",
+      "candidateId": "trend-070c4f0768673dd905",
+      "title": "Hindsight Memory for AI On-Call Agents",
+      "presence": "continuing",
+      "evidenceDirection": "contracting",
+      "previousCandidateId": "trend-ea6fa68b071f836e89",
+      "signalCountDelta": -2,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "on call",
+          "hindsight",
+          "memory",
+          "agents",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "hindsight",
+          "memory",
+          "call",
+          "agents"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-994d53c9053d63d7ad",
+      "candidateId": "trend-6046e88f05bf9673fd",
+      "title": "OpenClaw AI Agent Security and Sandboxing",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-8e7396965dbfe58e80",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "sandboxing",
+          "openclaw",
+          "security",
+          "agent",
+          "dev",
+          "community"
         ],
         "titleTokenOverlap": [
           "openclaw",
           "agent",
-          "security"
+          "security",
+          "sandboxing"
         ],
-        "similarity": 0.5,
+        "similarity": 1,
         "threshold": 0.38
       }
     },
@@ -126,9 +259,9 @@
       "lineageId": "lineage-f76a91e113ae308e86",
       "candidateId": "trend-f1132d87026445e560",
       "title": "Zero-Upload Client-Side File Tools",
-      "presence": "reappeared",
+      "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-56236459a9a7f376ea",
+      "previousCandidateId": "trend-f1132d87026445e560",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -142,6 +275,7 @@
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
           "zero upload",
+          "client side",
           "file",
           "tools",
           "dev",
@@ -150,16 +284,18 @@
         "titleTokenOverlap": [
           "zero",
           "upload",
+          "client",
+          "side",
           "file",
           "tools"
         ],
-        "similarity": 0.7533,
-        "threshold": 0.46
+        "similarity": 1,
+        "threshold": 0.38
       }
     },
     {
       "lineageId": "lineage-6cb4485bde2d188677",
-      "candidateId": "trend-134b8db2b3c07a9579",
+      "candidateId": "trend-3280a74f3e5313e44b",
       "title": "Dune: Part Three",
       "presence": "continuing",
       "evidenceDirection": "stable",
@@ -176,8 +312,8 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "part",
-          "dune"
+          "dune",
+          "part"
         ],
         "titleTokenOverlap": [
           "dune",
@@ -192,24 +328,18 @@
       "lineageId": "lineage-98a99bfee9ba0dacbf",
       "candidateId": "trend-98b5bc9812d66d5b92",
       "title": "Việt Nam",
-      "presence": "reappeared",
-      "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-e3f65cfc87a73d190d",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-98b5bc9812d66d5b92",
       "signalCountDelta": 0,
-      "independentSourceDelta": -1,
-      "independentSourceFamilyDelta": -1,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
-      "sourceIdsRemoved": [
-        "vnexpress-tech-rss"
-      ],
+      "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [
-        "vnexpress-tech-rss"
-      ],
+      "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [
-        "publisher"
-      ],
+      "independentSourceFamiliesRemoved": [],
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
@@ -220,67 +350,42 @@
           "viet",
           "nam"
         ],
-        "similarity": 0.856,
-        "threshold": 0.46
+        "similarity": 1,
+        "threshold": 0.38
       }
     },
     {
       "lineageId": "lineage-a4b8aec6f7212fa085",
       "candidateId": "trend-943cb02e3ea507e449",
       "title": "Carlos Tevez",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-943cb02e3ea507e449",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "culture"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "carlos",
+          "tevez"
+        ],
+        "titleTokenOverlap": [
+          "carlos",
+          "tevez"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
     }
   ],
-  "disappeared": [
-    {
-      "lineageId": "lineage-3a3bda19da4d0d2e6f",
-      "title": "Hindsight Memory for Incident Response Agents",
-      "previousCandidateId": "trend-d2d780ed47fe16a15a",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-22T01:24:16.197Z"
-    },
-    {
-      "lineageId": "lineage-6bc8c17a08fea30a19",
-      "title": "The top mobile games industry trends of the year | Week in Mobile Games podcast",
-      "previousCandidateId": "trend-0f523f15b5a59d781e",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-22T01:24:16.197Z"
-    },
-    {
-      "lineageId": "lineage-137d05430b1cfa959a",
-      "title": "Avengers: Secret Wars",
-      "previousCandidateId": "trend-1b634151c94ee022f9",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-22T01:24:16.197Z"
-    },
-    {
-      "lineageId": "lineage-5961e351362e1ef470",
-      "title": "Simple property binding in a for loop",
-      "previousCandidateId": "trend-e3b0755604930c532d",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-22T01:24:16.197Z"
-    },
-    {
-      "lineageId": "lineage-1f0741398016923c2b",
-      "title": "Bigg Boss (Hindi TV series) season 20",
-      "previousCandidateId": "trend-8b0a187da547a9883a",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-22T01:24:16.197Z"
-    }
-  ],
+  "disappeared": [],
   "notes": [
     "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
     "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
