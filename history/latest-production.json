@@ -1,161 +1,51 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-24T14:50:47.680Z",
-  "cycleId": "gh-51608316314-a1",
+  "generatedAt": "2026-12-24T23:28:05.673Z",
+  "cycleId": "gh-51686202244-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-24T14:50:46.986Z",
-  "previousCycleId": "gh-51466049387-a1",
-  "previousSnapshotGeneratedAt": "2026-12-23T23:43:56.477Z",
-  "cycleGapHours": 15.11,
+  "currentTrendSnapshotGeneratedAt": "2026-12-24T23:28:05.052Z",
+  "previousCycleId": "gh-51608316314-a1",
+  "previousSnapshotGeneratedAt": "2026-12-24T14:50:46.986Z",
+  "cycleGapHours": 8.62,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 11,
-  "currentCorroboratedCount": 1,
-  "trackedLineageCount": 458,
+  "currentCandidateCount": 4,
+  "currentCorroboratedCount": 0,
+  "trackedLineageCount": 460,
   "current": [
     {
-      "lineageId": "lineage-22f5976466706f3325",
-      "candidateId": "trend-1aac393677c60d0291",
-      "title": "The Legend of Zelda movie gets its first official trailer",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-1aac393677c60d0291",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "legend",
-          "zelda"
-        ],
-        "titleTokenOverlap": [
-          "legend",
-          "zelda",
-          "movie",
-          "gets",
-          "its",
-          "first",
-          "official",
-          "trailer"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-ae2dfff19e583d18ca",
-      "candidateId": "trend-57bc87901b814721b7",
-      "title": "Clint Eastwood",
+      "lineageId": "lineage-a0929ecf672e308e7f",
+      "candidateId": "trend-3a300483e0a068d74c",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
-        "wikimedia-pageviews-top"
+        "pocketgamer-rss",
+        "techcrunch-rss"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "wikimedia-pageviews-top"
+        "pocketgamer-rss",
+        "techcrunch-rss"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
-        "culture"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-8f13981ba650cd4886",
-      "candidateId": "trend-4318e4bc94aceec6cc",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "hacker-news-api"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "hacker-news-api"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-e07c68ecb7f05a2145",
-      "candidateId": "trend-9e67f91f4190bbc75f",
-      "title": "binkljinokef/hyperframes",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "github-rest-api"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "github-rest-api"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-c43c522de55c71f5fc",
-      "candidateId": "trend-e0a6242051e9549274",
-      "title": "Just...why?",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-e49395b77b656aec53",
-      "candidateId": "trend-da4ca9cf4e1e8b2510",
-      "title": "Deeper!",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
+        "publisher"
       ],
       "independentSourceFamiliesRemoved": []
     },
     {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-24582fc2f59e39f387",
+      "candidateId": "trend-6ecae63b10f4a71c4f",
       "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-6ecae63b10f4a71c4f",
-      "signalCountDelta": 0,
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-24582fc2f59e39f387",
+      "signalCountDelta": 2,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -168,8 +58,8 @@
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
           "sentry",
-          "challenge",
           "tracing",
+          "challenge",
           "agent",
           "dev",
           "community"
@@ -185,191 +75,118 @@
       }
     },
     {
-      "lineageId": "lineage-bef146b5321f47696d",
-      "candidateId": "trend-ca72423003fcf4c54d",
-      "title": "AI Agent Tracing and Observability",
+      "lineageId": "lineage-ae2dfff19e583d18ca",
+      "candidateId": "trend-57bc87901b814721b7",
+      "title": "Clint Eastwood",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-57bc87901b814721b7",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "clint",
+          "eastwood"
+        ],
+        "titleTokenOverlap": [
+          "clint",
+          "eastwood"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-bd4139c352d2f572c9",
+      "candidateId": "trend-30ac85318d594b2e84",
+      "title": "How about it",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
-        "dev-forem-trends"
+        "lemmy-world-hot"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "dev-forem-trends"
+        "lemmy-world-hot"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
         "community"
       ],
       "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-994d53c9053d63d7ad",
-      "candidateId": "trend-f4fe15ce08ba3eedcf",
-      "title": "OpenClaw Agent Security & Sandbox Challenges",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-f9d955c77652b72ad2",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "openclaw",
-          "sandbox",
-          "security",
-          "agent",
-          "dev"
-        ],
-        "titleTokenOverlap": [
-          "openclaw",
-          "agent",
-          "security",
-          "sandbox",
-          "challenges"
-        ],
-        "similarity": 0.7829,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-5db1baee33987d0e7e",
-      "candidateId": "trend-b132789cb761d6db24",
-      "title": "Hindsight Memory for On-Call AI Agents",
-      "presence": "continuing",
-      "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-070c4f0768673dd905",
-      "signalCountDelta": -1,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "hindsight",
-          "on call",
-          "memory",
-          "agents",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "hindsight",
-          "memory",
-          "call",
-          "agents"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-f76a91e113ae308e86",
-      "candidateId": "trend-f1132d87026445e560",
-      "title": "Zero-Upload Client-Side File Tools",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-f1132d87026445e560",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "zero upload",
-          "client side",
-          "file",
-          "tools",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "zero",
-          "upload",
-          "client",
-          "side",
-          "file",
-          "tools"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-98a99bfee9ba0dacbf",
-      "title": "Bộ Công an (Việt Nam)",
-      "previousCandidateId": "trend-ac74e961ae53ff7203",
+      "lineageId": "lineage-994d53c9053d63d7ad",
+      "title": "OpenClaw Agent Security & Sandbox Challenges",
+      "previousCandidateId": "trend-f4fe15ce08ba3eedcf",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+      "lastSeenAt": "2026-12-24T14:50:46.986Z"
     },
     {
-      "lineageId": "lineage-47d5a8dfe7e58a7217",
-      "title": "Hegseth leads troops in Christian prayer",
-      "previousCandidateId": "trend-a1ca526710c9f893e7",
+      "lineageId": "lineage-f76a91e113ae308e86",
+      "title": "Zero-Upload Client-Side File Tools",
+      "previousCandidateId": "trend-f1132d87026445e560",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+      "lastSeenAt": "2026-12-24T14:50:46.986Z"
     },
     {
-      "lineageId": "lineage-323144bca54a7105b5",
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "previousCandidateId": "trend-3e1b9b7d598a4b1677",
+      "lineageId": "lineage-5db1baee33987d0e7e",
+      "title": "Hindsight Memory for On-Call AI Agents",
+      "previousCandidateId": "trend-b132789cb761d6db24",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+      "lastSeenAt": "2026-12-24T14:50:46.986Z"
     },
     {
-      "lineageId": "lineage-d58ae08107b361a099",
-      "title": "The Mobile Mavens' highlights and lowlights of 2026 | Part 2",
-      "previousCandidateId": "trend-c9eb845e310c9654bc",
+      "lineageId": "lineage-22f5976466706f3325",
+      "title": "The Legend of Zelda movie gets its first official trailer",
+      "previousCandidateId": "trend-1aac393677c60d0291",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+      "lastSeenAt": "2026-12-24T14:50:46.986Z"
     },
     {
-      "lineageId": "lineage-0cc818d1b8ef8e37bf",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "previousCandidateId": "trend-d2e26774cd2938403c",
+      "lineageId": "lineage-8f13981ba650cd4886",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "previousCandidateId": "trend-4318e4bc94aceec6cc",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+      "lastSeenAt": "2026-12-24T14:50:46.986Z"
     },
     {
-      "lineageId": "lineage-f24f61a8b535c3f157",
-      "title": "Meet Cute",
-      "previousCandidateId": "trend-4b59b76c726473c78c",
+      "lineageId": "lineage-e07c68ecb7f05a2145",
+      "title": "binkljinokef/hyperframes",
+      "previousCandidateId": "trend-9e67f91f4190bbc75f",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+      "lastSeenAt": "2026-12-24T14:50:46.986Z"
     },
     {
-      "lineageId": "lineage-9d2c6fd5ed2525b94f",
-      "title": "Somali refugee removal court case",
-      "previousCandidateId": "trend-6926ecff5312f1521f",
+      "lineageId": "lineage-c43c522de55c71f5fc",
+      "title": "Just...why?",
+      "previousCandidateId": "trend-e0a6242051e9549274",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+      "lastSeenAt": "2026-12-24T14:50:46.986Z"
     },
     {
-      "lineageId": "lineage-4419940b7783f1d992",
-      "title": "Let me introduce you to Meaghan Good from the Charley Project, the largest private database dedicated to missing persons cases. Reddit banned her, and I invited",
-      "previousCandidateId": "trend-dd238fb53576a33573",
+      "lineageId": "lineage-e49395b77b656aec53",
+      "title": "Deeper!",
+      "previousCandidateId": "trend-da4ca9cf4e1e8b2510",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+      "lastSeenAt": "2026-12-24T14:50:46.986Z"
+    },
+    {
+      "lineageId": "lineage-bef146b5321f47696d",
+      "title": "AI Agent Tracing and Observability",
+      "previousCandidateId": "trend-ca72423003fcf4c54d",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-24T14:50:46.986Z"
     }
   ],
   "notes": [
