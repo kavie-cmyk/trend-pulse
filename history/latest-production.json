@@ -1,54 +1,22 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-23T23:43:56.962Z",
-  "cycleId": "gh-51466049387-a1",
+  "generatedAt": "2026-12-24T14:50:47.680Z",
+  "cycleId": "gh-51608316314-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-23T23:43:56.477Z",
-  "previousCycleId": "gh-51361222916-a1",
-  "previousSnapshotGeneratedAt": "2026-12-23T14:53:33.532Z",
-  "cycleGapHours": 8.84,
+  "currentTrendSnapshotGeneratedAt": "2026-12-24T14:50:46.986Z",
+  "previousCycleId": "gh-51466049387-a1",
+  "previousSnapshotGeneratedAt": "2026-12-23T23:43:56.477Z",
+  "cycleGapHours": 15.11,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 12,
-  "currentCorroboratedCount": 2,
-  "trackedLineageCount": 452,
+  "currentCandidateCount": 11,
+  "currentCorroboratedCount": 1,
+  "trackedLineageCount": 458,
   "current": [
-    {
-      "lineageId": "lineage-98a99bfee9ba0dacbf",
-      "candidateId": "trend-ac74e961ae53ff7203",
-      "title": "Bộ Công an (Việt Nam)",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-ac74e961ae53ff7203",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "viet",
-          "nam",
-          "cong"
-        ],
-        "titleTokenOverlap": [
-          "cong",
-          "viet",
-          "nam"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
     {
       "lineageId": "lineage-22f5976466706f3325",
       "candidateId": "trend-1aac393677c60d0291",
@@ -86,18 +54,73 @@
       }
     },
     {
-      "lineageId": "lineage-0cc818d1b8ef8e37bf",
-      "candidateId": "trend-d2e26774cd2938403c",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "lineageId": "lineage-ae2dfff19e583d18ca",
+      "candidateId": "trend-57bc87901b814721b7",
+      "title": "Clint Eastwood",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
-        "hacker-news-api",
+        "wikimedia-pageviews-top"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "wikimedia-pageviews-top"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "culture"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-8f13981ba650cd4886",
+      "candidateId": "trend-4318e4bc94aceec6cc",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "hacker-news-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "hacker-news-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-e07c68ecb7f05a2145",
+      "candidateId": "trend-9e67f91f4190bbc75f",
+      "title": "binkljinokef/hyperframes",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "github-rest-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "github-rest-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-c43c522de55c71f5fc",
+      "candidateId": "trend-e0a6242051e9549274",
+      "title": "Just...why?",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
         "lemmy-world-hot"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "hacker-news-api",
         "lemmy-world-hot"
       ],
       "independentSourceIdsRemoved": [],
@@ -107,187 +130,9 @@
       "independentSourceFamiliesRemoved": []
     },
     {
-      "lineageId": "lineage-323144bca54a7105b5",
-      "candidateId": "trend-3e1b9b7d598a4b1677",
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-454993d870e1c5c7cf",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "sues",
-          "child",
-          "ftc",
-          "roblox",
-          "safety"
-        ],
-        "titleTokenOverlap": [
-          "ftc",
-          "sues",
-          "roblox",
-          "allegedly",
-          "deceiving",
-          "parents",
-          "child",
-          "safety"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-f24f61a8b535c3f157",
-      "candidateId": "trend-4b59b76c726473c78c",
-      "title": "Meet Cute",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-5db1baee33987d0e7e",
-      "candidateId": "trend-070c4f0768673dd905",
-      "title": "Hindsight Memory for On-Call AI Agents",
-      "presence": "continuing",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-2ff43305abe4e2b5cc",
-      "signalCountDelta": 1,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "hindsight",
-          "memory",
-          "agents",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "hindsight",
-          "memory",
-          "call",
-          "agents"
-        ],
-        "similarity": 0.8733,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-d58ae08107b361a099",
-      "candidateId": "trend-c9eb845e310c9654bc",
-      "title": "The Mobile Mavens' highlights and lowlights of 2026 | Part 2",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-c9eb845e310c9654bc",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "mavens",
-          "highlights",
-          "lowlights",
-          "part",
-          "mobile"
-        ],
-        "titleTokenOverlap": [
-          "mobile",
-          "mavens",
-          "highlights",
-          "lowlights",
-          "2026",
-          "part"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-47d5a8dfe7e58a7217",
-      "candidateId": "trend-a1ca526710c9f893e7",
-      "title": "Hegseth leads troops in Christian prayer",
-      "presence": "reappeared",
-      "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-010d9bf5be861b1bf5",
-      "signalCountDelta": -1,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "atrupar com",
-          "mrsbettybowers bsky social",
-          "cooling",
-          "politics"
-        ],
-        "titleTokenOverlap": [],
-        "similarity": 0.5067,
-        "threshold": 0.46
-      }
-    },
-    {
-      "lineageId": "lineage-9d2c6fd5ed2525b94f",
-      "candidateId": "trend-6926ecff5312f1521f",
-      "title": "Somali refugee removal court case",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "bluesky-trends-api"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "bluesky-trends-api"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "social"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-4419940b7783f1d992",
-      "candidateId": "trend-dd238fb53576a33573",
-      "title": "Let me introduce you to Meaghan Good from the Charley Project, the largest private database dedicated to missing persons cases. Reddit banned her, and I invited",
+      "lineageId": "lineage-e49395b77b656aec53",
+      "candidateId": "trend-da4ca9cf4e1e8b2510",
+      "title": "Deeper!",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
@@ -305,12 +150,12 @@
     },
     {
       "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-6ecae63b10f4a71c4f",
+      "candidateId": "trend-24582fc2f59e39f387",
       "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
-      "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-0080e5517f9e3ec344",
-      "signalCountDelta": -1,
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-6ecae63b10f4a71c4f",
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -323,6 +168,7 @@
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
           "sentry",
+          "challenge",
           "tracing",
           "agent",
           "dev",
@@ -331,19 +177,39 @@
         "titleTokenOverlap": [
           "sentry",
           "agent",
-          "tracing"
+          "tracing",
+          "challenge"
         ],
-        "similarity": 0.6869,
+        "similarity": 1,
         "threshold": 0.38
       }
     },
     {
+      "lineageId": "lineage-bef146b5321f47696d",
+      "candidateId": "trend-ca72423003fcf4c54d",
+      "title": "AI Agent Tracing and Observability",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "dev-forem-trends"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "dev-forem-trends"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
       "lineageId": "lineage-994d53c9053d63d7ad",
-      "candidateId": "trend-f9d955c77652b72ad2",
+      "candidateId": "trend-f4fe15ce08ba3eedcf",
       "title": "OpenClaw Agent Security & Sandbox Challenges",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-d9816ee208b84c712e",
+      "previousCandidateId": "trend-f9d955c77652b72ad2",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -357,35 +223,153 @@
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
           "openclaw",
+          "sandbox",
           "security",
           "agent",
-          "dev",
-          "community"
+          "dev"
         ],
         "titleTokenOverlap": [
           "openclaw",
           "agent",
-          "security"
+          "security",
+          "sandbox",
+          "challenges"
         ],
-        "similarity": 0.7533,
+        "similarity": 0.7829,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-5db1baee33987d0e7e",
+      "candidateId": "trend-b132789cb761d6db24",
+      "title": "Hindsight Memory for On-Call AI Agents",
+      "presence": "continuing",
+      "evidenceDirection": "contracting",
+      "previousCandidateId": "trend-070c4f0768673dd905",
+      "signalCountDelta": -1,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "hindsight",
+          "on call",
+          "memory",
+          "agents",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "hindsight",
+          "memory",
+          "call",
+          "agents"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-f76a91e113ae308e86",
+      "candidateId": "trend-f1132d87026445e560",
+      "title": "Zero-Upload Client-Side File Tools",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-f1132d87026445e560",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "zero upload",
+          "client side",
+          "file",
+          "tools",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "zero",
+          "upload",
+          "client",
+          "side",
+          "file",
+          "tools"
+        ],
+        "similarity": 1,
         "threshold": 0.38
       }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-3a3bda19da4d0d2e6f",
-      "title": "Hindsight Memory for Incident Response Agents",
-      "previousCandidateId": "trend-c0a79eb385c528912f",
+      "lineageId": "lineage-98a99bfee9ba0dacbf",
+      "title": "Bộ Công an (Việt Nam)",
+      "previousCandidateId": "trend-ac74e961ae53ff7203",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T14:53:33.532Z"
+      "lastSeenAt": "2026-12-23T23:43:56.477Z"
     },
     {
-      "lineageId": "lineage-f76a91e113ae308e86",
-      "title": "Zero-Upload Client-Side File Tools",
-      "previousCandidateId": "trend-f1132d87026445e560",
+      "lineageId": "lineage-47d5a8dfe7e58a7217",
+      "title": "Hegseth leads troops in Christian prayer",
+      "previousCandidateId": "trend-a1ca526710c9f893e7",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-23T14:53:33.532Z"
+      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+    },
+    {
+      "lineageId": "lineage-323144bca54a7105b5",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "previousCandidateId": "trend-3e1b9b7d598a4b1677",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+    },
+    {
+      "lineageId": "lineage-d58ae08107b361a099",
+      "title": "The Mobile Mavens' highlights and lowlights of 2026 | Part 2",
+      "previousCandidateId": "trend-c9eb845e310c9654bc",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+    },
+    {
+      "lineageId": "lineage-0cc818d1b8ef8e37bf",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "previousCandidateId": "trend-d2e26774cd2938403c",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+    },
+    {
+      "lineageId": "lineage-f24f61a8b535c3f157",
+      "title": "Meet Cute",
+      "previousCandidateId": "trend-4b59b76c726473c78c",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+    },
+    {
+      "lineageId": "lineage-9d2c6fd5ed2525b94f",
+      "title": "Somali refugee removal court case",
+      "previousCandidateId": "trend-6926ecff5312f1521f",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-23T23:43:56.477Z"
+    },
+    {
+      "lineageId": "lineage-4419940b7783f1d992",
+      "title": "Let me introduce you to Meaghan Good from the Charley Project, the largest private database dedicated to missing persons cases. Reddit banned her, and I invited",
+      "previousCandidateId": "trend-dd238fb53576a33573",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-23T23:43:56.477Z"
     }
   ],
   "notes": [
