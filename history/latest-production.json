@@ -1,21 +1,21 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-25T23:26:35.580Z",
-  "cycleId": "gh-51863973280-a1",
+  "generatedAt": "2026-12-26T14:10:19.324Z",
+  "cycleId": "gh-51959019825-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-25T23:26:35.081Z",
-  "previousCycleId": "gh-51801813617-a1",
-  "previousSnapshotGeneratedAt": "2026-12-25T14:46:31.754Z",
-  "cycleGapHours": 8.67,
+  "currentTrendSnapshotGeneratedAt": "2026-12-26T14:10:18.572Z",
+  "previousCycleId": "gh-51863973280-a1",
+  "previousSnapshotGeneratedAt": "2026-12-25T23:26:35.081Z",
+  "cycleGapHours": 14.73,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 5,
+  "currentCandidateCount": 8,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 462,
+  "trackedLineageCount": 463,
   "current": [
     {
       "lineageId": "lineage-a0929ecf672e308e7f",
@@ -23,7 +23,7 @@
       "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
       "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-de1a16f691b40a972f",
+      "previousCandidateId": "trend-3a300483e0a068d74c",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -62,9 +62,9 @@
       "candidateId": "trend-6ecae63b10f4a71c4f",
       "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
-      "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-8b4868d17fa8b58163",
-      "signalCountDelta": 1,
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-6ecae63b10f4a71c4f",
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -94,13 +94,13 @@
       }
     },
     {
-      "lineageId": "lineage-ae2dfff19e583d18ca",
-      "candidateId": "trend-57bc87901b814721b7",
-      "title": "Clint Eastwood",
+      "lineageId": "lineage-7a360e59f4df2b922e",
+      "candidateId": "trend-c71d866db68ba3584b",
+      "title": "OpenClaw & NVIDIA OpenShell Security",
       "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-57bc87901b814721b7",
-      "signalCountDelta": 0,
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-2b046d1467f404ca8d",
+      "signalCountDelta": 1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -112,12 +112,56 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "clint",
-          "eastwood"
+          "openclaw",
+          "openshell",
+          "security",
+          "dev",
+          "community",
+          "nvidia"
         ],
         "titleTokenOverlap": [
-          "clint",
-          "eastwood"
+          "openclaw",
+          "nvidia",
+          "openshell",
+          "security"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-f76a91e113ae308e86",
+      "candidateId": "trend-129d69dacae9c85011",
+      "title": "Zero-Upload Client-Side File Tools",
+      "presence": "reappeared",
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-f1132d87026445e560",
+      "signalCountDelta": 1,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "client side",
+          "file",
+          "dev",
+          "community",
+          "zero upload",
+          "tools"
+        ],
+        "titleTokenOverlap": [
+          "zero",
+          "upload",
+          "client",
+          "side",
+          "file",
+          "tools"
         ],
         "similarity": 1,
         "threshold": 0.38
@@ -155,41 +199,91 @@
       }
     },
     {
-      "lineageId": "lineage-7a360e59f4df2b922e",
-      "candidateId": "trend-2b046d1467f404ca8d",
-      "title": "OpenClaw & NVIDIA OpenShell Security",
+      "lineageId": "lineage-3cfc23581ff7c1b280",
+      "candidateId": "trend-622e54bc6d05064bca",
+      "title": "POV: You Are Trying To Enter BIOS After Booting up Your PC",
       "presence": "new",
       "evidenceDirection": "not-comparable",
       "sourceIdsAdded": [
-        "dev-forem-trends"
+        "lemmy-world-hot"
       ],
       "sourceIdsRemoved": [],
       "independentSourceIdsAdded": [
-        "dev-forem-trends"
+        "lemmy-world-hot"
       ],
       "independentSourceIdsRemoved": [],
       "independentSourceFamiliesAdded": [
         "community"
       ],
       "independentSourceFamiliesRemoved": []
-    }
-  ],
-  "disappeared": [
-    {
-      "lineageId": "lineage-f76a91e113ae308e86",
-      "title": "Zero-Upload Client-Side File Tools",
-      "previousCandidateId": "trend-f1132d87026445e560",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-25T14:46:31.754Z"
     },
     {
       "lineageId": "lineage-5db1baee33987d0e7e",
+      "candidateId": "trend-2ff43305abe4e2b5cc",
       "title": "Hindsight Memory for On-Call AI Agents",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
       "previousCandidateId": "trend-2ff43305abe4e2b5cc",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-25T14:46:31.754Z"
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "hindsight",
+          "memory",
+          "agents",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "hindsight",
+          "memory",
+          "call",
+          "agents"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-ae2dfff19e583d18ca",
+      "candidateId": "trend-57bc87901b814721b7",
+      "title": "Clint Eastwood",
+      "presence": "continuing",
+      "evidenceDirection": "contracting",
+      "previousCandidateId": "trend-57bc87901b814721b7",
+      "signalCountDelta": -1,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "clint",
+          "eastwood"
+        ],
+        "titleTokenOverlap": [
+          "clint",
+          "eastwood"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
     }
   ],
+  "disappeared": [],
   "notes": [
     "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
     "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
