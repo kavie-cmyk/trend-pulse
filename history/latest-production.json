@@ -1,15 +1,15 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-26T22:47:51.391Z",
-  "cycleId": "gh-52020256182-a1",
+  "generatedAt": "2026-12-27T14:34:51.195Z",
+  "cycleId": "gh-52123393821-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-26T22:47:50.612Z",
-  "previousCycleId": "gh-51959019825-a1",
-  "previousSnapshotGeneratedAt": "2026-12-26T14:10:18.572Z",
-  "cycleGapHours": 8.63,
+  "currentTrendSnapshotGeneratedAt": "2026-12-27T14:34:50.616Z",
+  "previousCycleId": "gh-52020256182-a1",
+  "previousSnapshotGeneratedAt": "2026-12-26T22:47:50.612Z",
+  "cycleGapHours": 15.78,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
@@ -58,23 +58,82 @@
       }
     },
     {
+      "lineageId": "lineage-7ab5defd529b3ce9c4",
+      "candidateId": "trend-e3aa782c23b8665990",
+      "title": "Sentry Agent Tracing Challenge",
+      "presence": "continuing",
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-881d381dc651ae4e07",
+      "signalCountDelta": 2,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "sentry",
+          "tracing",
+          "agent",
+          "challenge",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "sentry",
+          "agent",
+          "tracing",
+          "challenge"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
       "lineageId": "lineage-6c229d16df971e3ccd",
       "candidateId": "trend-b6ea2c4a675f74b260",
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "techcrunch-rss"
-      ],
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-b6ea2c4a675f74b260",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "techcrunch-rss"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "publisher"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "startups",
+          "disrupt",
+          "startup",
+          "battlefield",
+          "julie",
+          "bort"
+        ],
+        "titleTokenOverlap": [
+          "top",
+          "automotive",
+          "transportation",
+          "space",
+          "defense",
+          "tech",
+          "startups",
+          "disrupt",
+          "startup",
+          "battlefield"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
     },
     {
       "lineageId": "lineage-1ef2f86d467867e19f",
@@ -108,49 +167,13 @@
       }
     },
     {
-      "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-881d381dc651ae4e07",
-      "title": "Sentry Agent Tracing Challenge",
-      "presence": "continuing",
-      "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-6ecae63b10f4a71c4f",
-      "signalCountDelta": -2,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "sentry",
-          "agent",
-          "challenge",
-          "tracing",
-          "dev",
-          "community"
-        ],
-        "titleTokenOverlap": [
-          "sentry",
-          "agent",
-          "tracing",
-          "challenge"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
       "lineageId": "lineage-7a360e59f4df2b922e",
-      "candidateId": "trend-2b046d1467f404ca8d",
+      "candidateId": "trend-e232370cdc2da48f01",
       "title": "OpenClaw & NVIDIA OpenShell Security",
       "presence": "continuing",
-      "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-c71d866db68ba3584b",
-      "signalCountDelta": -1,
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-2b046d1467f404ca8d",
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -162,9 +185,9 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "openclaw",
           "nvidia",
           "openshell",
+          "openclaw",
           "security",
           "dev",
           "community"
@@ -177,6 +200,41 @@
         ],
         "similarity": 1,
         "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
+      "candidateId": "trend-7426531d8cead3c6fc",
+      "title": "MonkeyAI Model Editor Access Control Audits",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-c1417c9ab6fc0cac29",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "monkeyai",
+          "model",
+          "access",
+          "control",
+          "dev"
+        ],
+        "titleTokenOverlap": [
+          "monkeyai",
+          "model",
+          "access",
+          "control"
+        ],
+        "similarity": 0.6629,
+        "threshold": 0.46
       }
     },
     {
@@ -216,12 +274,12 @@
     },
     {
       "lineageId": "lineage-f76a91e113ae308e86",
-      "candidateId": "trend-f1132d87026445e560",
+      "candidateId": "trend-8d01bb8b4c3af96043",
       "title": "Zero-Upload Client-Side File Tools",
       "presence": "continuing",
-      "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-129d69dacae9c85011",
-      "signalCountDelta": -1,
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-f1132d87026445e560",
+      "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -235,8 +293,8 @@
         "anchorOverlap": [
           "zero upload",
           "client side",
-          "file",
           "tools",
+          "file",
           "dev",
           "community"
         ],
@@ -251,45 +309,15 @@
         "similarity": 1,
         "threshold": 0.38
       }
-    },
-    {
-      "lineageId": "lineage-ae2dfff19e583d18ca",
-      "candidateId": "trend-57bc87901b814721b7",
-      "title": "Clint Eastwood",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-57bc87901b814721b7",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "clint",
-          "eastwood"
-        ],
-        "titleTokenOverlap": [
-          "clint",
-          "eastwood"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-3cfc23581ff7c1b280",
-      "title": "POV: You Are Trying To Enter BIOS After Booting up Your PC",
-      "previousCandidateId": "trend-622e54bc6d05064bca",
+      "lineageId": "lineage-ae2dfff19e583d18ca",
+      "title": "Clint Eastwood",
+      "previousCandidateId": "trend-57bc87901b814721b7",
       "missedCycles": 1,
-      "lastSeenAt": "2026-12-26T14:10:18.572Z"
+      "lastSeenAt": "2026-12-26T22:47:50.612Z"
     }
   ],
   "notes": [
