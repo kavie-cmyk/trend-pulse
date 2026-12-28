@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "trend-history-cycle.v1",
+  "methodologyVersion": "trend-history-04d.v1",
+  "generatedAt": "2026-12-28T17:47:42.213Z",
+  "cycleId": "gh-52350782448-a1",
+  "cyclePurpose": "scheduled",
+  "persistenceEligible": true,
+  "baselineStatePath": "history/production-state.json",
+  "currentTrendSnapshotGeneratedAt": "2026-12-28T17:47:41.691Z",
+  "previousCycleId": "gh-52183907079-a1",
+  "previousSnapshotGeneratedAt": "2026-12-27T22:53:08.963Z",
+  "cycleGapHours": 18.91,
+  "comparisonWindow": "stale-gap",
+  "persistenceMode": "github-history-branch",
+  "historyBranch": "trend-history",
+  "currentCandidateCount": 6,
+  "currentCorroboratedCount": 0,
+  "trackedLineageCount": 469,
+  "current": [
+    {
+      "lineageId": "lineage-7ab5defd529b3ce9c4",
+      "candidateId": "trend-e3aa782c23b8665990",
+      "title": "Sentry Agent Tracing Challenge",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-e3aa782c23b8665990",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "sentry",
+          "tracing",
+          "agent",
+          "challenge",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "sentry",
+          "agent",
+          "tracing",
+          "challenge"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-6c229d16df971e3ccd",
+      "candidateId": "trend-b6ea2c4a675f74b260",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-b6ea2c4a675f74b260",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "startups",
+          "disrupt",
+          "startup",
+          "battlefield",
+          "julie",
+          "bort"
+        ],
+        "titleTokenOverlap": [
+          "top",
+          "automotive",
+          "transportation",
+          "space",
+          "defense",
+          "tech",
+          "startups",
+          "disrupt",
+          "startup",
+          "battlefield"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-63c1d6f633dcda8f16",
+      "candidateId": "trend-a20f63e580fdd98bbe",
+      "title": "The Mobile Mavens' games industry predictions for 2027 | Part 2",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "pocketgamer-rss"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "pocketgamer-rss"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "publisher"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-1ef2f86d467867e19f",
+      "candidateId": "trend-93cd53223d3e809317",
+      "title": "Company Spotlight: Photon",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-93cd53223d3e809317",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "company",
+          "spotlight"
+        ],
+        "titleTokenOverlap": [
+          "company",
+          "spotlight",
+          "photon"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-85e616e6f521bde442",
+      "candidateId": "trend-e9394d8f98e4bb6e8e",
+      "title": "Rubio cites beef jerky drop over Cuba",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "social"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-5db1baee33987d0e7e",
+      "candidateId": "trend-2ff43305abe4e2b5cc",
+      "title": "Hindsight Memory for On-Call AI Agents",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-2ff43305abe4e2b5cc",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "hindsight",
+          "memory",
+          "agents",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "hindsight",
+          "memory",
+          "call",
+          "agents"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    }
+  ],
+  "disappeared": [
+    {
+      "lineageId": "lineage-f76a91e113ae308e86",
+      "title": "Zero-Upload Client-Side File Tools",
+      "previousCandidateId": "trend-8d01bb8b4c3af96043",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-27T22:53:08.963Z"
+    },
+    {
+      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
+      "title": "MonkeyAI Model Access Control Auditing",
+      "previousCandidateId": "trend-70e32eda052a4fcf2a",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-27T22:53:08.963Z"
+    },
+    {
+      "lineageId": "lineage-a0929ecf672e308e7f",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "previousCandidateId": "trend-2ffc606d6ba3df211b",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-27T22:53:08.963Z"
+    },
+    {
+      "lineageId": "lineage-99df83d726291642f0",
+      "title": "Fox plays \"Give It Away\"",
+      "previousCandidateId": "trend-c356b86b2197915c7f",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-27T22:53:08.963Z"
+    },
+    {
+      "lineageId": "lineage-a3b9e550b2334fedf3",
+      "title": "Crushing",
+      "previousCandidateId": "trend-29cac8e602fa92acbc",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-27T22:53:08.963Z"
+    },
+    {
+      "lineageId": "lineage-5591ea191a0e4b9638",
+      "title": "OpenClaw Challenge & Secure AI Sandboxing",
+      "previousCandidateId": "trend-f22ffccae4c25420b0",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-27T22:53:08.963Z"
+    }
+  ],
+  "notes": [
+    "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
+    "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
+    "This is a scheduled cycle and is eligible to advance the canonical production baseline after all verification/build gates pass.",
+    "Evidence direction reflects structural evidence-count/source-family change only. It is not Virality, velocity, acceleration or lifecycle movement.",
+    "A comparison window shorter than six hours is marked too-close-for-cadence and must not be interpreted as the twice-daily production interval.",
+    "Source-native metrics remain excluded from cross-platform trend momentum in 04D."
+  ]
+}
