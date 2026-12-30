@@ -1,0 +1,301 @@
+{
+  "schemaVersion": "trend-history-cycle.v1",
+  "methodologyVersion": "trend-history-04d.v1",
+  "generatedAt": "2026-12-30T00:37:44.392Z",
+  "cycleId": "gh-52647194507-a1",
+  "cyclePurpose": "scheduled",
+  "persistenceEligible": true,
+  "baselineStatePath": "history/production-state.json",
+  "currentTrendSnapshotGeneratedAt": "2026-12-30T00:37:43.684Z",
+  "previousCycleId": "gh-52555852597-a1",
+  "previousSnapshotGeneratedAt": "2026-12-29T15:47:34.515Z",
+  "cycleGapHours": 8.84,
+  "comparisonWindow": "comparable",
+  "persistenceMode": "github-history-branch",
+  "historyBranch": "trend-history",
+  "currentCandidateCount": 9,
+  "currentCorroboratedCount": 0,
+  "trackedLineageCount": 477,
+  "current": [
+    {
+      "lineageId": "lineage-7ab5defd529b3ce9c4",
+      "candidateId": "trend-e3aa782c23b8665990",
+      "title": "Sentry Agent Tracing Challenge",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-0f733d5db64e9ec29b",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "sentry",
+          "tracing",
+          "agent",
+          "challenge",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "sentry",
+          "agent",
+          "tracing",
+          "challenge"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-6c229d16df971e3ccd",
+      "candidateId": "trend-630339707cde650724",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "presence": "reappeared",
+      "evidenceDirection": "expanding",
+      "previousCandidateId": "trend-b6ea2c4a675f74b260",
+      "signalCountDelta": 1,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "disrupt",
+          "battlefield",
+          "julie",
+          "bort",
+          "startups",
+          "startup"
+        ],
+        "titleTokenOverlap": [
+          "top",
+          "startups",
+          "disrupt",
+          "startup",
+          "battlefield"
+        ],
+        "similarity": 0.86,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-63c1d6f633dcda8f16",
+      "candidateId": "trend-d5b4210a85d405e378",
+      "title": "The Mobile Mavens' games industry predictions for 2027 | Part 2",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-d5b4210a85d405e378",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "mavens",
+          "industry",
+          "predictions",
+          "part",
+          "mobile",
+          "2027"
+        ],
+        "titleTokenOverlap": [
+          "mobile",
+          "mavens",
+          "games",
+          "industry",
+          "predictions",
+          "2027",
+          "part"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-eef0ec584ad6b29898",
+      "candidateId": "trend-823632faf3d50180e8",
+      "title": "Rubio's Cuban drone photo",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "social"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-17b52a35ca70f604a4",
+      "candidateId": "trend-67d083ec4f9bbfa277",
+      "title": "Wisconsin Republicans flip out over Satanic holiday displays at State Capitol",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-98451b87bb22503b22",
+      "candidateId": "trend-5cb23f78af4da9f333",
+      "title": "Prompt Engineering",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-05a13e975591cc0ff6",
+      "candidateId": "trend-f8f1299862fec3358d",
+      "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "lemmy-world-hot"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "community"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-3e9a3835b836858f7b",
+      "candidateId": "trend-b07b2c1d503fe900e9",
+      "title": "Miguel Díaz-Canel",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-b07b2c1d503fe900e9",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "miguel",
+          "diaz canel"
+        ],
+        "titleTokenOverlap": [
+          "miguel",
+          "diaz",
+          "canel"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-7ac3336e81d4513dc2",
+      "candidateId": "trend-791f391312b3235663",
+      "title": "Fidel Castro",
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-791f391312b3235663",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "fidel",
+          "castro"
+        ],
+        "titleTokenOverlap": [
+          "fidel",
+          "castro"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
+    }
+  ],
+  "disappeared": [
+    {
+      "lineageId": "lineage-7c6f12cb65edde9086",
+      "title": "Look at them go",
+      "previousCandidateId": "trend-209234ce3b11731f54",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-29T15:47:34.515Z"
+    },
+    {
+      "lineageId": "lineage-5db1baee33987d0e7e",
+      "title": "Hindsight Memory for On-Call AI Agents",
+      "previousCandidateId": "trend-2ff43305abe4e2b5cc",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-29T15:47:34.515Z"
+    },
+    {
+      "lineageId": "lineage-7861286ad0c163639a",
+      "title": "Mark Kelly op-ed on Cuba strike",
+      "previousCandidateId": "trend-67c82268c87faa9284",
+      "missedCycles": 1,
+      "lastSeenAt": "2026-12-29T15:47:34.515Z"
+    }
+  ],
+  "notes": [
+    "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
+    "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
+    "This is a scheduled cycle and is eligible to advance the canonical production baseline after all verification/build gates pass.",
+    "Evidence direction reflects structural evidence-count/source-family change only. It is not Virality, velocity, acceleration or lifecycle movement.",
+    "A comparison window shorter than six hours is marked too-close-for-cadence and must not be interpreted as the twice-daily production interval.",
+    "Source-native metrics remain excluded from cross-platform trend momentum in 04D."
+  ]
+}
