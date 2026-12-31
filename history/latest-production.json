@@ -1,19 +1,19 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2026-12-30T15:08:07.725Z",
-  "cycleId": "gh-52776898940-a1",
+  "generatedAt": "2026-12-31T00:28:17.973Z",
+  "cycleId": "gh-52870442957-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2026-12-30T15:08:07.176Z",
-  "previousCycleId": "gh-52647194507-a1",
-  "previousSnapshotGeneratedAt": "2026-12-30T00:37:43.684Z",
-  "cycleGapHours": 14.51,
+  "currentTrendSnapshotGeneratedAt": "2026-12-31T00:28:17.389Z",
+  "previousCycleId": "gh-52776898940-a1",
+  "previousSnapshotGeneratedAt": "2026-12-30T15:08:07.176Z",
+  "cycleGapHours": 9.34,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 5,
+  "currentCandidateCount": 7,
   "currentCorroboratedCount": 0,
   "trackedLineageCount": 478,
   "current": [
@@ -22,9 +22,9 @@
       "candidateId": "trend-630339707cde650724",
       "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
       "presence": "continuing",
-      "evidenceDirection": "expanding",
+      "evidenceDirection": "contracting",
       "previousCandidateId": "trend-630339707cde650724",
-      "signalCountDelta": 1,
+      "signalCountDelta": -1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -61,9 +61,9 @@
       "candidateId": "trend-6ecae63b10f4a71c4f",
       "title": "Sentry Agent Tracing Challenge",
       "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-e3aa782c23b8665990",
-      "signalCountDelta": 0,
+      "evidenceDirection": "contracting",
+      "previousCandidateId": "trend-6ecae63b10f4a71c4f",
+      "signalCountDelta": -1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -90,6 +90,67 @@
         ],
         "similarity": 1,
         "threshold": 0.38
+      }
+    },
+    {
+      "lineageId": "lineage-f6e1e4611aceff1a4c",
+      "candidateId": "trend-2abe778f0f1ac5fcf0",
+      "title": "anomalyco/bloodshot",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-4e73037cc3ce889c44",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "anomalyco"
+        ],
+        "titleTokenOverlap": [
+          "anomalyco"
+        ],
+        "similarity": 0.46,
+        "threshold": 0.46
+      }
+    },
+    {
+      "lineageId": "lineage-86c95c3577224806e0",
+      "candidateId": "trend-39a968b2e755a9e4bc",
+      "title": "Zero-Upload Client-Side Utilities",
+      "presence": "reappeared",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-09ba719217945b32a1",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "client side",
+          "utilities",
+          "dev",
+          "community"
+        ],
+        "titleTokenOverlap": [
+          "client",
+          "side",
+          "utilities"
+        ],
+        "similarity": 0.5967,
+        "threshold": 0.46
       }
     },
     {
@@ -157,59 +218,34 @@
       "lineageId": "lineage-dd81cad88244450638",
       "candidateId": "trend-c05ae3d2336121a8da",
       "title": "Raúl Castro",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
+      "presence": "continuing",
+      "evidenceDirection": "stable",
+      "previousCandidateId": "trend-c05ae3d2336121a8da",
+      "signalCountDelta": 0,
+      "independentSourceDelta": 0,
+      "independentSourceFamilyDelta": 0,
+      "sourceIdsAdded": [],
       "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "wikimedia-pageviews-top"
-      ],
+      "independentSourceIdsAdded": [],
       "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "culture"
-      ],
-      "independentSourceFamiliesRemoved": []
+      "independentSourceFamiliesAdded": [],
+      "independentSourceFamiliesRemoved": [],
+      "matchEvidence": {
+        "methodologyVersion": "trend-lineage-match-04d.v1",
+        "anchorOverlap": [
+          "raul",
+          "castro"
+        ],
+        "titleTokenOverlap": [
+          "raul",
+          "castro"
+        ],
+        "similarity": 1,
+        "threshold": 0.38
+      }
     }
   ],
-  "disappeared": [
-    {
-      "lineageId": "lineage-63c1d6f633dcda8f16",
-      "title": "The Mobile Mavens' games industry predictions for 2027 | Part 2",
-      "previousCandidateId": "trend-d5b4210a85d405e378",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-30T00:37:43.684Z"
-    },
-    {
-      "lineageId": "lineage-eef0ec584ad6b29898",
-      "title": "Rubio's Cuban drone photo",
-      "previousCandidateId": "trend-823632faf3d50180e8",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-30T00:37:43.684Z"
-    },
-    {
-      "lineageId": "lineage-17b52a35ca70f604a4",
-      "title": "Wisconsin Republicans flip out over Satanic holiday displays at State Capitol",
-      "previousCandidateId": "trend-67d083ec4f9bbfa277",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-30T00:37:43.684Z"
-    },
-    {
-      "lineageId": "lineage-98451b87bb22503b22",
-      "title": "Prompt Engineering",
-      "previousCandidateId": "trend-5cb23f78af4da9f333",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-30T00:37:43.684Z"
-    },
-    {
-      "lineageId": "lineage-05a13e975591cc0ff6",
-      "title": "Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, & Basics",
-      "previousCandidateId": "trend-f8f1299862fec3358d",
-      "missedCycles": 1,
-      "lastSeenAt": "2026-12-30T00:37:43.684Z"
-    }
-  ],
+  "disappeared": [],
   "notes": [
     "04D tracks candidate lineage across collection cycles; snapshot candidate IDs are not treated as permanent lineage IDs.",
     "Canonical twice-daily history uses history/production-state.json and is advanced only by scheduled workflow runs.",
