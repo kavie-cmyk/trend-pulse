@@ -1,117 +1,30 @@
 {
   "schemaVersion": "trend-history-cycle.v1",
   "methodologyVersion": "trend-history-04d.v1",
-  "generatedAt": "2027-01-01T15:49:43.845Z",
-  "cycleId": "gh-53161202419-a1",
+  "generatedAt": "2027-01-02T00:42:57.539Z",
+  "cycleId": "gh-53224465382-a1",
   "cyclePurpose": "scheduled",
   "persistenceEligible": true,
   "baselineStatePath": "history/production-state.json",
-  "currentTrendSnapshotGeneratedAt": "2027-01-01T15:49:43.140Z",
-  "previousCycleId": "gh-53062735114-a1",
-  "previousSnapshotGeneratedAt": "2027-01-01T00:33:07.506Z",
-  "cycleGapHours": 15.28,
+  "currentTrendSnapshotGeneratedAt": "2027-01-02T00:42:56.976Z",
+  "previousCycleId": "gh-53161202419-a1",
+  "previousSnapshotGeneratedAt": "2027-01-01T15:49:43.140Z",
+  "cycleGapHours": 8.89,
   "comparisonWindow": "comparable",
   "persistenceMode": "github-history-branch",
   "historyBranch": "trend-history",
-  "currentCandidateCount": 7,
+  "currentCandidateCount": 5,
   "currentCorroboratedCount": 0,
-  "trackedLineageCount": 480,
+  "trackedLineageCount": 481,
   "current": [
     {
-      "lineageId": "lineage-3aacd8682d4497f496",
-      "candidateId": "trend-9b406bef9033ccb317",
-      "title": "2027-01-01 #3",
-      "presence": "new",
-      "evidenceDirection": "not-comparable",
-      "sourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [
-        "lemmy-world-hot"
-      ],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [
-        "community"
-      ],
-      "independentSourceFamiliesRemoved": []
-    },
-    {
-      "lineageId": "lineage-f6e1e4611aceff1a4c",
-      "candidateId": "trend-ec257b7786600e7810",
-      "title": "anomalyco/bloodshot",
-      "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-ec257b7786600e7810",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "anomalyco",
-          "webassembly",
-          "programming c"
-        ],
-        "titleTokenOverlap": [
-          "anomalyco",
-          "bloodshot"
-        ],
-        "similarity": 1,
-        "threshold": 0.38
-      }
-    },
-    {
-      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
-      "candidateId": "trend-1de78ef76c91662fa1",
-      "title": "MonkeyAI Model Access Control and Auditing",
-      "presence": "reappeared",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-70e32eda052a4fcf2a",
-      "signalCountDelta": 0,
-      "independentSourceDelta": 0,
-      "independentSourceFamilyDelta": 0,
-      "sourceIdsAdded": [],
-      "sourceIdsRemoved": [],
-      "independentSourceIdsAdded": [],
-      "independentSourceIdsRemoved": [],
-      "independentSourceFamiliesAdded": [],
-      "independentSourceFamiliesRemoved": [],
-      "matchEvidence": {
-        "methodologyVersion": "trend-lineage-match-04d.v1",
-        "anchorOverlap": [
-          "access",
-          "model",
-          "control",
-          "dev",
-          "community",
-          "monkeyai"
-        ],
-        "titleTokenOverlap": [
-          "monkeyai",
-          "model",
-          "access",
-          "control",
-          "auditing"
-        ],
-        "similarity": 0.8914,
-        "threshold": 0.46
-      }
-    },
-    {
-      "lineageId": "lineage-0f2f89cf925533ae40",
-      "candidateId": "trend-2e3b49863e6a475fdd",
-      "title": "DEV New Year 2026 Archive Challenge",
+      "lineageId": "lineage-7ab5defd529b3ce9c4",
+      "candidateId": "trend-0f733d5db64e9ec29b",
+      "title": "Sentry AI Agent Tracing Challenge",
       "presence": "continuing",
       "evidenceDirection": "expanding",
-      "previousCandidateId": "trend-2e3b49863e6a475fdd",
-      "signalCountDelta": 1,
+      "previousCandidateId": "trend-6ecae63b10f4a71c4f",
+      "signalCountDelta": 2,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -123,16 +36,17 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "archive",
-          "challenge",
+          "sentry",
+          "tracing",
+          "agent",
           "dev",
-          "community"
+          "community",
+          "challenge"
         ],
         "titleTokenOverlap": [
-          "dev",
-          "year",
-          "2026",
-          "archive",
+          "sentry",
+          "agent",
+          "tracing",
           "challenge"
         ],
         "similarity": 1,
@@ -140,13 +54,13 @@
       }
     },
     {
-      "lineageId": "lineage-6c229d16df971e3ccd",
-      "candidateId": "trend-1b8df26a1fa54f2116",
-      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "lineageId": "lineage-f6e1e4611aceff1a4c",
+      "candidateId": "trend-90fb6347179cc9b0b6",
+      "title": "anomalyco/bleed",
       "presence": "continuing",
-      "evidenceDirection": "stable",
-      "previousCandidateId": "trend-1b8df26a1fa54f2116",
-      "signalCountDelta": 0,
+      "evidenceDirection": "contracting",
+      "previousCandidateId": "trend-ec257b7786600e7810",
+      "signalCountDelta": -1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -158,25 +72,13 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "disrupt",
-          "battlefield",
-          "julie",
-          "bort",
-          "startup",
-          "startups"
+          "anomalyco",
+          "webassembly"
         ],
         "titleTokenOverlap": [
-          "top",
-          "fintech",
-          "proptech",
-          "smart",
-          "cities",
-          "startups",
-          "disrupt",
-          "startup",
-          "battlefield"
+          "anomalyco"
         ],
-        "similarity": 1,
+        "similarity": 0.5867,
         "threshold": 0.38
       }
     },
@@ -184,9 +86,9 @@
       "lineageId": "lineage-63c1d6f633dcda8f16",
       "candidateId": "trend-ac7b1fe0599b8daea7",
       "title": "The Mobile Mavens’ New Year’s resolutions for 2027 | Part 2",
-      "presence": "reappeared",
+      "presence": "continuing",
       "evidenceDirection": "stable",
-      "previousCandidateId": "trend-d5b4210a85d405e378",
+      "previousCandidateId": "trend-ac7b1fe0599b8daea7",
       "signalCountDelta": 0,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
@@ -200,6 +102,7 @@
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
           "mavens",
+          "resolutions",
           "part",
           "mobile",
           "2027"
@@ -207,21 +110,42 @@
         "titleTokenOverlap": [
           "mobile",
           "mavens",
+          "year",
+          "resolutions",
           "2027",
           "part"
         ],
-        "similarity": 0.541,
+        "similarity": 1,
         "threshold": 0.38
       }
     },
     {
-      "lineageId": "lineage-7ab5defd529b3ce9c4",
-      "candidateId": "trend-6ecae63b10f4a71c4f",
-      "title": "Sentry Agent Tracing Challenge",
+      "lineageId": "lineage-a0564ca3e5db768409",
+      "candidateId": "trend-07db77ac5d0ddc2496",
+      "title": "Israeli strikes in Lebanon and Syria",
+      "presence": "new",
+      "evidenceDirection": "not-comparable",
+      "sourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "sourceIdsRemoved": [],
+      "independentSourceIdsAdded": [
+        "bluesky-trends-api"
+      ],
+      "independentSourceIdsRemoved": [],
+      "independentSourceFamiliesAdded": [
+        "social"
+      ],
+      "independentSourceFamiliesRemoved": []
+    },
+    {
+      "lineageId": "lineage-0f2f89cf925533ae40",
+      "candidateId": "trend-8f58b56b9636ae62cc",
+      "title": "DEV New Year Challenge: 2026 Developer Archives",
       "presence": "continuing",
       "evidenceDirection": "contracting",
-      "previousCandidateId": "trend-e3aa782c23b8665990",
-      "signalCountDelta": -2,
+      "previousCandidateId": "trend-2e3b49863e6a475fdd",
+      "signalCountDelta": -1,
       "independentSourceDelta": 0,
       "independentSourceFamilyDelta": 0,
       "sourceIdsAdded": [],
@@ -233,31 +157,42 @@
       "matchEvidence": {
         "methodologyVersion": "trend-lineage-match-04d.v1",
         "anchorOverlap": [
-          "sentry",
-          "tracing",
           "challenge",
-          "agent",
           "dev",
           "community"
         ],
         "titleTokenOverlap": [
-          "sentry",
-          "agent",
-          "tracing",
-          "challenge"
+          "dev",
+          "year",
+          "challenge",
+          "2026"
         ],
-        "similarity": 1,
+        "similarity": 0.5931,
         "threshold": 0.38
       }
     }
   ],
   "disappeared": [
     {
-      "lineageId": "lineage-7ac3336e81d4513dc2",
-      "title": "Fidel Castro",
-      "previousCandidateId": "trend-791f391312b3235663",
+      "lineageId": "lineage-f1e9f3d2f3ba9d1614",
+      "title": "MonkeyAI Model Access Control and Auditing",
+      "previousCandidateId": "trend-1de78ef76c91662fa1",
       "missedCycles": 1,
-      "lastSeenAt": "2027-01-01T00:33:07.506Z"
+      "lastSeenAt": "2027-01-01T15:49:43.140Z"
+    },
+    {
+      "lineageId": "lineage-6c229d16df971e3ccd",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "previousCandidateId": "trend-1b8df26a1fa54f2116",
+      "missedCycles": 1,
+      "lastSeenAt": "2027-01-01T15:49:43.140Z"
+    },
+    {
+      "lineageId": "lineage-3aacd8682d4497f496",
+      "title": "2027-01-01 #3",
+      "previousCandidateId": "trend-9b406bef9033ccb317",
+      "missedCycles": 1,
+      "lastSeenAt": "2027-01-01T15:49:43.140Z"
     }
   ],
   "notes": [
